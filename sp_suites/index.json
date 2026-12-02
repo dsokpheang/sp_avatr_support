@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "generated": "2026-11-25T20:23:08Z",
+  "generated": "2026-12-02T10:34:35Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.0",
-      "versionCode": 647,
-      "file": "sp.avatr.kit.v1.5.0.647.apk",
+      "versionName": "1.5.4",
+      "versionCode": 651,
+      "file": "sp.avatr.kit.v1.5.4.651.apk",
       "size": 4362896,
-      "sha256": "78ebfb3731033b63c830f9e9773d14b3121b7f904575690ee6545c0de78be535"
+      "sha256": "29f22d8580c82912b6e2a043160502b9539871797119cba31aadbe7a7629f3c8"
     },
     {
       "package": "com.sp.cast",
       "label": "SP Cast",
-      "versionName": "1.2.0",
-      "versionCode": 78,
-      "file": "sp.cast.v1.2.0.78.apk",
+      "versionName": "1.2.4",
+      "versionCode": 82,
+      "file": "sp.cast.v1.2.4.82.apk",
       "size": 161263,
-      "sha256": "a5bb843d09bd2b022bf82619b9f58e79d486e64feaa3101f47cedebaffd8f64b"
+      "sha256": "275136df9aeaa332001c65d0b2c420750917770cecbd9f8e51f76a72960bbba9"
     },
     {
       "package": "com.sp.copilot",
@@ -27,7 +27,7 @@
       "versionCode": 46,
       "file": "sp.copilot.v1.2.0.46.apk",
       "size": 124399,
-      "sha256": "45b61a4116fd3f07a047ed2767515a2bdf933aee2265b61b2e91ab555b306270"
+      "sha256": "a4ca35a16ba36e48838d2548c237c1ead761532b0fff2262ee3f61ad43983b94"
     },
     {
       "package": "com.sp.files",
@@ -36,25 +36,25 @@
       "versionCode": 66,
       "file": "sp.files.v1.2.0.66.apk",
       "size": 280109,
-      "sha256": "4aadceee36ed313a53a295fb489f6d35d0d5b18828f9b62fc6a2f1b9e65b39d9"
+      "sha256": "d940ed041d81437f441b5f9a2375e4a008a2652e78ab7ec442374b417b7883f5"
     },
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.0",
-      "versionCode": 78,
-      "file": "sp.home.v1.2.0.78.apk",
+      "versionName": "1.2.5",
+      "versionCode": 83,
+      "file": "sp.home.v1.2.5.83.apk",
       "size": 230957,
-      "sha256": "23412d0e836de2c2b32c15d5364b369792f3e92fa8469622b35b5be9d165a576"
+      "sha256": "e84b9a4b584e54a56a950733f08113b36af963bf9b99d505c3252a45a5f6157a"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.0",
-      "versionCode": 212,
-      "file": "sp.map.v1.3.0.212.apk",
-      "size": 2590233,
-      "sha256": "5901975bb0e448e94b4bdb4d3cc4cd645b86766fcc4579be08365d72cbafe379"
+      "versionName": "1.3.4",
+      "versionCode": 216,
+      "file": "sp.map.v1.3.4.216.apk",
+      "size": 2594329,
+      "sha256": "72cb858b115232be55bc0e5b109a342d4be8abc5ed5d77dd7038f702b32d47ed"
     },
     {
       "package": "com.sp.media",
@@ -63,7 +63,7 @@
       "versionCode": 70,
       "file": "sp.media.v1.2.0.70.apk",
       "size": 981248,
-      "sha256": "5510b458bd6383b3aba5801410ac3175690e3dc7f3be10ccfcabf06d125a1e6c"
+      "sha256": "ce6baea092710d53563e187adf20bf3a0f1bf55ca02547c0dd8927d0057e7df3"
     },
     {
       "package": "com.sp.splitscreen",
@@ -72,24 +72,24 @@
       "versionCode": 44,
       "file": "sp.split.screen.v1.2.0.44.apk",
       "size": 108015,
-      "sha256": "fc2f486793df185ca7552a32d1f6143489e5150271bd1bc1438b5221f9263d68"
+      "sha256": "a3e365a06e43e508d845160cbf203e606d3c7128d6603d5a66447066968133e2"
     },
     {
       "package": "com.sp.store",
       "label": "SP Store",
-      "versionName": "1.2.0",
-      "versionCode": 82,
-      "file": "sp.store.v1.2.0.82.apk",
+      "versionName": "1.2.1",
+      "versionCode": 83,
+      "file": "sp.store.v1.2.1.83.apk",
       "size": 226865,
-      "sha256": "403bf527aef84737a3b9529edb86f9691973dddb5dff3db80c3a541cc44a5a57"
+      "sha256": "5cf3d4103b5bd22b748e2dd74487e1de3bb2f78a04cf6051fdfd711ed5cd021a"
     }
   ],
   "broker": {
-    "version": "1.5.0",
-    "build": 327,
+    "version": "1.5.24",
+    "build": 351,
     "file": "sp-broker.jar",
-    "size": 274135,
-    "sha256": "775c5b7e6f2edf0d627819ac19c92acbb70c98f4b65cef7f87bfcd690f33e136"
+    "size": 281562,
+    "sha256": "da4ac0858e6b7021c4424e0a48c0fc559a4da39e1d4bcd876920e91bb73999df"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
