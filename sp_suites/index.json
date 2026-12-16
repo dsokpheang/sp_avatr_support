@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T10:34:35Z",
+  "generated": "2026-12-16T19:23:42Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
@@ -9,7 +9,7 @@
       "versionCode": 651,
       "file": "sp.avatr.kit.v1.5.4.651.apk",
       "size": 4362896,
-      "sha256": "29f22d8580c82912b6e2a043160502b9539871797119cba31aadbe7a7629f3c8"
+      "sha256": "6501cc02211b4408baf1b88740a4ea056d42d10433f07a9c3d6aac6536d9ed6e"
     },
     {
       "package": "com.sp.cast",
@@ -18,7 +18,7 @@
       "versionCode": 82,
       "file": "sp.cast.v1.2.4.82.apk",
       "size": 161263,
-      "sha256": "275136df9aeaa332001c65d0b2c420750917770cecbd9f8e51f76a72960bbba9"
+      "sha256": "aca1853ff9bc74a887665afb143099d3f2250a39e68e9ba1142dfe82a8356ff9"
     },
     {
       "package": "com.sp.copilot",
@@ -27,7 +27,7 @@
       "versionCode": 46,
       "file": "sp.copilot.v1.2.0.46.apk",
       "size": 124399,
-      "sha256": "a4ca35a16ba36e48838d2548c237c1ead761532b0fff2262ee3f61ad43983b94"
+      "sha256": "0393a13a94cb0fe8403c1fe03fd4ddfc8670b502480b511d101b46ace4945361"
     },
     {
       "package": "com.sp.files",
@@ -36,16 +36,16 @@
       "versionCode": 66,
       "file": "sp.files.v1.2.0.66.apk",
       "size": 280109,
-      "sha256": "d940ed041d81437f441b5f9a2375e4a008a2652e78ab7ec442374b417b7883f5"
+      "sha256": "2b10ee94227a43fd2c88fdbb4623bbd752a04d0566c4adcf391da35f7261c039"
     },
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.5",
-      "versionCode": 83,
-      "file": "sp.home.v1.2.5.83.apk",
+      "versionName": "1.2.6",
+      "versionCode": 84,
+      "file": "sp.home.v1.2.6.84.apk",
       "size": 230957,
-      "sha256": "e84b9a4b584e54a56a950733f08113b36af963bf9b99d505c3252a45a5f6157a"
+      "sha256": "38ec20051af7fb96f48e5b186f2920a49c9623c2ed94423458bd7f74e114f668"
     },
     {
       "package": "com.sp.map",
@@ -54,7 +54,7 @@
       "versionCode": 216,
       "file": "sp.map.v1.3.4.216.apk",
       "size": 2594329,
-      "sha256": "72cb858b115232be55bc0e5b109a342d4be8abc5ed5d77dd7038f702b32d47ed"
+      "sha256": "57443692b5b62f21e2d241897d1d6b4ea35ee49eca2858e1ce87f786d82ca1cd"
     },
     {
       "package": "com.sp.media",
@@ -63,7 +63,7 @@
       "versionCode": 70,
       "file": "sp.media.v1.2.0.70.apk",
       "size": 981248,
-      "sha256": "ce6baea092710d53563e187adf20bf3a0f1bf55ca02547c0dd8927d0057e7df3"
+      "sha256": "3d1638d983eae20b08dba2e5116462dc1c5032d9c3f57d976a05ec6ab8500b90"
     },
     {
       "package": "com.sp.splitscreen",
@@ -72,7 +72,7 @@
       "versionCode": 44,
       "file": "sp.split.screen.v1.2.0.44.apk",
       "size": 108015,
-      "sha256": "a3e365a06e43e508d845160cbf203e606d3c7128d6603d5a66447066968133e2"
+      "sha256": "4751020055841cce5bbed0e16a578d0c975732f9cc6dd6a5463a7c6258c9e48e"
     },
     {
       "package": "com.sp.store",
@@ -81,15 +81,15 @@
       "versionCode": 83,
       "file": "sp.store.v1.2.1.83.apk",
       "size": 226865,
-      "sha256": "5cf3d4103b5bd22b748e2dd74487e1de3bb2f78a04cf6051fdfd711ed5cd021a"
+      "sha256": "c2918e9c3a533ed372465f223c565338b26c5f62eccfedbc34975b6f5056f4d9"
     }
   ],
   "broker": {
     "version": "1.5.24",
     "build": 351,
     "file": "sp-broker.jar",
-    "size": 281562,
-    "sha256": "da4ac0858e6b7021c4424e0a48c0fc559a4da39e1d4bcd876920e91bb73999df"
+    "size": 281589,
+    "sha256": "26614ea7c53dc3caa9d939df884c16ad3eb6065ae66e4aa1b7740102a82a77c6"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1221,7 +1221,7 @@
       "versionCode": 91,
       "file": "sp.carplay.v1.2.0.91.apk",
       "size": 1932798,
-      "sha256": "8e195506a8378623a3daaabbc6a3d82cce265d9ecb3064be64dcff40e373da04"
+      "sha256": "21a5db99b7c21ce3d9568886f8d8ff0e50aa41d731506d457c3c57363b260e53"
     }
   ],
   "external": [
