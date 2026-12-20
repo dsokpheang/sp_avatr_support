@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T19:37:40Z",
+  "generated": "2026-12-20T10:03:10Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
@@ -85,11 +85,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.24",
-    "build": 351,
+    "version": "1.5.26",
+    "build": 353,
     "file": "sp-broker.jar",
-    "size": 281589,
-    "sha256": "26614ea7c53dc3caa9d939df884c16ad3eb6065ae66e4aa1b7740102a82a77c6"
+    "size": 282241,
+    "sha256": "6a03a491190f6b7754ebfc0bebd128fdc2457ff156e2fd0ce2adae5db391f21b"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1144,14 +1144,14 @@
     {
       "package": "app.revanced.android.gms",
       "label": "SP microG",
-      "versionName": "7.6.2.SP",
-      "versionCode": 255070343,
+      "versionName": "7.6.2.SP.1",
+      "versionCode": 255070344,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
       "hw": false,
-      "file": "app.revanced.android.gms.v255070343.sp.apk",
-      "url": "https://github.com/dsokpheang/sp_avatr_support/releases/download/microg/app.revanced.android.gms.v255070343.sp.apk",
+      "file": "app.revanced.android.gms.v255070344.sp.apk",
+      "url": "https://github.com/dsokpheang/sp_avatr_support/releases/download/microg/app.revanced.android.gms.v255070344.sp.apk",
       "size": 47113763,
-      "sha256": "2785668ccb698b3229730dff3e9da37622446e9ad5a1881ea0496c93137ff0e4"
+      "sha256": "2e557bf37ac35626e63e545637971826690f06ed9d4b1cb76c729af42aa01a14"
     },
     {
       "package": "com.android.vending",
@@ -1217,11 +1217,11 @@
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.2.1",
-      "versionCode": 92,
-      "file": "sp.carplay.v1.2.1.92.apk",
-      "size": 1932798,
-      "sha256": "f0901a74afbed80ab1abd1dc6f78914315728e2c74bab1eb8f889aeddd9e84fa"
+      "versionName": "1.2.2",
+      "versionCode": 93,
+      "file": "sp.carplay.v1.2.2.93.apk",
+      "size": 1932894,
+      "sha256": "e04f4d4d56a7d33e950bd054d579ee9292988e109ca970e56882949c9f9f9759"
     }
   ],
   "external": [
