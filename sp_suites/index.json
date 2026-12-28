@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T01:46:10Z",
+  "generated": "2026-12-28T11:21:51Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.35",
-      "versionCode": 682,
-      "file": "sp.avatr.kit.v1.5.35.682.apk",
-      "size": 4387613,
-      "sha256": "2417e76105b6e319af5efb84946a05789424e47352578dd4c6c41655dffc0f1a"
+      "versionName": "1.5.40",
+      "versionCode": 687,
+      "file": "sp.avatr.kit.v1.5.40.687.apk",
+      "size": 4395805,
+      "sha256": "519b74d21605e6a59d12f7d2728b9c441315f8f048c6707ef72eaad07cc14230"
     },
     {
       "package": "com.sp.cast",
@@ -50,11 +50,11 @@
     {
       "package": "com.sp.kb",
       "label": "SP KB",
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "file": "sp.kb.v1.0.0.1.apk",
-      "size": 497614,
-      "sha256": "2465db7426111258260952b7acbbf7954e483f75626980799ed6872c1deb5ee9"
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "file": "sp.kb.v1.0.2.3.apk",
+      "size": 501710,
+      "sha256": "ff581dc09277345f146b84f07eda877539ede00883225e3e83f1bbaac4fa7167"
     },
     {
       "package": "com.sp.map",
@@ -94,11 +94,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.47",
-    "build": 374,
+    "version": "1.5.51",
+    "build": 378,
     "file": "sp-broker.jar",
-    "size": 292024,
-    "sha256": "62e0aa5178cd023321335621eecb9fb1ecece9cfb38bde34977b09533c44be6a"
+    "size": 293493,
+    "sha256": "59f1204b11844ced5e2058a0ea63a1ccdbbe00534e95233b291e99c9af36f366"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1238,13 +1238,13 @@
     {
       "package": "app.morphe.android.apps.maps",
       "label": "Morphe Maps",
-      "versionName": "26.47.01.1022347503.SP.3",
-      "versionCode": 1068892695,
+      "versionName": "26.47.01.1022347503.SP.5",
+      "versionCode": 1068892697,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.maps.v1068892695.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1JqH-F8od7mfWfV59GpOvBZh7lcerWQtt&export=download&confirm=t",
+      "file": "app.morphe.android.apps.maps.v1068892697.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1MiMTSyAG5-f-NqRM8q60zRsJN2IxfH8s&export=download&confirm=t",
       "size": 155934681,
-      "sha256": "060be7148a61f7ccaf0cc671c6888959382312a07a45d114c6762c14ab5d5c3b"
+      "sha256": "b586879f19dd7bd24d1a9777dbe07bad05ba0d00878b3eea4c38886c93898bdf"
     },
     {
       "package": "app.morphe.android.apps.youtube.music",
@@ -1272,23 +1272,23 @@
       "package": "com.google.android.apps.bard.morphe",
       "label": "Morphe Gemini",
       "versionName": "1.0.411.1041356000.0-release",
-      "versionCode": 444,
+      "versionCode": 445,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "com.google.android.apps.bard.morphe.v444.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1B8DVQlO4CA5_pQRcrEOmou8EFUtL7h9E&export=download&confirm=t",
+      "file": "com.google.android.apps.bard.morphe.v445.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1RM5LD9EeLVnpwWVYS3i42kMJKWHL4lUr&export=download&confirm=t",
       "size": 3484201,
-      "sha256": "d3bbc3d3c8c76410dcfa558b56f8d672a077fbfd46fcb7c6f97a987b67e5c3b6"
+      "sha256": "1205db5fcc753b4d45c3f7e0df210e3bbbc0b7275bacc3d3e5f2bd46d607f5d7"
     },
     {
       "package": "com.google.android.googlequicksearchbox.morphe",
       "label": "Morphe Google",
       "versionName": "17.86.11.sa.arm64",
-      "versionCode": 301855509,
+      "versionCode": 301855510,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "com.google.android.googlequicksearchbox.morphe.v301855509.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1M_tff-53mwr-4G3PCnyBTnJGXYG8NQ8m&export=download&confirm=t",
+      "file": "com.google.android.googlequicksearchbox.morphe.v301855510.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1M3KQff4wyTLtAczN0Rl6zzlypXlu8mJA&export=download&confirm=t",
       "size": 311329082,
-      "sha256": "77e8becdacf45ace2b62c3dfe82e13f1f4425fd1816cdbd188d188f505468001"
+      "sha256": "1647fe3ef6147d86b00c5cd2440f7050eb3c9cb9a84e35076ab93ce22e361833"
     }
   ],
   "optional": [
@@ -1324,6 +1324,30 @@
       "url": "https://drive.usercontent.google.com/download?id=1b2OtwIWPPoIHfwnSH9b9NxLcpD1IOZze&export=download&confirm=t",
       "size": 60837005,
       "sha256": "e99229ea8d49b217ef59b6e20c31cbe3de0d0e297c679a98445044ba20ad0dba"
+    }
+  ],
+  "external_tap": [
+    {
+      "package": "com.avatr.ivi.sceneworld",
+      "label": "Scene World",
+      "versionName": "V1.4.2026.0922.1758",
+      "versionCode": 2024,
+      "signer": "f28342af6c4ae493a1cd660c50e1ff8704a1e6f32e141361e770290e92dcc805",
+      "file": "com.avatr.ivi.sceneworld.v2024.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1_mXkEjNBDDlXkLc2_Mdw04V0TNxmU8Kv&export=download&confirm=t",
+      "size": 121017744,
+      "sha256": "23fd9db37574ef290e295c1d6a3170920e29a34d0622000c4c15e88784360b95"
+    },
+    {
+      "package": "com.avatr.ivi.pet",
+      "label": "Ta Studio",
+      "versionName": "V1.0.202609231453",
+      "versionCode": 301202,
+      "signer": "f28342af6c4ae493a1cd660c50e1ff8704a1e6f32e141361e770290e92dcc805",
+      "file": "com.avatr.ivi.pet.v301202.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1Ipfw3bVv8ecbLGmbHxhl4HjFhsiVRfQl&export=download&confirm=t",
+      "size": 26322037,
+      "sha256": "9584cc51b74eea61dd8d291dc39fea979340fda8ad4955dcc98d8630a9695a2f"
     }
   ]
 }
