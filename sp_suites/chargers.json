@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "rev": 7,
- "updated": "2026-11-02",
+ "rev": 11,
+ "updated": "2026-12-28",
  "country": "KH",
  "source": [
   {
@@ -21,29 +21,17 @@
   "khmer-ev": {
    "name": "Khmer EV"
   },
-  "op": {
-   "name": "ចំរើន ដេប៉ូតេលា"
-  },
   "onego": {
    "name": "OneGo"
   },
   "edc-hq": {
    "name": "EDC-HQ"
   },
-  "cggev-energy-co-ltd": {
-   "name": "ក្រុមហ៊ុន ស៊ីជីជី អ៊ីវី អេនើជី ឯ.ក (​ CGGEV Energy Co., ltd )"
-  },
   "chhim-that-station": {
    "name": "Chhim that station"
   },
-  "station": {
-   "name": "កាហ្វេ សន្តិភាព Station"
-  },
   "family-ev-charging-station": {
    "name": "FAMILY EV CHARGING STATION"
-  },
-  "pol-rithy-ev-station-01": {
-   "name": "ប៉ុល ឬទ្ធី អ៊ីវីស្តេសិន០១ ( Pol Rithy EV Station 01​​ )"
   },
   "ev-borey-chey-station": {
    "name": "EV BoRey Chey station"
@@ -194,39 +182,460 @@
   },
   "mab-sokchang": {
    "name": "MAB SOKCHANG"
+  },
+  "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន អ៊ីវ៉ុល អេននើជី ឯ.ក"
+  },
+  "លោក-ភូក-សុខផេង": {
+   "name": "លោក​ ភូក សុខផេង"
+  },
+  "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd": {
+   "name": "ក្រុមហ៊ុន ស៊ីជីជី អ៊ីវី អេនើជី ឯ.ក (​ CGGEV Energy Co., ltd )"
+  },
+  "លោកស្រី-ខៀវ-ម៉ាឡែន": {
+   "name": "លោកស្រី ខៀវ ម៉ាឡែន"
+  },
+  "លោក-ឃិន-យឿន": {
+   "name": "លោក ឃិន យឿន"
+  },
+  "សហគ្រាស-អឹមវី-ស៊ុបភើឆាជើ": {
+   "name": "សហគ្រាស អឹមវី ស៊ុបភើឆាជើ"
+  },
+  "លោក-ប៊ួយ-ពិសិដ្ឋ": {
+   "name": "លោក ប៊ួយ ពិសិដ្ឋ"
+  },
+  "លោក-ហេង-វាសនា": {
+   "name": "លោក ហេង វាសនា"
+  },
+  "លោក-យៀប-សុគន្ធារិទ្ធ": {
+   "name": "លោក យៀប សុគន្ធារិទ្ធ"
+  },
+  "លោកស្រី-រុន-ស្រីទូច": {
+   "name": "លោកស្រី​ រុន ស្រីទូច"
+  },
+  "អាជ្ញាធរអគ្គិសនីកម្ពុជា": {
+   "name": "អាជ្ញាធរអគ្គិសនីកម្ពុជា"
+  },
+  "លោក-ផាន់-សំនៀង": {
+   "name": "លោក ផាន់ សំនៀង"
+  },
+  "កាហ្វេ-សន្តិភាព-station": {
+   "name": "កាហ្វេ សន្តិភាព Station"
+  },
+  "លោក-រស់-សៃហាន់": {
+   "name": "លោក រស់ សៃហាន់"
+  },
+  "ក្រុមហ៊ុន-សៅបឺរ-ផាតនើរ-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន សៅបឺរ​ ផាតនើរ ឯ.ក"
+  },
+  "លោកស្រី-ង៉ែត-ច័ន្ទស្រីល័ក្ខណ៍": {
+   "name": "លោកស្រី​ ង៉ែត ច័ន្ទស្រីល័ក្ខណ៍"
+  },
+  "លោកស្រី-ហុក-ស៊ីវអ៊ីម": {
+   "name": "លោកស្រី ហុក ស៊ីវអ៊ីម"
+  },
+  "ប៉ុល-ឬទ្ធី-អ៊ីវីស្តេសិន០១-pol-rithy-ev-station-01": {
+   "name": "ប៉ុល ឬទ្ធី អ៊ីវីស្តេសិន០១ ( Pol Rithy EV Station 01​​ )"
+  },
+  "លោក-សៀន-ប៊ុនយ៉ាត់": {
+   "name": "លោក សៀន ប៊ុនយ៉ាត់"
+  },
+  "លោក-នី-វណ្ណា": {
+   "name": "លោក នី វណ្ណា"
+  },
+  "លោក-សុខ-ខេម៉ា": {
+   "name": "លោក សុខ ខេម៉ា"
+  },
+  "លោកស្រី-វី-វួចនី": {
+   "name": "លោកស្រី វី វួចនី"
+  },
+  "សហគ្រាស-ស៊ីជី-អ៊ីវី-អេនើជី": {
+   "name": "សហគ្រាស ស៊ីជី អ៊ីវី អេនើជី"
+  },
+  "លោក-វន-វង្សសុវឌ្ឍនា": {
+   "name": "លោក វន វង្សសុវឌ្ឍនា"
+  },
+  "សហគ្រាស-មេហ្គា-អ៊ីវី-អេនើជី": {
+   "name": "សហគ្រាស មេហ្គា-អ៊ីវី អេនើជី"
+  },
+  "លោក-ប៉ែន-រិទ្ធិស័ក": {
+   "name": "លោក ប៉ែន រិទ្ធិស័ក"
+  },
+  "លោក-លឹម-ប៊ុនឡេង": {
+   "name": "លោក លឹម ប៊ុនឡេង"
+  },
+  "អ្នកឧកញ៉ា-កុក-អាន": {
+   "name": "អ្នកឧកញ៉ា កុក អាន"
+  },
+  "លោក-អ៊ាប-ទ្រី": {
+   "name": "លោក អ៊ាប ទ្រី"
+  },
+  "លោក-ស៊ឹម-សិរីវុឌ្ឍី": {
+   "name": "លោក ស៊ឹម សិរីវុឌ្ឍី"
+  },
+  "លោកស្រី-មាស-ស្រីពេជ្រ": {
+   "name": "លោកស្រី មាស ស្រីពេជ្រ"
+  },
+  "លោកស្រី-ម៉ៅ-យ៉េត": {
+   "name": "លោកស្រី ម៉ៅ យ៉េត"
+  },
+  "លោកស្រី-ប៉ុល-សុធាវី": {
+   "name": "លោកស្រី ប៉ុល សុធាវី"
+  },
+  "លោកស្រី-លន់-ស្រីភ័ស្ស": {
+   "name": "លោកស្រី លន់ ស្រីភ័ស្ស"
+  },
+  "លោក-តែ-គឹមថេង": {
+   "name": "លោក តែ គឹមថេង"
+  },
+  "លោកស្រី-សៅរ៍-ច័ន្ទកណ្ណិកា": {
+   "name": "លោកស្រី សៅរ៍ ច័ន្ទកណ្ណិកា"
+  },
+  "លោកស្រី-ម៉ុង-សិរីរ័ត្ន": {
+   "name": "លោកស្រី ម៉ុង សិរីរ័ត្ន"
+  },
+  "លោកស្រី-ពៅ-រ៉ាវី": {
+   "name": "លោកស្រី ពៅ រ៉ាវី"
+  },
+  "លោក-តាន់-ឧត្តមនោ": {
+   "name": "លោក តាន់​ ឧត្តមនោ"
+  },
+  "លោកស្រី-ស៊ឹម-មួយគា": {
+   "name": "លោកស្រី ស៊ឹម មួយគា"
+  },
+  "លោក-វង់-ជាឆ្ឆ័យ": {
+   "name": "លោក វង់ ជាឆ្ឆ័យ"
+  },
+  "លោកស្រី-ម៉ិច-សម្ផស្ស": {
+   "name": "លោកស្រី ម៉ិច សម្ផស្ស"
+  },
+  "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា": {
+   "name": "ក្រុមហ៊ុន ភីធីធី (ខេមបូឌា)"
+  },
+  "លោក-ថា-រ៉ា": {
+   "name": "លោក ថា រ៉ា"
+  },
+  "លោកស្រី-សរ-ម៉ីលី": {
+   "name": "លោកស្រី សរ ម៉ីលី"
+  },
+  "លោកស្រី-ឈន-ជីងជីង": {
+   "name": "លោកស្រី ឈន ជីងជីង"
+  },
+  "លោកស្រី-លឹម-សុរីតា": {
+   "name": "លោកស្រី លឹម សុរីតា"
+  },
+  "លោកស្រី-សារឿន-សុខហៀង": {
+   "name": "លោកស្រី សារឿន សុខហៀង"
+  },
+  "លោក-គ្រុយ-សុខឡេង": {
+   "name": "លោក គ្រុយ សុខឡេង"
+  },
+  "sm-ev-charging": {
+   "name": "SM EV Charging"
+  },
+  "លោកស្រី-ឡេង-សុខលាង": {
+   "name": "លោកស្រី ឡេង សុខលាង"
+  },
+  "លោកស្រី-ធុច-សុវណ្ណសិកា": {
+   "name": "លោកស្រី ធុច សុវណ្ណសិកា"
+  },
+  "លោក-ចៅ-ប៉ែត": {
+   "name": "លោក ចៅ ប៉ែត"
+  },
+  "លោកស្រី-ផាន-ច័ន្ទលិកា": {
+   "name": "លោកស្រី ផាន ច័ន្ទលិកា"
+  },
+  "លោក-ខ្ទីង-ស៊ុកបូណាន់": {
+   "name": "លោក ខ្ទីង ស៊ុកបូណាន់"
+  },
+  "ក្រុមហ៊ុន-ឆាចផ្លាស-ខេមបូឌា-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន ឆាចផ្លាស (ខេមបូឌា) ឯ.ក"
+  },
+  "លោកស្រី-ច័ន្ទ-ផល្លី": {
+   "name": "លោកស្រី ច័ន្ទ ផល្លី"
+  },
+  "លោក-បុង-ខឿន": {
+   "name": "លោក បុង ខឿន"
+  },
+  "លោក-ផល-សុខជា": {
+   "name": "លោក ផល​ សុខជា"
+  },
+  "លោក-តាំង-ម៉េងគាត": {
+   "name": "លោក តាំង ម៉េងគាត"
+  },
+  "bib-ev-station": {
+   "name": "BIB EV Station"
+  },
+  "លោក-នួន-បញ្ញា": {
+   "name": "លោក នួន បញ្ញា"
+  },
+  "លោកស្រី-ជីវ-ហ៊ុយចេង": {
+   "name": "លោកស្រី ជីវ ហ៊ុយចេង"
+  },
+  "លោក-ហុង-ម៉ីងស៊ីង": {
+   "name": "លោក ហុង ម៉ីងស៊ីង"
+  },
+  "លោក-ចាន់-តារា": {
+   "name": "លោក ចាន់ តារា"
+  },
+  "លោក-ម៉ម-ចិត្រា": {
+   "name": "លោក ម៉ម ចិត្រា"
+  },
+  "លោក-ហួរ-គីមហុង": {
+   "name": "លោក ហួរ គីមហុង"
+  },
+  "លោក-ទូច-វុទ្ធី": {
+   "name": "លោក ទូច វុទ្ធី"
+  },
+  "chan-koksrun": {
+   "name": "Chan Koksrun"
+  },
+  "លោកស្រី-គង់-ការីណា": {
+   "name": "លោកស្រី គង់ ការីណា"
+  },
+  "លោក-លី-ទិត": {
+   "name": "លោក​ លី ទិត"
+  },
+  "ម៉ៅ-មុនីរត្ន័": {
+   "name": "ម៉ៅ មុនីរត្ន័"
+  },
+  "លោក-ស្រេង-លីន": {
+   "name": "លោក ស្រេង លីន"
+  },
+  "សហគ្រាស-ធិតា-វីរ-អេឡិចទ្រិច": {
+   "name": "សហគ្រាស ធិតា វីរ អេឡិចទ្រិច"
+  },
+  "លោក-គាវ-វុទ្ធា": {
+   "name": "លោក គាវ វុទ្ធា"
+  },
+  "tk-ev": {
+   "name": "TK EV"
+  },
+  "លោក-សំ-បូរិន": {
+   "name": "លោក សំ បូរិន"
+  },
+  "លោក-សាត់-បណ្ឌិត": {
+   "name": "លោក សាត់ បណ្ឌិត"
+  },
+  "ho-siengkhy": {
+   "name": "HO SIENGKHY"
+  },
+  "លោក-សួន-គឹមស្រ៊ុន": {
+   "name": "លោក សួន គឹមស្រ៊ុន"
+  },
+  "លឹម-លុង-ខូអិលធីឌី": {
+   "name": "លឹម លុង ខូអិលធីឌី"
+  },
+  "តាំង-គឹមយី": {
+   "name": "តាំង គឹមយី"
+  },
+  "ចាន់-ដាលីនណា": {
+   "name": "ចាន់​ ​ដាលីនណា"
+  },
+  "ven-lim-y": {
+   "name": "Ven Lim Y"
+  },
+  "សៅ-ចាន់តារា": {
+   "name": "សៅ ចាន់តារា"
+  },
+  "កែវ-ឆេងស៊ន": {
+   "name": "កែវ ឆេងស៊ន"
+  },
+  "សហគ្រាស-អេវូរេក-អេនើជី": {
+   "name": "សហគ្រាស អេវូរេក អេនើជី"
+  },
+  "លោក-លី-វុទ្ធី": {
+   "name": "លោក លី វុទ្ធី"
+  },
+  "លោកស្រី-លី-ណារុំ": {
+   "name": "លោកស្រី លី ណារុំ"
+  },
+  "លោក-សំភួន-ចេស្ដា": {
+   "name": "លោក សំភួន ចេស្ដា"
+  },
+  "ក្រុមហ៊ុន-ឡេង-ឃ្វីក-ឆាច-អ៊ីវី-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន ឡេង ឃ្វីក ឆាច អ៊ីវី ឯ.ក"
+  },
+  "សុខ-វុទ្ធាវ៉ាន": {
+   "name": "សុខ វុទ្ធាវ៉ាន"
+  },
+  "flash-x-station": {
+   "name": "Flash X Station"
+  },
+  "លោកស្រី-គុណ-មុនីរតនា": {
+   "name": "លោកស្រី គុណ មុនីរតនា"
+  },
+  "ក្រុមហ៊ុន-ប៊ីវ៉ាយឌី-ខេមបូឌា-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន ប៊ីវ៉ាយឌី (ខេមបូឌា) ឯ.ក"
+  },
+  "លោកស្រី-មូល-ផល្លី": {
+   "name": "លោកស្រី មូល ផល្លី"
+  },
+  "ក្រុមហ៊ុន-កម្ពុថេក-សឺលូសិន-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន កម្ពុថេក សឺលូសិន ឯ.ក"
+  },
+  "លោក-ឃូ-សុខចំរើន": {
+   "name": "លោក ឃូ សុខចំរើន"
+  },
+  "លោក-ស៊ូ-វីរៈវណ្ណ": {
+   "name": "លោក ស៊ូ វីរៈវណ្ណ"
+  },
+  "លោក-សេង-ពិសិដ្ឋ": {
+   "name": "លោក សេង ពិសិដ្ឋ"
+  },
+  "tep-sophatra": {
+   "name": "Tep Sophatra"
+  },
+  "ដេប៉ូតេលា-រីសាត": {
+   "name": "ដេប៉ូតេលា រីសាត"
+  },
+  "ung-penhkhim": {
+   "name": "UNG PENHKHIM"
+  },
+  "លោកស្រី-ម៉ម-ដាលីន": {
+   "name": "លោកស្រី ម៉ម ដាលីន"
+  },
+  "លោក-ជា-តិចយូ": {
+   "name": "លោក ជា តិចយូ"
+  },
+  "លោក-លីវ-សុភា": {
+   "name": "លោក លីវ សុភា"
+  },
+  "យិន-កែវពិសី": {
+   "name": "យិន កែវពិសី"
+  },
+  "លោក-លឹម-ហ៊ុយ": {
+   "name": "លោក លឹម ហ៊ុយ"
+  },
+  "លោក-ឯក-សុវណ្ណមុនី": {
+   "name": "លោក ឯក សុវណ្ណមុនី"
+  },
+  "លោកស្រី-ហុង-ម៉ីងហ្វុង": {
+   "name": "លោកស្រី ហុង ម៉ីងហ្វុង"
+  },
+  "goev": {
+   "name": "GOEV"
+  },
+  "លោក-លី-ម៉េងស៊ីម": {
+   "name": "លោក លី ម៉េងស៊ីម"
+  },
+  "sok-chomroeun": {
+   "name": "SOK CHOMROEUN"
+  },
+  "លោក-ថន-ឆាយរ៉ុង": {
+   "name": "លោក ថន ឆាយរ៉ុង"
+  },
+  "ev-svay-leu": {
+   "name": "EV SVAY LEU"
+  },
+  "389-takhmao-ev-station": {
+   "name": "389 Takhmao EV Station"
+  },
+  "bvm-ព្រៃទទឹង": {
+   "name": "BVM ព្រៃទទឹង"
+  },
+  "លោក-យិន-កែវពិសិដ្ឋ": {
+   "name": "លោក យិន កែវពិសិដ្ឋ"
+  },
+  "លោក-ជា-ម៉េងហេង": {
+   "name": "លោក ជា ម៉េងហេង"
+  },
+  "លោក-ហោ-វិឆៃ": {
+   "name": "លោក ហោ វិឆៃ"
+  },
+  "bella-energy-co-ltd": {
+   "name": "Bella Energy Co.,LTD."
+  },
+  "លោកស្រី-សេង-សម្ផស្ស": {
+   "name": "លោកស្រី សេង សម្ផស្ស"
+  },
+  "លោកស្រី-ច្រឹក-បូណ៌មី": {
+   "name": "លោកស្រី ច្រឹក បូណ៌មី"
+  },
+  "លោក-អ៊ឹង-វុទ្ធី": {
+   "name": "លោក អ៊ឹង វុទ្ធី"
+  },
+  "លោក-ឡាត់-សុខជា": {
+   "name": "លោក ឡាត់ សុខជា"
+  },
+  "khun-lyhour": {
+   "name": "KHUN LYHOUR"
+  },
+  "អ៊ុក-សាគឿន": {
+   "name": "អ៊ុក សាគឿន"
+  },
+  "say-kim-in": {
+   "name": "SAY KIM IN"
+  },
+  "លឹម-ពិសិដ្ឋ": {
+   "name": "​លឹម ពិសិដ្ឋ"
+  },
+  "top-ev-station": {
+   "name": "TOP EV Station"
+  },
+  "city-plus-station": {
+   "name": "City Plus station"
+  },
+  "នូ-ឡាយ": {
+   "name": "នូ ឡាយ"
+  },
+  "លោក-មី-សំណាង": {
+   "name": "លោក មី សំណាង"
+  },
+  "ក្រុមហ៊ុន-ផៅវ័រ-ឃ្លីន-អេនើជី-ឯ-ក": {
+   "name": "ក្រុមហ៊ុន ផៅវ័រ ឃ្លីន អេនើជី ឯ.ក"
+  },
+  "លោក-យន់-ពន្លឺ": {
+   "name": "លោក យន់ ពន្លឺ"
+  },
+  "លោកស្រី-ឡៅ-ស៊ូស៊ីម": {
+   "name": "លោកស្រី ឡៅ ស៊ូស៊ីម"
+  },
+  "លោក-អ៊ូ-សំអាត": {
+   "name": "លោក អ៊ូ សំអាត"
   }
  },
  "stations": [
   {
    "id": "uc-68ad6fb757a2260bf3d19dd3",
-   "name": "ទីតាំងទី1 (សាខាបឹងបៃតង)",
-   "lat": 11.58883,
-   "lng": 104.865442,
+   "name": "OneGO station",
+   "lat": 11.582489,
+   "lng": 104.876518,
    "connectors": [
     {
      "type": "GBT_DC",
      "kw": 320,
-     "price_khr": 1250
+     "count": 3
     },
     {
      "type": "CCS2",
      "kw": 320,
-     "price_khr": 1250
+     "count": 3
     },
     {
      "type": "GBT_DC",
-     "kw": 241,
-     "count": 4
+     "kw": 320,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1350
     },
     {
      "type": "GBT_DC",
      "kw": 240,
-     "price_khr": 1200
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 1200
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 6
     },
     {
      "type": "DC",
@@ -238,21 +647,19 @@
     },
     {
      "type": "GBT_DC",
-     "kw": 120
-    },
-    {
-     "type": "CCS2",
-     "kw": 120
+     "kw": 120,
+     "count": 2,
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 120,
+     "count": 2,
      "price_khr": 1000
     },
     {
      "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1000
+     "kw": 69
     },
     {
      "type": "CCS2",
@@ -282,9 +689,15 @@
   {
    "id": "uc-68d8c0509a7ce4015080102b",
    "name": "Evolt Energy កែងគោល",
-   "lat": 13.001076,
-   "lng": 104.563142,
+   "lat": 13.001087,
+   "lng": 104.56313,
    "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 1000
+    },
     {
      "type": "CCS2",
      "kw": 120,
@@ -308,7 +721,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "ភូមិត្រាច ភូមិកំពង់ចិនជើង ស្រុកស្ទោង ខេត្តកំពង់ធំ",
    "hours": "24/7",
    "facilities": [
@@ -337,7 +750,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ភូក-សុខផេង",
    "address": "Leu Village, Preaek Anhchanh Commune, Mukh Kampuol District",
    "hours": "24/7",
    "facilities": [
@@ -348,55 +761,69 @@
   },
   {
    "id": "uc-690d79e2847fd3c02d44a8d3",
-   "name": "EDC EP-E01",
+   "name": "EV-EDC-PS-01",
    "lat": 11.592674,
    "lng": 104.861099,
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 320
+     "kw": 320,
+     "price_khr": 1200
     },
     {
      "type": "CCS2",
-     "kw": 320
+     "kw": 320,
+     "price_khr": 1200
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "onego"
+   "operator": "edc-hq",
+   "address": "ផ្លូវលេខ១ ភូមិពាលញែក១ សង្កាត់ផ្ទះព្រៃ ក្រុងពោធិ៍សាត់ ខេត្តពោធិ៍សាត់"
   },
   {
    "id": "uc-690d7a09847fd3c02d44a8d5",
-   "name": "EDC",
-   "lat": 11.594497,
-   "lng": 104.85771,
+   "name": "EV-EDC-SR-01",
+   "lat": 13.374678,
+   "lng": 103.836925,
    "connectors": [
     {
      "type": "GBT_DC",
      "kw": 320,
-     "count": 4
+     "price_khr": 1200
     },
     {
      "type": "CCS2",
      "kw": 320,
-     "count": 2
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 320,
-     "count": 12,
-     "price_khr": 1350
-    },
-    {
-     "type": "CCS2",
-     "kw": 320,
-     "count": 12,
-     "price_khr": 1350
+     "price_khr": 1200
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "onego"
+   "operator": "edc-hq",
+   "address": "ផ្លូវជាតិលេខ៦ ភូមិគ្រួស សង្កាត់ស្វាយដង្គំ ក្រុងសៀមរាប ខេត្តសៀមរាប"
+  },
+  {
+   "id": "uc-690dac04847fd3c02d44a9a6",
+   "name": "EV-EDC-OMC-01",
+   "lat": 14.192539,
+   "lng": 103.508889,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "edc-hq",
+   "address": "ភូមិបុរីរដ្ឋបាល សង្កាត់សំរោង ក្រុងសំរោង ខេត្តឧត្ដរមានជ័យ"
   },
   {
    "id": "uc-690dac39847fd3c02d44a9a8",
@@ -426,24 +853,25 @@
   },
   {
    "id": "uc-690dac46847fd3c02d44a9aa",
-   "name": "EDC EP-E06",
+   "name": "EV-EDC-BT-01",
    "lat": 11.596541,
    "lng": 104.844988,
    "connectors": [
     {
      "type": "GBT_DC",
      "kw": 320,
-     "price_khr": 1350
+     "price_khr": 1200
     },
     {
      "type": "CCS2",
      "kw": 320,
-     "price_khr": 1350
+     "price_khr": 1200
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "onego"
+   "operator": "edc-hq",
+   "address": "ផ្លូវលេខ៣ ភូមិកម្មករ សង្កាត់ស្វាយប៉ោ ក្រុងបាត់ដំបង ខេត្តបាត់ដំបង"
   },
   {
    "id": "uc-690dac71847fd3c02d44a9ac",
@@ -494,6 +922,51 @@
    "hours": "24/7"
   },
   {
+   "id": "uc-690daca6847fd3c02d44a9b7",
+   "name": "EDC",
+   "lat": 11.594502,
+   "lng": 104.857739,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "count": 7,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "count": 5,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "onego"
+  },
+  {
+   "id": "uc-690dacb7847fd3c02d44a9c1",
+   "name": "EV-EDC-SVR-01",
+   "lat": 11.080932,
+   "lng": 105.807793,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "edc-hq",
+   "address": "ផ្លូវលេខ២០២ ភូមិមេភ្លើង សង្កាត់ស្វាយរៀង ក្រុងស្វាយរៀង ខេត្តស្វាយរៀង"
+  },
+  {
    "id": "uc-690dacde847fd3c02d44a9c5",
    "name": "EDC EP-E12",
    "lat": 11.57649,
@@ -522,6 +995,28 @@
     "coffee",
     "restaurant"
    ]
+  },
+  {
+   "id": "uc-690dacff847fd3c02d44a9c9",
+   "name": "EV-EDC-PS-02",
+   "lat": 12.524519,
+   "lng": 104.235204,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "edc-hq",
+   "address": "ផ្លូវជាតិលេខ៥ ភូមិឈើទាលខ្ពស់ ឃុំក្បាលត្រាច ស្រុកក្រគរ​ ខេត្តពោធិ៍សាត់"
   },
   {
    "id": "uc-690dad21847fd3c02d44a9d0",
@@ -576,6 +1071,72 @@
    ]
   },
   {
+   "id": "uc-690dad47847fd3c02d44a9df",
+   "name": "EV-EDC-BMC-01",
+   "lat": 11.594494,
+   "lng": 104.857691,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "edc-hq",
+   "address": "ផ្លូវ៧មករា ភូមិភ្នំបាក់ សង្កាត់ទឹកថ្លា ក្រុងសិរីសោភ័ណ ខេត្តបន្ទាយមានជ័យ"
+  },
+  {
+   "id": "uc-690dad61847fd3c02d44a9e1",
+   "name": "EV-EDC-PV-01",
+   "lat": 11.484644,
+   "lng": 105.321532,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "edc-hq",
+   "address": "ភូមិលេខ៣ សង្កាត់កំពង់លាវ ក្រុងព្រៃវែង ខេត្តព្រៃវែង"
+  },
+  {
+   "id": "uc-690dad78847fd3c02d44a9e3",
+   "name": "EV-EDC-TK-01",
+   "lat": 10.989538,
+   "lng": 104.786262,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "edc-hq",
+   "address": "ផ្លូវលេខ២៨ ភូមិ២ សង្កាត់រកាក្រៅ ក្រុងដូនកែវ ខេត្តតាកែវ"
+  },
+  {
    "id": "uc-69146076a846adca3bf84ccf",
    "name": "CGG (ស្វាយរៀង)",
    "lat": 11.144815,
@@ -594,15 +1155,15 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
    "address": "4JWP+452",
    "hours": "24/7"
   },
   {
    "id": "uc-692919cb51d928cfe9948bb2",
    "name": "ដឺស្កាយ៍អ៊ីវីពោធិ៍សាត់ (The Sky EV Pursat)",
-   "lat": 12.537588,
-   "lng": 103.910541,
+   "lat": 12.537619,
+   "lng": 103.910545,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -613,7 +1174,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ខៀវ-ម៉ាឡែន",
    "address": "Ra Village, Phet Prey Sangkat, Pursat City, Pursat Province",
    "hours": "24/7"
   },
@@ -642,7 +1203,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ឃិន-យឿន",
    "address": "៥៧៣ ផ្លុវជាតិលេខ៥ ភូមិអូរស្ដៅ​ សង្កាត់ផ្ទះព្រៃ ក្រុងពោធិ៍សាត់ ខេត្តពោធិ៍សាត់",
    "hours": "24/7",
    "facilities": [
@@ -675,7 +1236,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-អឹមវី-ស៊ុបភើឆាជើ",
    "address": "ផ្លូវ ជាតិលេខ5 ភូមិ ក្បាលថ្នល់ ឃុំ សែប ស្រុក កំពង់ត្រឡាច ខេត្ត កំពង់ឆ្នាំង",
    "hours": "24/7",
    "facilities": [
@@ -703,7 +1264,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ប៊ួយ-ពិសិដ្ឋ",
    "address": "ភូមិដង្គា សង្កាត់ផ្ទះព្រៃ ក្រុងពោធិ៍សាត់ ខេត្តពោធិ៍សាត់",
    "hours": "24/7",
    "facilities": [
@@ -731,9 +1292,12 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ហេង-វាសនា",
    "address": "បណ្តោយផ្លូវជាតិលេខ៥​ ភូមិទទឹង​ ឃុំអន្លង់ត្នោត​ ស្រុកក្រគរ​ ខេត្តពោធិ៍សាត់",
    "hours": "24/7",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/69606aed16073dd6ec986075/images/386ab6ae-9c00-417d-a4cc-ad1a11a36630.webp"
+   ],
    "note": "Contact: 012994733"
   },
   {
@@ -755,7 +1319,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-យៀប-សុគន្ធារិទ្ធ",
    "address": "Phum Chamkar Chek Khang Cheung, sangkat Phteah Prey, Pursat city, Pursat Province",
    "hours": "24/7",
    "facilities": [
@@ -788,7 +1352,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-រុន-ស្រីទូច",
    "address": "Second Ring Road, Phum Peam, Sangkat Prey Sar, Khan Dangkor,Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -815,7 +1379,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "ភូមវិមានទ្រង់ សង្កាត់ក្រាំង់ធ្នង់ ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ​",
    "hours": "24/7",
    "facilities": [
@@ -826,29 +1390,45 @@
   {
    "id": "uc-6977210ca9e771de08c0b96f",
    "name": "CGG (កំពង់សោម)",
-   "lat": 10.602556,
-   "lng": 103.528242,
+   "lat": 10.612381,
+   "lng": 103.527583,
    "connectors": [
     {
+     "type": "GBT_AC",
+     "kw": 200,
+     "price_khr": 1350
+    },
+    {
+     "type": "TYPE2",
+     "kw": 200,
+     "price_khr": 1350
+    },
+    {
      "type": "GBT_DC",
-     "kw": 180,
-     "price_khr": 1200
+     "kw": 173,
+     "count": 2,
+     "price_khr": 1050
     },
     {
      "type": "CCS2",
-     "kw": 180,
+     "kw": 173,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 173,
      "price_khr": 1200
     },
     {
      "type": "GBT_DC",
      "kw": 120,
      "count": 2,
-     "price_khr": 1050
+     "price_khr": 1150
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
    "address": "CG EV Ochheuteal Beach, JG3H+279, Ochheuteal Street 500, Preah Sihanouk",
    "hours": "24/7",
    "facilities": [
@@ -881,7 +1461,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "អាជ្ញាធរអគ្គិសនីកម្ពុជា",
    "address": "Building 762, St 113"
   },
   {
@@ -910,8 +1490,8 @@
   {
    "id": "uc-698854e031ba8366574efe8d",
    "name": "ផាន់ សំនៀង ចំការដូងប្រេង១០០ខ្នង",
-   "lat": 10.907971,
-   "lng": 103.811983,
+   "lat": 10.908068,
+   "lng": 103.811758,
    "connectors": [
     {
      "type": "CCS2",
@@ -926,7 +1506,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ផាន់-សំនៀង",
    "address": "ភូមិអូរតាហយ ឃុំស្ទឹងឆាយ ស្រុកកំពង់សីលា ខេត្តព្រះសីហនុ",
    "hours": "24/7",
    "facilities": [
@@ -949,7 +1529,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "station",
+   "operator": "កាហ្វេ-សន្តិភាព-station",
    "address": "ភូមិក្រចាបទី៣ ឃុំព្រៃខ្លា ស្រុកស្វាយអន្ទរ ខេត្តព្រៃវែង",
    "hours": "24/7",
    "facilities": [
@@ -975,7 +1555,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ផាន់-សំនៀង",
    "address": "Damnak Village, Kouk Khleang Commune, Sen Sok District",
    "hours": "24/7",
    "facilities": [
@@ -1001,7 +1581,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "hours": "24/7"
   },
   {
@@ -1023,7 +1603,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-រស់-សៃហាន់",
    "address": "Phnom Toch Cheung Village, Phnom Toch Commune, Mongkol Borey District, Banteay Meanchey Province"
   },
   {
@@ -1057,19 +1637,15 @@
    "lng": 103.531937,
    "connectors": [
     {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 800
-    },
-    {
      "type": "GBT_DC",
-     "kw": 120,
+     "kw": 180,
+     "count": 2,
      "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "hours": "24/7"
   },
   {
@@ -1082,12 +1658,12 @@
      "type": "CCS2",
      "kw": 180,
      "count": 2,
-     "price_khr": 1350
+     "price_khr": 999
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-សៅបឺរ-ផាតនើរ-ឯ-ក",
    "address": "#4451-56, St. 1121, Sangkat Phnom Penh Thmei, Khan Sen Sok, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -1115,7 +1691,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ង៉ែត-ច័ន្ទស្រីល័ក្ខណ៍",
    "hours": "24/7",
    "note": "បុគ្គលិកសាកអោយ",
    "facilities": [
@@ -1144,7 +1720,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ហុក-ស៊ីវអ៊ីម",
    "address": "ភូមិត្រពាំងអារក្ស សង្កាត់ឪឡោក ខណ្ឌកំបូល រាជធានីភ្នំពេញ",
    "hours": "24/7"
   },
@@ -1167,7 +1743,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ហុក-ស៊ីវអ៊ីម",
    "address": "ភូមិធំជើង សង្កាត់ពញាពន់ ខណ្ឌព្រែព្នៅ រាជធានីភ្នំពេញ",
    "hours": "24/7",
    "facilities": [
@@ -1194,7 +1770,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "hours": "24/7"
   },
   {
@@ -1207,12 +1783,12 @@
      "type": "GBT_DC",
      "kw": 120,
      "count": 2,
-     "price_khr": 900
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "pol-rithy-ev-station-01",
+   "operator": "ប៉ុល-ឬទ្ធី-អ៊ីវីស្តេសិន០១-pol-rithy-ev-station-01",
    "address": "ប៉ុល ដួងត្រា លក់គ្រឿង អគ្គិសនី, J4J2+RWQ",
    "hours": "24/7",
    "facilities": [
@@ -1230,23 +1806,24 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 2,
-     "price_khr": 900
+     "price_khr": 800
     },
     {
      "type": "GBT_DC",
      "kw": 180,
-     "price_khr": 900
+     "price_khr": 800
     },
     {
      "type": "CCS2",
      "kw": 180,
-     "price_khr": 900
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "pol-rithy-ev-station-01",
-   "address": "Charkkrey Village, Chobvary Commune, Preah Net Preah District, BMC"
+   "operator": "ប៉ុល-ឬទ្ធី-អ៊ីវីស្តេសិន០១-pol-rithy-ev-station-01",
+   "address": "Charkkrey Village, Chobvary Commune, Preah Net Preah District, BMC",
+   "hours": "24/7"
   },
   {
    "id": "uc-69d737fc54f4a9b8eba8d9b4",
@@ -1263,11 +1840,11 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op"
+   "operator": "លោក-សៀន-ប៊ុនយ៉ាត់"
   },
   {
    "id": "uc-69d86780efc3b4ef805cb48a",
-   "name": "EV BoRey Chey",
+   "name": "មង្គលបូរី EV POWER",
    "lat": 13.525591,
    "lng": 103.01934,
    "connectors": [
@@ -1291,8 +1868,8 @@
   {
    "id": "uc-69d88824efc3b4ef805cbcea",
    "name": "CGG Total (សៀមរាប)",
-   "lat": 13.351385,
-   "lng": 103.933306,
+   "lat": 13.351397,
+   "lng": 103.933303,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -1308,12 +1885,12 @@
      "type": "GBT_DC",
      "kw": 120,
      "count": 2,
-     "price_khr": 1050
+     "price_khr": 1150
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1346,7 +1923,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-នី-វណ្ណា",
    "address": "Chamruemphal 3 Village, Boeng Tumpun 1 Commune, Meanchey District",
    "hours": "24/7",
    "facilities": [
@@ -1373,7 +1950,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
    "address": "Canadia Bank ATM, JV4Q+R22, Total Angkor Phnom Penh Station, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -1390,66 +1967,51 @@
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 321
+     "kw": 321,
+     "price_khr": 1350
     },
     {
      "type": "GBT_DC",
      "kw": 320,
+     "count": 12,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "count": 5,
+     "price_khr": 1350
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 320
+    },
+    {
+     "type": "CCS2",
+     "kw": 320
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "count": 12,
+     "price_khr": 1350
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 14,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 61,
      "count": 4,
      "price_khr": 1350
     },
     {
      "type": "GBT_DC",
-     "kw": 320,
-     "count": 10
-    },
-    {
-     "type": "CCS2",
-     "kw": 320,
-     "count": 7
-    },
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "count": 10
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 12
-    },
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1350
-    },
-    {
-     "type": "CCS2",
      "kw": 61,
-     "count": 2
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 61,
-     "count": 2
-    },
-    {
-     "type": "CCS2",
-     "kw": 61,
-     "count": 2,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 61,
-     "count": 4,
+     "count": 6,
      "price_khr": 1350
     }
    ],
@@ -1476,7 +2038,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-សុខ-ខេម៉ា",
    "address": "Chong Thanol Village, Sangkat Ponsaing, Khan Prek Pnov, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -1503,7 +2065,8 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
+   "address": "Bayon International, National Road No. 6A, Kien Khleang Village Sangkat Chrouy Changvar",
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1530,7 +2093,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-វី-វួចនី",
    "address": "House No. 28, Village 12, Sangkat Boeung Kak 2, Khan Toul Kork, Phnom Penh",
    "hours": "24/7"
   },
@@ -1549,7 +2112,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-ស៊ីជី-អ៊ីវី-អេនើជី",
    "address": "Borribo village, JGRG+VFV, ផ្លូវលេខ ៧០៤, Preah Sihanouk",
    "hours": "24/7",
    "facilities": [
@@ -1575,7 +2138,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-វន-វង្សសុវឌ្ឍនា",
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1597,7 +2160,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-មេហ្គា-អ៊ីវី-អេនើជី",
    "address": "នៅមុខហាងកាហ្វេ Kep Local (មុខផែកោះទន្សាយ) ភូមិកែប សង្កាត់​កែប ក្រុងកែប​ ខេត្តកែប",
    "hours": "24/7",
    "facilities": [
@@ -1608,8 +2171,8 @@
   {
    "id": "uc-6a0bea3a4f75d73974c1e996",
    "name": "ស្ថានីយសាក អ៊ីវី អូរត្រេះ - Otres EV station",
-   "lat": 10.724138,
-   "lng": 103.620455,
+   "lat": 10.724044,
+   "lng": 103.620575,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -1624,7 +2187,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ប៉ែន-រិទ្ធិស័ក",
    "address": "ភូមិ01 ឃុំអូត្រេះ ស្រុកស្ទឹងហាវ ខេត្តព្រះសីហនុ",
    "hours": "24/7"
   },
@@ -1681,7 +2244,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-លឹម-ប៊ុនឡេង",
    "address": "Km 346, Phnom Village, Banteay Neang Commune, Mongkol Borey District, Banteay Meanchey Province",
    "hours": "24/7",
    "facilities": [
@@ -1733,8 +2296,14 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "National Road 4, 1 village, Lek 1 district, Preah Sihanouk city, Preah Sihanouk province"
+   "operator": "អ្នកឧកញ៉ា-កុក-អាន",
+   "address": "National Road 4, 1 village, Lek 1 district, Preah Sihanouk city, Preah Sihanouk province",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a15170d4f75d73974c420ce/images/fc825194-b912-43bc-ad62-935d7f269280.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a15170d4f75d73974c420ce/images/d85e395d-605e-4d13-bacd-88a15cd96b2f.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a15170d4f75d73974c420ce/images/7daf4ccd-8559-46dd-96be-7a3885bb7edf.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a15170d4f75d73974c420ce/images/622a3d68-289d-49f9-96e3-7302d8cd4860.webp"
+   ]
   },
   {
    "id": "uc-6a1cefd74f75d73974c60f60",
@@ -1758,6 +2327,10 @@
    "app": "UnifyCharge",
    "operator": "srs-ev-station",
    "address": "Phsar Leu Village, Phsar Chhnang Sangkat, Kampong Chhnang Municipality, Kampong Chhnang Province",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ab9c8af81ba4905e92bcd6c/images/d50cb6ba-5aa1-43c0-ae66-f4a929ae4503.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ab9c8af81ba4905e92bcd6c/images/863a0d09-53c3-4ad7-b9e3-3cd35e874df1.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1789,7 +2362,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-អ៊ាប-ទ្រី",
    "address": "Chrok Chambaok Village, Chiab Commune, Tboung Khmum District",
    "hours": "24/7",
    "note": "បុគ្គលិកសាកអោយ",
@@ -1821,7 +2394,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1849,7 +2422,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ស៊ឹម-សិរីវុឌ្ឍី",
    "address": "ភូមិឆាយលូក ឃុំសូរសោម ស្រុកវាលវែង ខេត្តពោធ៍សាត់",
    "hours": "24/7",
    "facilities": [
@@ -1861,9 +2434,19 @@
   {
    "id": "uc-6a2e0f6273ed6762e151e91d",
    "name": "Pich EV Station",
-   "lat": 12.259336,
-   "lng": 104.672333,
+   "lat": 12.259305,
+   "lng": 104.672351,
    "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 900
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 900
+    },
     {
      "type": "GBT_DC",
      "kw": 180,
@@ -1877,7 +2460,10 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-មាស-ស្រីពេជ្រ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a2dfac273ed6762e151e20c/images/4ebf5ee3-e198-4f66-85c2-404eb650db19.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1895,22 +2481,27 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 4,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "GBT_DC",
      "kw": 120,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "CCS2",
      "kw": 120,
-     "price_khr": 800
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ម៉ៅ-យ៉េត",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a30e62e73ed6762e152866d/images/d6930bc3-c1d4-4aa7-ac8c-4c65879d37e5.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a30e62e73ed6762e152866d/images/736c3a4a-da7d-4c10-a9bb-ea2b3db4a776.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a30e62e73ed6762e152866d/images/9aec1e06-b4f6-41f8-a454-f0a7a0e36615.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1936,7 +2527,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ប៉ុល-សុធាវី",
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -1962,7 +2553,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-លន់-ស្រីភ័ស្ស",
    "address": "Rachanokol Village, Stung Treng Sangkat, Stung Treng City, Stung Treng Province",
    "hours": "24/7",
    "facilities": [
@@ -1978,17 +2569,17 @@
     {
      "type": "CCS2",
      "kw": 180,
-     "price_khr": 1200
+     "price_khr": 1000
     },
     {
      "type": "GBT_DC",
      "kw": 180,
-     "price_khr": 1200
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-តែ-គឹមថេង",
    "hours": "24/7",
    "facilities": [
     "lounge"
@@ -2013,7 +2604,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-សៅរ៍-ច័ន្ទកណ្ណិកា",
    "hours": "24/7",
    "facilities": [
     "restaurant"
@@ -2034,7 +2625,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-ស៊ីជី-អ៊ីវី-អេនើជី",
    "address": "Cheung Khall Village, Khammang Rieng Commune, Tbong Khmum District",
    "hours": "24/7",
    "parking": "1,500 ៛",
@@ -2047,19 +2638,19 @@
   {
    "id": "uc-6a3a3d9373ed6762e1548728",
    "name": "CGEV ក្រគរ ពោធិសាត់ 80KW",
-   "lat": 12.532556,
+   "lat": 12.532495,
    "lng": 104.20938,
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 80,
+     "kw": 120,
      "count": 2,
-     "price_khr": 1350
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-ស៊ីជី-អ៊ីវី-អេនើជី",
    "address": "Sangkat Boeung Kork , Khan Toul Kork , Phnom Penh",
    "hours": "24/7",
    "parking": "1,500 ៛",
@@ -2082,7 +2673,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "ផ្លូវលេខ១០០៧ សង្កាត់ភ្នំពេញថ្មី ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ",
    "hours": "24/7",
    "facilities": [
@@ -2092,9 +2683,19 @@
   {
    "id": "uc-6a3c877473ed6762e154e61e",
    "name": "RS Energy",
-   "lat": 12.256855,
-   "lng": 105.99995,
+   "lat": 12.256857,
+   "lng": 105.999954,
    "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1100
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1100
+    },
     {
      "type": "GBT_DC",
      "kw": 180,
@@ -2104,8 +2705,12 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ម៉ុង-សិរីរ័ត្ន",
    "address": "Prek Saman commune, Dei Thmey village, Chhlong district, Kratie province",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a3c875773ed6762e154e615/images/4f71e931-9d05-4758-94df-23f91e1bd7bc.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a3c875773ed6762e154e615/images/a72325dd-587f-49af-8b29-3aa9f3b2d3a7.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet"
@@ -2136,7 +2741,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ពៅ-រ៉ាវី",
    "address": "Pursat Century Hotel",
    "hours": "24/7",
    "facilities": [
@@ -2162,7 +2767,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-តាន់-ឧត្តមនោ",
    "address": "Kompong Pranak KrongPreah Vihar Preah Vihear Province",
    "hours": "24/7"
   },
@@ -2172,6 +2777,12 @@
    "lat": 12.634919,
    "lng": 103.728279,
    "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    },
     {
      "type": "CCS2",
      "kw": 180,
@@ -2185,7 +2796,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ស៊ឹម-មួយគា",
    "address": "boengkna village bakan district Pursat province",
    "hours": "24/7",
    "facilities": [
@@ -2212,7 +2823,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-វង់-ជាឆ្ឆ័យ",
    "address": "Street 2004, Trapaing Lvea Village, Kakap Commune, Por Sen Chey District",
    "hours": "24/7",
    "facilities": [
@@ -2238,7 +2849,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ម៉ិច-សម្ផស្ស",
    "address": "Plum Khor 1 Village, Sangkat Chang Chamres 2, Khan Russey Keo",
    "hours": "24/7",
    "facilities": [
@@ -2247,7 +2858,7 @@
   },
   {
    "id": "uc-6a43333673ed6762e1564847",
-   "name": "EV STATION PLUS Phnom Penh Thmei",
+   "name": "EV Station Pluz Phnom Penh Thmei",
    "lat": 11.574522,
    "lng": 104.885773,
    "connectors": [
@@ -2264,7 +2875,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
    "address": "Phnom Penh Thmei, Sensok, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -2280,17 +2891,17 @@
     {
      "type": "GBT_DC",
      "kw": 160,
-     "price_khr": 1200
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 160,
-     "price_khr": 1200
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ថា-រ៉ា",
    "address": "Andoung Tuek Village, Andoung Tuek Commune, Botum Sakor District",
    "hours": "24/7",
    "facilities": [
@@ -2323,15 +2934,20 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-សរ-ម៉ីលី",
    "address": "Krang Angkrang Village, Krang Thnong Commune, Sen Sok District",
    "hours": "24/7",
    "facilities": [
-    "toilet",
-    "wifi",
-    "lounge",
     "coffee",
-    "restaurant"
+    "wifi",
+    "toilet",
+    "lounge"
+   ],
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a448a9c73ed6762e1568a95/images/ba45ba8e-e9bb-42ca-92b7-c4226393e320.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a448a9c73ed6762e1568a95/images/62d49cac-315f-4907-bcda-9b0320d2548b.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a448a9c73ed6762e1568a95/images/ccd2e4d2-e5f8-429c-91e6-ab0e546f06de.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a448a9c73ed6762e1568a95/images/695b0f9e-284f-4314-af27-97f1accfb474.webp"
    ]
   },
   {
@@ -2343,17 +2959,17 @@
     {
      "type": "GBT_DC",
      "kw": 160,
-     "price_khr": 1200
+     "price_khr": 900
     },
     {
      "type": "CCS2",
      "kw": 160,
-     "price_khr": 1200
+     "price_khr": 900
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ឈន-ជីងជីង",
    "address": "Phum Tnal Cheat, Khum Baray, Baray District",
    "hours": "24/7",
    "facilities": [
@@ -2380,7 +2996,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-លឹម-សុរីតា",
    "address": "ផ្ទះលេខ 352 ផ្លូវ 371សង្កាត់ បឹងទំពន់ ខណ្ធ មានជ័យ រាជធានីភ្នំពេញ"
   },
   {
@@ -2402,7 +3018,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-សារឿន-សុខហៀង",
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -2419,28 +3035,51 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 2,
-     "price_khr": 1200
+     "price_khr": 1000
     },
     {
      "type": "GBT_DC",
      "kw": 200,
-     "price_khr": 1200
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 200,
-     "price_khr": 1200
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-គ្រុយ-សុខឡេង",
    "address": "ភូមិស្ពឺលិច ឃុំស្ពឺ ស្រុកចំការលើ ខេត្តកំពង់ចាម",
    "hours": "24/7",
    "facilities": [
     "toilet",
     "coffee"
    ]
+  },
+  {
+   "id": "uc-6a4b134973ed6762e157f319",
+   "name": "SM EV Charging",
+   "lat": 11.562251,
+   "lng": 104.834699,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 990
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 990
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "sm-ev-charging",
+   "address": "ភូមិត្រពំាងសំព័រ សង្កាត់គោករកា ខណ្ឌព្រែកព្នៅ ភ្នំពេញ​"
   },
   {
    "id": "uc-6a4b1d7473ed6762e157f673",
@@ -2461,7 +3100,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-សៅរ៍-ច័ន្ទកណ្ណិកា",
    "address": "FVHW+472, Chamkar Doung Street (217), Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -2487,7 +3126,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ឡេង-សុខលាង",
    "address": "Prek takev village, Kean Svay commune , Kandal province",
    "hours": "24/7",
    "facilities": [
@@ -2517,16 +3156,22 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ធុច-សុវណ្ណសិកា",
    "address": "Sangkat 4, Khan Metipheap,Sihanouk",
    "hours": "24/7"
   },
   {
    "id": "uc-6a4e153573ed6762e1589664",
    "name": "តេលា គោកទន្លាប់ EV KOUK THMLOAB",
-   "lat": 13.481807,
-   "lng": 103.012974,
+   "lat": 13.482216,
+   "lng": 103.012736,
    "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "count": 2,
+     "price_khr": 900
+    },
     {
      "type": "GBT_DC",
      "kw": 240,
@@ -2540,7 +3185,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ចៅ-ប៉ែត",
    "address": "Kok Thmloab,Banteay Neang,Mongkol Borei,Banteay Meanchey",
    "hours": "24/7",
    "facilities": [
@@ -2558,29 +3203,29 @@
      "type": "GBT_DC",
      "kw": 180,
      "count": 2,
-     "price_khr": 1000
+     "price_khr": 800
     },
     {
      "type": "GBT_DC",
      "kw": 138,
      "count": 2,
-     "price_khr": 1000
+     "price_khr": 800
     },
     {
      "type": "GBT_DC",
      "kw": 120,
      "count": 2,
-     "price_khr": 1000
+     "price_khr": 800
     },
     {
      "type": "CCS2",
-     "kw": 69,
-     "price_khr": 1000
+     "kw": 38,
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ប៉ុល-សុធាវី",
    "address": "Street 315, Sangkat Boeung Kak 2, Khan Toul Kork, Phnom Penh",
    "hours": "24/7",
    "note": "បុគ្គលិកសាកអោយ",
@@ -2606,7 +3251,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "Trapeang Chong,Trapeang Chong, Bakan,Pusat",
    "hours": "24/7"
   },
@@ -2620,17 +3265,17 @@
      "type": "GBT_DC",
      "kw": 181,
      "count": 3,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "CCS2",
      "kw": 181,
-     "price_khr": 800
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ផាន-ច័ន្ទលិកា",
    "address": "Tuol Pong Ro Village, Chaom Chao Ti Mouy Commune, Po Senchey District",
    "hours": "24/7"
   },
@@ -2655,8 +3300,14 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "Prayut, Puok, Puok, Siem Reap"
+   "operator": "លោក-ខ្ទីង-ស៊ុកបូណាន់",
+   "address": "Prayut, Puok, Puok, Siem Reap",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart"
+   ]
   },
   {
    "id": "uc-6a51bef701e06a71c97e9362",
@@ -2700,12 +3351,12 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 2,
-     "price_khr": 1250
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ឆាចផ្លាស-ខេមបូឌា-ឯ-ក",
    "address": "Street 598, Sangkat Chrang Chomres I, Khan Russeykeo, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -2733,9 +3384,14 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ច័ន្ទ-ផល្លី",
    "address": "ផ្ទះលេខ 173 ផ្លូវលេខ 7.63 ភូមិរាជានុកូល សង្កាត់ស្ទឹងត្រែង ក្រុងស្ទឹងត្រែង ខេត្តស្ទឹងត្រែង",
    "hours": "24/7",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a54962701e06a71c97f5e4b/images/a0d2410e-08d6-4faa-8e59-ff1d89b09938.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a54962701e06a71c97f5e4b/images/3dc0ece3-8681-4fd0-8bd0-842f255eed5b.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a54962701e06a71c97f5e4b/images/d98077ef-404e-4680-b1fb-cf5380c0f4c3.webp"
+   ],
    "facilities": [
     "lounge"
    ]
@@ -2759,7 +3415,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-បុង-ខឿន",
    "address": "Prongoey Ti2,Thma Poun,Kanhchriech,Prey Veng"
   },
   {
@@ -2768,6 +3424,17 @@
    "lat": 11.263715,
    "lng": 105.293386,
    "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    },
     {
      "type": "GBT_DC",
      "kw": 120,
@@ -2781,7 +3448,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ផល-សុខជា",
    "address": "01 Prek ksay,Pheamro,Prey Veng",
    "hours": "24/7",
    "facilities": [
@@ -2833,11 +3500,36 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-តាំង-ម៉េងគាត",
    "address": "Village 5, Sangkat Veal Vong, Kampong Cham Municipality, Kampong Cham Province, Cambodia",
    "hours": "24/7",
    "facilities": [
     "toilet"
+   ]
+  },
+  {
+   "id": "uc-6a5dcae0cbe22584911e4f41",
+   "name": "BIB EV Station",
+   "lat": 13.674571,
+   "lng": 102.561915,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "bib-ev-station",
+   "address": "ក្បាលស្ពាន១ អូជ្រៅ ក្រុងប៉ោយប៉ែត បន្ទាយមាជ័យ",
+   "hours": "24/7",
+   "note": "បុគ្គលិកសាកអោយ",
+   "facilities": [
+    "staff",
+    "coffee",
+    "restaurant"
    ]
   },
   {
@@ -2859,7 +3551,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-នួន-បញ្ញា",
    "address": "01 Khvet thom,Prey chhor,kompong cham",
    "hours": "24/7"
   },
@@ -2882,7 +3574,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ជីវ-ហ៊ុយចេង",
    "address": "Krang Por Tep ,Roka Thom,Chbar Mon,Kompong Spue",
    "hours": "24/7",
    "facilities": [
@@ -2904,18 +3596,18 @@
     },
     {
      "type": "CCS2",
-     "kw": 80,
+     "kw": 160,
      "price_khr": 1000
     },
     {
      "type": "GBT_DC",
-     "kw": 80,
+     "kw": 160,
      "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ហុង-ម៉ីងស៊ីង",
    "address": "ភូមិ ក្តីចាស់ សង្កាត់ បាក់ខែង ខណ្ឌ ជ្រោយចង្វារ រាជធានី ភ្នំពេញ",
    "hours": "24/7",
    "facilities": [
@@ -2954,8 +3646,8 @@
   {
    "id": "uc-6a6422a6cbe22584911fefd6",
    "name": "Tela Stoung EV Station",
-   "lat": 12.934366,
-   "lng": 104.575134,
+   "lat": 12.927623,
+   "lng": 104.581824,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -2976,8 +3668,13 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "Stoung"
+   "operator": "លោក-ចាន់-តារា",
+   "address": "Stoung",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee"
+   ]
   },
   {
    "id": "uc-6a66d37ccbe225849120cd40",
@@ -2989,7 +3686,7 @@
      "type": "GBT_DC",
      "kw": 200,
      "count": 2,
-     "price_khr": 1100
+     "price_khr": 900
     }
    ],
    "src": "unifycharge",
@@ -3026,7 +3723,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ម៉ម-ចិត្រា",
    "address": "National Road 4, Thnal bombek, chaom chau, posenchey, phom penh",
    "hours": "24/7",
    "facilities": [
@@ -3053,7 +3750,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ហួរ-គីមហុង",
    "address": "Phomongkol Village, Sangkat Preaek Phnov, Khan Preaek Phnov, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -3081,8 +3778,31 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ទូច-វុទ្ធី",
    "address": "Preyveng Khangkert, Preyveng, Dangkor, Phnom Penh"
+  },
+  {
+   "id": "uc-6a73eef0dd37e37c15e4b07d",
+   "name": "Chan Koksrun",
+   "lat": 11.453508,
+   "lng": 104.921805,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 750
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 5,
+     "price_khr": 750
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "chan-koksrun",
+   "address": "Prek Thleng JerngEak Dong Kao Phnom penh"
   },
   {
    "id": "uc-6a73ffe5dd37e37c15e4d4c6",
@@ -3121,23 +3841,29 @@
      "type": "GBT_DC",
      "kw": 241,
      "count": 4,
-     "price_khr": 850
+     "price_khr": 800
     },
     {
      "type": "GBT_DC",
      "kw": 120,
-     "price_khr": 850
+     "price_khr": 800
     },
     {
      "type": "CCS2",
      "kw": 120,
-     "price_khr": 850
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
    "operator": "mean-vichet",
    "address": "Spean kpous, Kilometer 6Russey keo,Phmon Penh Market",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a755537dd37e37c15e6dd22/images/0a6fd1a4-8009-4fab-b2d0-3005c21603fb.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a755537dd37e37c15e6dd22/images/ce6ed4ea-bf46-4e54-8fa4-90e48522b691.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a755537dd37e37c15e6dd22/images/9ae9532e-626c-4730-9ea7-31e955b4a9ec.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a755537dd37e37c15e6dd22/images/a83064bf-e093-4841-92d5-cbdda7746062.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet"
@@ -3153,24 +3879,27 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 2,
-     "price_khr": 930
+     "price_khr": 980
     },
     {
      "type": "GBT_DC",
      "kw": 160,
-     "price_khr": 930
+     "price_khr": 980
     },
     {
      "type": "CCS2",
      "kw": 160,
-     "price_khr": 930
+     "price_khr": 980
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-គង់-ការីណា",
    "address": "Svaypak Str 598, Svaypak,Russey Keo ,Phnom Penh",
    "hours": "24/7",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a7aed7cdd37e37c15f07f40/images/03078d30-d1eb-426a-ab6e-550b355684a0.webp"
+   ],
    "facilities": [
     "toilet",
     "coffee"
@@ -3195,26 +3924,12 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "Krong Battambang"
-  },
-  {
-   "id": "uc-6a7c01b0dd37e37c15f1fbf8",
-   "name": "CGG-OCIC",
-   "lat": 11.660139,
-   "lng": 104.909685,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1100
-    }
-   ],
-   "src": "unifycharge",
-   "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
-   "address": "ភូមិព្រែកលៀប សង្កាត់ព្រែកលៀប ខណ្ឌជ្រោយចង្វា រាជធានីភ្នំពេញ"
+   "operator": "លោក-លី-ទិត",
+   "address": "Krong Battambang",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a7be1e9dd37e37c15f1a55c/images/2b5b2384-67db-4ec3-9693-0b1d320767ab.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a7be1e9dd37e37c15f1a55c/images/d8819363-35ec-4dd5-945f-990b3014eb03.webp"
+   ]
   },
   {
    "id": "uc-6a7c19a1eeaaed28bffa3ce2",
@@ -3230,8 +3945,13 @@
     {
      "type": "GBT_DC",
      "kw": 200,
-     "count": 6,
+     "count": 4,
      "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 200,
+     "count": 2
     }
    ],
    "src": "unifycharge",
@@ -3597,8 +4317,13 @@
    "connectors": [
     {
      "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
      "kw": 120,
-     "count": 3,
      "price_khr": 1000
     },
     {
@@ -3609,8 +4334,13 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ម៉ៅ-មុនីរត្ន័",
    "address": "៤ច្រាំងចំរេះទី១ឬស្សីកែវភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a7d2a0cdd37e37c15f3a17e/images/fba27aa6-88c9-48e2-92a9-78b31a0d9102.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a7d2a0cdd37e37c15f3a17e/images/58386311-a990-4436-b8e2-7a147850a8c2.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a7d2a0cdd37e37c15f3a17e/images/aa8be220-4867-4586-a889-67fb08ff3b41.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -3644,7 +4374,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ស្រេង-លីន",
    "address": "National Road 6 km 76, Sromor, Sromor, Cheung Prey, Kampong Cham",
    "hours": "24/7",
    "facilities": [
@@ -3668,7 +4398,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-ធិតា-វីរ-អេឡិចទ្រិច",
    "address": "អរិយក្សត្រ, អរិយក្សត្រ, អរិយក្សត្រ, កណ្តាល",
    "hours": "24/7",
    "facilities": [
@@ -3714,7 +4444,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-គាវ-វុទ្ធា",
    "address": "Ou Spean, Speanmeanchey, Seanmonorom",
    "hours": "24/7",
    "facilities": [
@@ -3722,6 +4452,28 @@
     "restaurant",
     "hotel"
    ]
+  },
+  {
+   "id": "uc-6a828473fc71a11558252556",
+   "name": "TK EV",
+   "lat": 11.58651,
+   "lng": 104.898298,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 60,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 60,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "tk-ev",
+   "address": "៣, បឹងកក់ទី​ 1, ទួលគោក, ភ្នំពេញ"
   },
   {
    "id": "uc-6a83c9e715bac408d8a1ebae",
@@ -3733,12 +4485,12 @@
      "type": "GBT_DC",
      "kw": 180,
      "count": 2,
-     "price_khr": 1000
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "សង្កាត់ទួលសង្កែ ខណ្ឌឫស្សីកែវ រាជធានីភ្នំពេញ",
    "hours": "24/7",
    "facilities": [
@@ -3794,7 +4546,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-សំ-បូរិន",
    "address": "ឡឥដ្ឋ, កំពង់ប្រណាក, ព្រះវិហារ, ព្រះវិហារ",
    "hours": "24/7",
    "facilities": [
@@ -3825,28 +4577,15 @@
    "app": "UnifyCharge",
    "operator": "ck-ev02",
    "address": "ផ្លូវភូមិតាឡី",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a87aa976aee4f92d9617e1d/images/53104785-86f4-4c26-96f5-67da2da140fb.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a87aa976aee4f92d9617e1d/images/ddcde668-ced1-4392-a39b-d10277202101.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a87aa976aee4f92d9617e1d/images/8b6f131e-5ef0-4e15-8ed6-3fada01d7e86.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "lounge"
    ]
-  },
-  {
-   "id": "uc-6a87cc066aee4f92d961e296",
-   "name": "Total Energies Battambang 4",
-   "lat": 13.055446,
-   "lng": 103.265052,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1000
-    }
-   ],
-   "src": "unifycharge",
-   "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
-   "address": "ពងឆ្កា, អន្លង់វិល, សង្កែ, បាត់ដំបង"
   },
   {
    "id": "uc-6a8c3437beab010f9979d30b",
@@ -3889,7 +4628,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-សាត់-បណ្ឌិត",
    "address": "8, Boeung Keng Kang I, Boeung Keng Kang, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -3907,22 +4646,22 @@
      "type": "GBT_DC",
      "kw": 241,
      "count": 2,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "CCS2",
      "kw": 160,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "GBT_DC",
      "kw": 160,
-     "price_khr": 800
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ផាន-ច័ន្ទលិកា",
    "address": "Prek Takong2Chak Angre LeuMeancheyPhnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -3934,8 +4673,8 @@
   {
    "id": "uc-6a8e7c790d2e663329410370",
    "name": "C-Mart Sensok",
-   "lat": 11.593133,
-   "lng": 104.850588,
+   "lat": 11.593086,
+   "lng": 104.850622,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -3947,12 +4686,35 @@
    "src": "unifycharge",
    "app": "UnifyCharge",
    "operator": "khmer-ev",
-   "address": "CMart SENSOK/សំរោងទាវ សង្កាត់ក្រាំងធ្នង់ ខណ្ឌ",
+   "address": "CMart SENSOK/សំរោងទាវ សង្កាត់ក្រាំងធ្នង់",
    "hours": "24/7",
    "facilities": [
     "mart",
     "restaurant"
    ]
+  },
+  {
+   "id": "uc-6a8ea598beab010f997e110b",
+   "name": "CITY CHARGE 371",
+   "lat": 11.522059,
+   "lng": 104.901668,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ho-siengkhy",
+   "address": "ម័ល, ដង្កោ, ដង្កោ, ភ្នំពេញ"
   },
   {
    "id": "uc-6a9292ac2f6f934cc30e79f1",
@@ -3969,7 +4731,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ប៉ុល-សុធាវី",
    "address": "អាហារដ្ឋាន និងកាហ្វេ ស៊ីអេច កំពង់ស្ពឺ",
    "hours": "24/7",
    "facilities": [
@@ -3986,25 +4748,26 @@
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 241,
-     "price_khr": 1000
+     "kw": 240,
+     "count": 3,
+     "price_khr": 800
     },
     {
      "type": "CCS2",
-     "kw": 241,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
      "kw": 240,
-     "count": 2,
-     "price_khr": 1000
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-សួន-គឹមស្រ៊ុន",
    "address": "Domnek thom,Stung Meanchey 2,Meanchey,Phnom Penh",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a929eb52f6f934cc30ea97c/images/10268baa-527e-4bec-94cb-2a17ffb6b817.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a929eb52f6f934cc30ea97c/images/6693fc9d-0a62-4d0f-a4c9-ff047e09a7e3.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a929eb52f6f934cc30ea97c/images/d1f80a60-3f09-49d2-8595-f53d993d750c.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a929eb52f6f934cc30ea97c/images/e8a2279d-329a-4c51-9eac-f59e88a067f5.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet"
@@ -4013,19 +4776,35 @@
   {
    "id": "uc-6a97eecf2f6f934cc3181ab8",
    "name": "KWIK CHARGE EV STATION",
-   "lat": 11.594596,
-   "lng": 104.857683,
+   "lat": 10.98903,
+   "lng": 104.773953,
    "connectors": [
     {
      "type": "GBT_DC",
      "kw": 240,
-     "count": 2
+     "count": 2,
+     "price_khr": 950
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 950
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 950
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
    "operator": "sun-sydollar",
-   "address": "PSAR TAKAO,OKA KNORNG,DAUNKEO,TAKEO"
+   "address": "Psar Takao, Roka Knorng ,DAUN KEO,TAKEO",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a97eea62f6f934cc3181a5b/images/86bf2c95-b854-4d9e-890a-8a0ab7c33b46.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a97eea62f6f934cc3181a5b/images/c590e789-c0ea-4630-9a03-b0610633929c.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a97eea62f6f934cc3181a5b/images/6f6a95a8-8f83-4086-941c-66625d36fa28.webp"
+   ]
   },
   {
    "id": "uc-6a98ea742f6f934cc3197d69",
@@ -4046,7 +4825,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ខ្ទីង-ស៊ុកបូណាន់",
    "address": "Dountro, Lvea,pouk, Siem reap",
    "hours": "24/7",
    "facilities": [
@@ -4106,6 +4885,11 @@
    "operator": "sun-kimly",
    "address": "Tomnob 1, Phnom Penh Thmey, Sen Sok, Phnom Penh",
    "hours": "24/7",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a9be4f681ba4905e9ec8ef0/images/451f44ad-0fde-400a-8fa1-89c3a65e5278.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a9be4f681ba4905e9ec8ef0/images/9162ae9d-047a-4c40-a3be-da4eceaaacb3.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6a9be4f681ba4905e9ec8ef0/images/13d790b4-fe01-47f5-b181-e7a55aa6f32f.webp"
+   ],
    "facilities": [
     "lounge",
     "coffee",
@@ -4261,17 +5045,17 @@
     {
      "type": "GBT_DC",
      "kw": 240,
-     "price_khr": 1000
+     "price_khr": 750
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 1000
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "Phum Rung, Khum Tropeang Svay, Kampong Svay District, Kampong Thom Province",
    "hours": "24/7",
    "facilities": [
@@ -4287,12 +5071,18 @@
     {
      "type": "GBT_DC",
      "kw": 240,
-     "price_khr": 1200
+     "price_khr": 750
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 1200
+     "price_khr": 750
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 2,
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
@@ -4322,6 +5112,12 @@
    "app": "UnifyCharge",
    "operator": "nhoek-rothmuny",
    "address": "Krang Angkrang Village,Sangkat Krang Thnong,Khan Sen Sok ,Phnom Penh",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aa8e59881ba4905e906ce16/images/4d200218-02ec-4865-987d-4bfeeaa46f61.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aa8e59881ba4905e906ce16/images/b2d5583c-d627-4cdb-824d-90a95f819b34.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aa8e59881ba4905e906ce16/images/20f47fe5-b313-423d-bd54-19d9ed7a17b1.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aa8e59881ba4905e906ce16/images/5ff26615-deb6-408d-bf4b-6285eba2f392.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -4338,17 +5134,17 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 2,
-     "price_khr": 850
+     "price_khr": 1000
     },
     {
      "type": "GBT_DC",
      "kw": 120,
-     "price_khr": 850
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 120,
-     "price_khr": 850
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
@@ -4365,12 +5161,20 @@
     {
      "type": "CCS2",
      "kw": 120,
-     "count": 2
+     "price_khr": 1000
     },
     {
      "type": "GBT_DC",
      "kw": 120,
-     "count": 2
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 120
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120
     },
     {
      "type": "CCS2",
@@ -4385,7 +5189,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លឹម-លុង-ខូអិលធីឌី",
    "address": "ភូមិស្រះស្រង់, សង្កាត់ព្រៃញី, ពោធិ៍សាត់, ពោធិ៍សាត់",
    "hours": "24/7",
    "note": "បុគ្គលិកសាកអោយ",
@@ -4406,12 +5210,12 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 3,
-     "price_khr": 800
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 800
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
@@ -4427,19 +5231,19 @@
   {
    "id": "uc-6aacf2e8b2585738587d44d3",
    "name": "Battambang - VET Charging Station",
-   "lat": 13.096491,
+   "lat": 13.096544,
    "lng": 103.207925,
    "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 10,
-     "price_khr": 1200
-    },
     {
      "type": "CCS2",
      "kw": 120,
      "count": 2,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 10,
      "price_khr": 1200
     }
    ],
@@ -4759,8 +5563,8 @@
   {
    "id": "uc-6ab1f02781ba4905e9195726",
    "name": "MONORUM EV STATION",
-   "lat": 12.553741,
-   "lng": 103.915305,
+   "lat": 12.553584,
+   "lng": 103.915447,
    "connectors": [
     {
      "type": "CCS2",
@@ -4775,7 +5579,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-ស៊ឹម-សិរីវុឌ្ឍី",
    "address": "Dang keo, Pteas Prey, Krung Pursat, Pursat"
   },
   {
@@ -4803,7 +5607,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "តាំង-គឹមយី",
    "address": "ទំនាប, តាមុឺន, ថ្មគោល, បាត់ដំបង",
    "hours": "24/7",
    "facilities": [
@@ -4813,8 +5617,8 @@
   {
    "id": "uc-6ab3973e81ba4905e91d5582",
    "name": "Epower",
-   "lat": 11.601074,
-   "lng": 104.854884,
+   "lat": 11.601002,
+   "lng": 104.854711,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -4844,13 +5648,11 @@
     },
     {
      "type": "GBT_DC",
-     "kw": 120,
-     "count": 2
+     "kw": 120
     },
     {
      "type": "CCS2",
-     "kw": 120,
-     "count": 2
+     "kw": 120
     },
     {
      "type": "GBT_DC",
@@ -5408,17 +6210,17 @@
      "type": "GBT_DC",
      "kw": 160,
      "count": 2,
-     "price_khr": 1000
+     "price_khr": 800
     },
     {
      "type": "GBT_DC",
      "kw": 120,
-     "price_khr": 1000
+     "price_khr": 800
     },
     {
      "type": "CCS2",
      "kw": 120,
-     "price_khr": 1000
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
@@ -5452,6 +6254,9 @@
    "app": "UnifyCharge",
    "operator": "suong-sreymet",
    "address": "Trapaing Raing,Angkor Meas, Dang Tong, Kampot",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ab632ad81ba4905e9238c3b/images/8f2f6d20-1a33-4af6-9c5f-664a4b4704ec.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "toilet",
@@ -5477,25 +6282,25 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ប៉ុល-សុធាវី",
    "address": "ផូមិរំលាង ឃុំវល្លិសរ ស្រុកសំរោងទង ខេត្តកំពង់ស្ដឺ"
   },
   {
    "id": "uc-6ab884e381ba4905e928ca07",
    "name": "3E Power Technology Co.,Ltd",
-   "lat": 11.242313,
-   "lng": 104.699427,
+   "lat": 11.242387,
+   "lng": 104.699403,
    "connectors": [
     {
      "type": "GBT_DC",
      "kw": 240,
-     "count": 6,
+     "count": 5,
      "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "count": 2,
+     "count": 3,
      "price_khr": 1000
     }
    ],
@@ -5503,6 +6308,9 @@
    "app": "UnifyCharge",
    "operator": "3e-power-technology-co-ltd",
    "address": "អង្គសុគន្ធា,មហាឬស្សី,គងពិសី,កំពង់ស្ពឺ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ab884d581ba4905e928c99a/images/5eecca7b-ee82-475c-b3ae-1279604c5208.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "restaurant"
@@ -5596,12 +6404,12 @@
     {
      "type": "GBT_DC",
      "kw": 240,
-     "price_khr": 1000
+     "price_khr": 980
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 1000
+     "price_khr": 980
     }
    ],
    "src": "unifycharge",
@@ -5612,32 +6420,6 @@
    "facilities": [
     "toilet",
     "coffee"
-   ]
-  },
-  {
-   "id": "uc-6abb15db81ba4905e92e9b28",
-   "name": "CGG TOTAL KOH NOREA",
-   "lat": 11.547326,
-   "lng": 104.95378,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1100
-    }
-   ],
-   "src": "unifycharge",
-   "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
-   "address": "Koh Norea, Niroth, Chbar Ompov, Phnom Pehn",
-   "hours": "24/7",
-   "note": "បុគ្គលិកសាកអោយ",
-   "facilities": [
-    "staff",
-    "toilet",
-    "coffee",
-    "mart"
    ]
   },
   {
@@ -5669,9 +6451,15 @@
   {
    "id": "uc-6abb235381ba4905e92ec6a5",
    "name": "ស្ថានីយសាកថ្ម លីបណា កំពង់ធំ",
-   "lat": 11.620371,
-   "lng": 104.894968,
+   "lat": 12.755445,
+   "lng": 104.90386,
    "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 200,
+     "count": 2,
+     "price_khr": 1150
+    },
     {
      "type": "GBT_DC",
      "kw": 120,
@@ -5681,8 +6469,13 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "ផ្លូវជាតិ6Aរូង,​ ត្រពាំងឬស្សី, កំពង់ស្វាយ, កំពង់ធំ"
+   "operator": "ចាន់-ដាលីនណា",
+   "address": "ផ្លូវជាតិ6Aរូង,​ ត្រពាំងឬស្សី, កំពង់ស្វាយ, កំពង់ធំ",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "restaurant"
+   ]
   },
   {
    "id": "uc-6abb2a3981ba4905e92ee16e",
@@ -5692,13 +6485,7 @@
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 41,
-     "count": 2,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 41,
+     "kw": 40,
      "count": 2,
      "price_khr": 1000
     }
@@ -5733,8 +6520,8 @@
   {
    "id": "uc-6abcd0d581ba4905e93330c8",
    "name": "BEKUS EV GREEN ENERGY",
-   "lat": 10.954877,
-   "lng": 104.658562,
+   "lat": 10.955022,
+   "lng": 104.65851,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -5788,6 +6575,35 @@
    "address": "Building 89-91-93, ភ្នំពេញថ្មី, សែនសុខ, ភ្នំពេញ"
   },
   {
+   "id": "uc-6abf0a4981ba4905e9384087",
+   "name": "EV STATION Pluz Chbar Ampov",
+   "lat": 11.532956,
+   "lng": 104.953707,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
+   "address": "Beoung Chork, Niroth, Chbar Ampov, Phnom Penh",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
    "id": "uc-6abf0af981ba4905e93843b7",
    "name": "EV STATION Pluz Prek Pnov",
    "lat": 11.679645,
@@ -5806,7 +6622,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
    "address": "Doung, Prek Pnov, Prek Prov, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -5834,8 +6650,37 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
    "address": "Prey Key, Plerng Ches Rotes, Kombol, Phnom Penh"
+  },
+  {
+   "id": "uc-6abf0ca881ba4905e9384a5f",
+   "name": "EV STATION Pluz Klang Leu",
+   "lat": 10.634419,
+   "lng": 103.544451,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
+   "address": "1, Mittapheap, Sihanoukville",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart",
+    "restaurant"
+   ]
   },
   {
    "id": "uc-6abf0d4681ba4905e9384cd0",
@@ -5856,7 +6701,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
    "address": "Tropeng Tleng, Choam Chav 1, Pusenchey, Phnom Penh",
    "hours": "24/7",
    "facilities": [
@@ -5865,10 +6710,10 @@
    ]
   },
   {
-   "id": "uc-6abf0e9181ba4905e9385288",
-   "name": "EV STATION Pluz Neakwoan",
-   "lat": 11.567951,
-   "lng": 104.910819,
+   "id": "uc-6abf0ddb81ba4905e9384f28",
+   "name": "EV STATION Pluz Apsara",
+   "lat": 13.369436,
+   "lng": 103.846759,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -5883,8 +6728,65 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
+   "address": "Sala Konseang, Svay Dongkom, Siem Reap",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6abf0e9181ba4905e9385288",
+   "name": "EV STATION Pluz Neakwoan",
+   "lat": 11.570418,
+   "lng": 104.905206,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ភីធីធី-ខេមបូឌា",
    "address": "3, Sras Chork, DounPenh, Phnom Penh"
+  },
+  {
+   "id": "uc-6abf37b381ba4905e938f300",
+   "name": "LIM LONG LIM Y EV Station",
+   "lat": 12.814737,
+   "lng": 104.696669,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 162,
+     "count": 2,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ven-lim-y",
+   "address": "ក្បិល សាន់គ កំពង់ស្វាយ កំពង់ធំ"
   },
   {
    "id": "uc-6abf37d581ba4905e938f395",
@@ -5908,6 +6810,9 @@
    "app": "UnifyCharge",
    "operator": "we-ev",
    "address": "០១ឧសភា, កំពង់កណ្ដាល, កំពត, កំពត",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6abf37bd81ba4905e938f318/images/a69df2dd-047a-42b4-a0d1-544f75f88e31.webp"
+   ],
    "hours": "24/7",
    "facilities": [
     "coffee",
@@ -5939,14 +6844,19 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "ជន្លាត់ដៃ, ស្វាយ, សាមគ្គីមានជ័យ, កំពង់ឆ្នាំង"
+   "operator": "សៅ-ចាន់តារា",
+   "address": "ជន្លាត់ដៃ, ស្វាយ, សាមគ្គីមានជ័យ, កំពង់ឆ្នាំង",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6abf4c5b81ba4905e9394583/images/7e4d4bc2-48db-43d0-be9b-f0cb30e2d092.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6abf4c5b81ba4905e9394583/images/cc46944e-68c7-440c-95a2-ee33a7069b59.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6abf4c5b81ba4905e9394583/images/2c264590-7a2e-4b50-9b08-404ca2f0a392.webp"
+   ]
   },
   {
    "id": "uc-6ac4477f856479937d1b65de",
    "name": "Hea Kong Bay Man Srea",
-   "lat": 10.992281,
-   "lng": 104.667504,
+   "lat": 10.992383,
+   "lng": 104.667518,
    "connectors": [
     {
      "type": "CCS2",
@@ -6001,7 +6911,45 @@
    "app": "UnifyCharge",
    "operator": "ck-ev02",
    "address": "ភូមិ ទ្វីខាងជើង, សង្កាត់ អណ្តូងខ្មែរ, ក្រុង កំពត ខេត្ត កំពត",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ac4acb6856479937d1cb3c4/images/7213385b-9700-4e1f-82ae-a7f48dee7788.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ac4acb6856479937d1cb3c4/images/b7f11a9d-d4f8-480f-9813-f7e13ff37980.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ac4acb6856479937d1cb3c4/images/f39821d7-0062-4b7c-a4b2-bfcc23af1da1.webp"
+   ],
    "hours": "24/7"
+  },
+  {
+   "id": "uc-6ac5e65d856479937d1fc016",
+   "name": "Lucky Len 1",
+   "lat": 12.871698,
+   "lng": 104.618604,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 800
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "count": 2,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "count": 4,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "កែវ-ឆេងស៊ន",
+   "address": "សណ្តាន់, ចំណារក្រោម, ស្ទោង, កំពង់ធំ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ac5e63c856479937d1fbf47/images/20db13e8-1e0d-415b-b94c-2a1c592dfce5.webp"
+   ]
   },
   {
    "id": "uc-6ac6e8eb856479937d225cb3",
@@ -6013,17 +6961,17 @@
      "type": "GBT_DC",
      "kw": 160,
      "count": 2,
-     "price_khr": 1000
+     "price_khr": 900
     },
     {
      "type": "CCS2",
      "kw": 120,
-     "price_khr": 1000
+     "price_khr": 900
     },
     {
      "type": "GBT_DC",
      "kw": 120,
-     "price_khr": 1000
+     "price_khr": 900
     }
    ],
    "src": "unifycharge",
@@ -6045,17 +6993,17 @@
     {
      "type": "GBT_DC",
      "kw": 160,
-     "price_khr": 1050
+     "price_khr": 1000
     },
     {
      "type": "CCS2",
      "kw": 160,
-     "price_khr": 1050
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-សាត់-បណ្ឌិត",
    "address": "Boeung Keng Kong I, Boueng Keng Kang, Phnom Penh"
   },
   {
@@ -6068,13 +7016,36 @@
      "type": "GBT_DC",
      "kw": 240,
      "count": 2,
-     "price_khr": 1100
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-ធិតា-វីរ-អេឡិចទ្រិច",
    "address": "Phum Poung Peay, Phnom Penh Thmey, Khan Sen Sok, Phnom Penh"
+  },
+  {
+   "id": "uc-6ac75a49856479937d24331e",
+   "name": "EVORAX ENERGY PEACE 598",
+   "lat": 11.619783,
+   "lng": 104.891686,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 850
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 850
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "សហគ្រាស-អេវូរេក-អេនើជី",
+   "address": "Tuol Por Pe, Tuol Sang Ke, Russey Keo, Phnom Penh"
   },
   {
    "id": "uc-6ac76d9a856479937d2489c1",
@@ -6101,36 +7072,6 @@
    "address": "VangCherng , Tang Krosang, SonTuk, Kompong Thom"
   },
   {
-   "id": "uc-6ac858a3a560191523a618da",
-   "name": "Gogreen Energy(Odem Station)",
-   "lat": 11.531727,
-   "lng": 104.811237,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 0,
-     "count": 2,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 0,
-     "count": 8,
-     "price_khr": 1000
-    }
-   ],
-   "src": "unifycharge",
-   "app": "UnifyCharge",
-   "operator": "go-green-energy",
-   "address": "PhnomPenh Phnom Penh",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart"
-   ]
-  },
-  {
    "id": "uc-6ac85dc4a560191523a634e2",
    "name": "PreyVeng Phum lvea Station",
    "lat": 11.180083,
@@ -6139,13 +7080,12 @@
     {
      "type": "GBT_DC",
      "kw": 120,
-     "count": 4,
+     "count": 5,
      "price_khr": 1360
     },
     {
      "type": "CCS2",
      "kw": 120,
-     "count": 2,
      "price_khr": 1360
     }
    ],
@@ -6192,22 +7132,22 @@
      "type": "GBT_DC",
      "kw": 241,
      "count": 2,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "CCS2",
      "kw": 160,
-     "price_khr": 800
+     "price_khr": 750
     },
     {
      "type": "GBT_DC",
      "kw": 160,
-     "price_khr": 800
+     "price_khr": 750
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-ផាន-ច័ន្ទលិកា",
    "hours": "24/7",
    "facilities": [
     "lounge",
@@ -6217,19 +7157,19 @@
   {
    "id": "uc-6ac88b36f584019d1705c11b",
    "name": "CGG TOTAL SIEMREAP 1",
-   "lat": 13.371736,
-   "lng": 103.84275,
+   "lat": 13.371733,
+   "lng": 103.842746,
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 120,
+     "kw": 160,
      "count": 2,
-     "price_khr": 1100
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "cggev-energy-co-ltd",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
    "address": "Krus, Svay DoungKom, Siem Reap, Siem Reap"
   },
   {
@@ -6434,11 +7374,6 @@
    "connectors": [
     {
      "type": "GBT_DC",
-     "kw": 30,
-     "price_khr": 1350
-    },
-    {
-     "type": "CCS2",
      "kw": 30,
      "price_khr": 1350
     }
@@ -6850,6 +7785,27 @@
    ]
   },
   {
+   "id": "uc-6ac89f68a560191523a7bafd",
+   "name": "Angkor Market II",
+   "lat": 13.36595,
+   "lng": 103.860823,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 60,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "charge",
+   "address": "ផ្សារទំនើបអង្គរទី២ ផ្លូវ៤៧៨ វិថីព្រះសីហនុ ភូមិមណ្ឌល១ សង្កាត់សាយដង្គុំ ក្រុងសៀមរាប",
+   "hours": "24/7",
+   "facilities": [
+    "mart"
+   ]
+  },
+  {
    "id": "uc-6ac89f68a560191523a7bafe",
    "name": "Angkor Market I",
    "lat": 13.366765,
@@ -6933,19 +7889,19 @@
   },
   {
    "id": "uc-6ad18355f584019d17261a08",
-   "name": "EV Station",
+   "name": "SM EV Station",
    "lat": 11.903407,
    "lng": 105.664536,
    "connectors": [
     {
      "type": "GBT_DC",
      "kw": 240,
-     "price_khr": 1000
+     "price_khr": 800
     },
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 1000
+     "price_khr": 800
     }
    ],
    "src": "unifycharge",
@@ -6996,8 +7952,11 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
-   "address": "ជ្រួយ, វិហារលួង, ក្រុងសួង, ត្បួងឃ្មុំ"
+   "operator": "លោក-លី-វុទ្ធី",
+   "address": "ជ្រួយ, វិហារលួង, ក្រុងសួង, ត្បួងឃ្មុំ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ad6cfecf584019d173486f2/images/7f9289a4-1e23-4a4e-b88e-875aac0c9ddb.webp"
+   ]
   },
   {
    "id": "uc-6ad71f71a560191523e87018",
@@ -7024,8 +7983,8 @@
   {
    "id": "uc-6ad885c9c9a1dc51540a4ebe",
    "name": "ភូមិបត់ទន្លា",
-   "lat": 10.764882,
-   "lng": 104.917135,
+   "lat": 11.821923,
+   "lng": 105.816056,
    "connectors": [
     {
      "type": "GBT_DC",
@@ -7036,7 +7995,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោកស្រី-លី-ណារុំ",
    "address": "ស្ទឹងតូច, កក់, ពញាក្រែក, ត្បូងឃ្មុំ"
   },
   {
@@ -7059,7 +8018,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "លោក-សំភួន-ចេស្ដា",
    "address": "Cheang Tong, Krang Thnong , Por Sen Chey, Phnom Penh"
   },
   {
@@ -7071,18 +8030,18 @@
     {
      "type": "CCS2",
      "kw": 240,
-     "price_khr": 800
+     "price_khr": 1000
     },
     {
      "type": "GBT_DC",
      "kw": 240,
      "count": 3,
-     "price_khr": 800
+     "price_khr": 1000
     }
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-ឡេង-ឃ្វីក-ឆាច-អ៊ីវី-ឯ-ក",
    "address": "Thnal Beak, Svay Teab, Chamkar Leu, Kompong Cham"
   },
   {
@@ -7105,7 +8064,7 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "ក្រុមហ៊ុន-អ៊ីវ៉ុល-អេននើជី-ឯ-ក",
    "address": "ស្ថិតនៅផ្លូវលេខ៣៤៧ ភូមិ៣ សង្កាត់បឹងកក់ទី១ ខណ្ធទួលគោក រាជធានីភ្នំពេញ"
   },
   {
@@ -7127,8 +8086,94 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សុខ-វុទ្ធាវ៉ាន",
    "address": "Kuleaen Tboung"
+  },
+  {
+   "id": "uc-6ae1595ec9a1dc515420fc1e",
+   "name": "Flash X Station Koh Pich",
+   "lat": 11.547278,
+   "lng": 104.941679,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "flash-x-station",
+   "address": "14, Tonle bassac, Chamkarmon, Phnom Penh"
+  },
+  {
+   "id": "uc-6ae16a49c9a1dc51542130c6",
+   "name": "Auto Lab",
+   "lat": 11.550892,
+   "lng": 104.865704,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-គុណ-មុនីរតនា",
+   "address": "ទឹកថ្លា, ទឹកថ្លា, សែនសុខ, ភ្នំពេញ"
+  },
+  {
+   "id": "uc-6ae3f0eac9a1dc515427b0e8",
+   "name": "EVORAX CARIXE DANGKOR",
+   "lat": 11.49959,
+   "lng": 104.874042,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 850
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 850
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "សហគ្រាស-អេវូរេក-អេនើជី",
+   "address": "ប្រការ, ព្រៃស, ដង្កោ, ភ្នំពេញ"
+  },
+  {
+   "id": "uc-6ae3f1cec9a1dc515427b4bf",
+   "name": "EVORAX BOEUNG SNOR",
+   "lat": 11.51546,
+   "lng": 104.971335,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1050
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 1050
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1050
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "សហគ្រាស-អេវូរេក-អេនើជី",
+   "address": "តាអុក ១, វាលស្បូវ, ច្បារអំពៅ, ភ្នំពេញ"
   },
   {
    "id": "uc-6ae40129c9a1dc515427e859",
@@ -7167,8 +8212,2045 @@
    ],
    "src": "unifycharge",
    "app": "UnifyCharge",
-   "operator": "op",
+   "operator": "សហគ្រាស-ធិតា-វីរ-អេឡិចទ្រិច",
    "address": "Phum Kbal Damrei Muoy, Sangkat Kakab Ti Muoy, Khan Pur Senchey, Phnom Penh"
+  },
+  {
+   "id": "uc-6ae837bec9a1dc5154343acc",
+   "name": "BYD 60m FLASH Charging Station",
+   "lat": 11.457697,
+   "lng": 104.92078,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 1500,
+     "count": 2,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ប៊ីវ៉ាយឌី-ខេមបូឌា-ឯ-ក",
+   "address": "មហាវិថីសម្តេចហ៊ុនសែន,ភូមិព្រៃកថ្លឹង,សង្កាត់ជើងឯក,ខណ្ឌដង្កោ,រាជធានៅភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae837a1c9a1dc5154343a4b/images/59c8e46a-d894-46ce-b840-a08efe88706b.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae837a1c9a1dc5154343a4b/images/2c801d1a-591d-4fc6-99da-7e270e4ec636.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae837a1c9a1dc5154343a4b/images/06837732-cb1b-43f5-9fab-7be56fb3fa33.webp"
+   ]
+  },
+  {
+   "id": "uc-6ae83880c9a1dc5154343f6a",
+   "name": "BYD 6A FLASH Charging Station",
+   "lat": 11.592113,
+   "lng": 104.928966,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 1500,
+     "count": 2,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ប៊ីវ៉ាយឌី-ខេមបូឌា-ឯ-ក",
+   "address": "ផ្លូវជាតិលេខ៦, ភូមិដើមគរ, សង្កាត់ជ្រោយចង្វារ, ខណ្ឌជ្រោយចង្វារ, រាជធានីភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae83862c9a1dc5154343edc/images/8662d161-0de5-4ed3-a407-dcd41b61ba22.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae83862c9a1dc5154343edc/images/6ea5e365-36f1-4480-b517-3b77dd28ad05.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae83862c9a1dc5154343edc/images/236bc87e-439e-4f34-b904-e2950252ae10.webp"
+   ]
+  },
+  {
+   "id": "uc-6ae85488e916d6a1331dc890",
+   "name": "Khmer EV Energy",
+   "lat": 11.599498,
+   "lng": 105.417551,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 800
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 800
+    },
+    {
+     "type": "CCS2",
+     "kw": 60,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 60,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ផ្លូវជាតិលេខ8 មុខបូរីមង្គលវិឡា ស្វាយអន្ទរ ខេត",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6ae85488e916d6a1331dc891",
+   "name": "Khmer EV Energy",
+   "lat": 12.516865,
+   "lng": 104.266408,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2
+    },
+    {
+     "type": "CCS2",
+     "kw": 60
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 60
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ផ្លូវជាតិលេខ៥ , ស្ថានីយ​​ តេលា ត្រពាំងរំដេញ ស",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart"
+   ]
+  },
+  {
+   "id": "uc-6ae85488e916d6a1331dc893",
+   "name": "SOTH NIKOM EV STATION",
+   "lat": 13.229224,
+   "lng": 104.163544,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 480,
+     "count": 2,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 480,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 80,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "6A SothNikom SiemReap/ផ្លូវជាតិលេខ៦ សូត្រនិគម",
+   "hours": "24/7"
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc894",
+   "name": "ហាងកាហ្វេ VK / ជ្រោយចង្វារ ភ្នំពេញ មុខហាងកាហ្វេ VK ក្បែររង្វង់មូលជ្រោយចង្វារ ភ្នំពេញ Phnom Penh",
+   "lat": 11.590564,
+   "lng": 104.928605,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 3,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "មុខហាងកាហ្វេ VK ក្បែររង្វង់មូលជ្រោយចង្វារ ភ្ន",
+   "hours": "24/7",
+   "facilities": [
+    "coffee",
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc896",
+   "name": "KEP / ខេត្តកែប",
+   "lat": 10.552272,
+   "lng": 104.289149,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "count": 2
+    },
+    {
+     "type": "CCS2",
+     "kw": 120
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ស្ថានីយ តេលា កែប ក្បែររង្វង់មូលសេះស ខេត្តកែប"
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc897",
+   "name": "Tela Beong Touk បូកគោ",
+   "lat": 10.572392,
+   "lng": 104.141456,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "Tela BeongTouk បូកគោ ខេត្តកំពត",
+   "hours": "24/7",
+   "facilities": [
+    "toilet"
+   ]
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc898",
+   "name": "Tela Phnom Sor Kampot ( N3 Road )",
+   "lat": 10.659159,
+   "lng": 104.201758,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ផ្លូវជាតិលេខ3 ស្ថានីយតេលា​ ភ្នំស​ ខេត្តកំពត",
+   "hours": "24/7",
+   "facilities": [
+    "toilet"
+   ]
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc899",
+   "name": "SK99 EV Auto បឹងកក់ ភ្នំពេញ មុខឃ្លាំងលក់រថយន្ត SK99 EV Auto , បឹងកក់ ភ្នំពេញ",
+   "lat": 11.577509,
+   "lng": 104.90361,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 60,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "មុខឃ្លាំងលក់រថយន្ត SK99 EV Auto , បឹងកក់ ភ្នំ",
+   "hours": "24/7",
+   "facilities": [
+    "coffee"
+   ]
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc89c",
+   "name": "VealVeng , Pursat / ស្រុកវាលវែង ខេត្តពោធិសាត់ A1 Boutique ស្រុកវាលវែង ខេត្តពោធិសាត់ , (ភ្នំ1005)",
+   "lat": 12.281738,
+   "lng": 103.0333,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 120
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 40,
+     "count": 2
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "A1 Boutique ស្រុកវាលវែង ខេត្តពោធិសាត់ , (ភ្នំ",
+   "hours": "24/7",
+   "parking": "1,500 ៛",
+   "facilities": [
+    "toilet",
+    "coffee"
+   ]
+  },
+  {
+   "id": "uc-6ae85489e916d6a1331dc89d",
+   "name": "អង្គតាសោម ខេត្តតាកែវ / AngTaSaom Takeo ផ្លូវជាតិលេខ3 អង្គតាសោម ខេត្តតាកែវ ។ មុខហាង Max Coffee",
+   "lat": 11.004477,
+   "lng": 104.670329,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1350
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ផ្លូវជាតិលេខ3 អង្គតាសោម ខេត្តតាកែវ ។ មុខហាង M",
+   "hours": "24/7",
+   "facilities": [
+    "coffee"
+   ]
+  },
+  {
+   "id": "uc-6ae85aa3c9a1dc515434c90b",
+   "name": "EV Cambodge Charging Station",
+   "lat": 11.580469,
+   "lng": 104.876942,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 750
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 750
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 750
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-មូល-ផល្លី",
+   "address": "PONG PEAY, PHNOME PENH THMEY, SEN SOK, PHNOM PENH",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae85a7bc9a1dc515434c802/images/7f1e0ff0-bebf-4940-ba33-a94d6088e8a5.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae85a7bc9a1dc515434c802/images/94802922-3537-4d98-977c-b6ab40902964.webp"
+   ]
+  },
+  {
+   "id": "uc-6ae9326419c6b5f111719635",
+   "name": "Bright EV VimeanTep",
+   "lat": 11.558476,
+   "lng": 104.920339,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "count": 2,
+     "price_khr": 750
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 750
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 750
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 750
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-កម្ពុថេក-សឺលូសិន-ឯ-ក",
+   "address": "ភូមិ ៨, ចតុមុខ, ដូនពេញ, ភ្នំពេញ",
+   "hours": "24/7",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae9321b19c6b5f111719563/images/dfd7e53c-3f47-4762-9f6a-d19f347fcf04.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae9321b19c6b5f111719563/images/bea728a8-0b98-49d1-9d8f-ff1674b65c4d.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae9321b19c6b5f111719563/images/40ecaf91-af5c-4e36-a152-e745e234d9c0.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae9321b19c6b5f111719563/images/faa49377-840e-4b11-b595-60953a2db0a3.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6ae9321b19c6b5f111719563/images/366f6b94-9974-43f0-81e6-91a40a0db805.webp"
+   ]
+  },
+  {
+   "id": "uc-6ae998a019c6b5f111731f8c",
+   "name": "EV POWER BANK",
+   "lat": 10.991102,
+   "lng": 103.792119,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 180,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ឃូ-សុខចំរើន",
+   "address": "អូជ្រៅ, បឹងព្រាវ, ស្រែអំបិល, កោះកុង"
+  },
+  {
+   "id": "uc-6aeaaea919c6b5f1117596de",
+   "name": "DEI ETH EV GREEN ENERGY",
+   "lat": 11.500283,
+   "lng": 105.074416,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "count": 3,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ស៊ូ-វីរៈវណ្ណ",
+   "address": "ចិនកោះ, គគីរ, គៀនស្វាយ, កណ្តាល"
+  },
+  {
+   "id": "uc-6aeaede419c6b5f1117695d7",
+   "name": "CHAMKA DOUNG EV STATION",
+   "lat": 11.527565,
+   "lng": 104.92803,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "price_khr": 800
+    },
+    {
+     "type": "CCS2",
+     "kw": 180,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-សេង-ពិសិដ្ឋ",
+   "address": "ចាក់អង្រែលើ, មានជ័យ, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aeaedbd19c6b5f111769563/images/4e41b97c-c903-4b3b-a48d-9f866dfe8cb2.webp"
+   ]
+  },
+  {
+   "id": "uc-6aec369819c6b5f11179e0cc",
+   "name": "Mrs. Tep Sophatra",
+   "lat": 13.00668,
+   "lng": 104.950278,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "tep-sophatra",
+   "address": "Ou Krouch, Sala Visay, Prasat Ballangk, Kampong Thom",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aec367b19c6b5f11179e02e/images/62ce63dc-629b-4398-afd1-4003c42b1b00.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aec367b19c6b5f11179e02e/images/521cb1ff-0409-42f8-8ee5-12bd669a5828.webp"
+   ]
+  },
+  {
+   "id": "uc-6aed78e719c6b5f1117d459a",
+   "name": "ដេប៉ូតេលា រីសាត",
+   "lat": 11.632964,
+   "lng": 104.887943,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "count": 2,
+     "price_khr": 850
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ដេប៉ូតេលា-រីសាត",
+   "address": "4, ច្រាំងចំរេះ I, ឬស្សីកែវ, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aed78d019c6b5f1117d44a2/images/b3a84428-4234-4d06-ba86-05b4432fd84d.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aed78d019c6b5f1117d44a2/images/f0dd6aa7-c934-4cd3-a961-524827563d7a.webp"
+   ]
+  },
+  {
+   "id": "uc-6aeee04f19c6b5f111821381",
+   "name": "Neav EV",
+   "lat": 11.190597,
+   "lng": 103.472247,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "count": 3,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ung-penhkhim",
+   "address": "Aundongtek, Aundongtek, Botumsakor District, Koh Kong Province",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6aeee02719c6b5f111821292/images/92411c84-35e1-4b37-a497-0f7f366d963c.webp"
+   ]
+  },
+  {
+   "id": "uc-6af277a84f5584deecea4948",
+   "name": "EV Plus",
+   "lat": 11.533503,
+   "lng": 104.95144,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 340,
+     "count": 2,
+     "price_khr": 900
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 900
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 900
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 900
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-ម៉ម-ដាលីន",
+   "address": "បឹងឈូក, និរោធ, ច្បារអំពៅ, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af2778e4f5584deecea48ff/images/cae702a0-9eb2-40ed-92ec-3303a90677ba.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af2778e4f5584deecea48ff/images/b65f3319-e63b-403c-9dd6-7a4fbef64fdb.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af2778e4f5584deecea48ff/images/905843c1-2b81-4b50-9f2b-52cb6b36700b.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af2778e4f5584deecea48ff/images/cf83aaaa-2b6a-4fed-9a92-8306d3cf022f.webp"
+   ],
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "lounge",
+    "coffee"
+   ]
+  },
+  {
+   "id": "uc-6af2c4d84f5584deeceb92dc",
+   "name": "EV 999",
+   "lat": 11.579278,
+   "lng": 104.841206,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 800
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ជា-តិចយូ",
+   "address": "VIMEAN TRONG, KRANG THNUNG, SEN SOK, PHNOM PENH",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af2c4c24f5584deeceb9265/images/fd14fb3c-fc86-4b2e-b6db-e2ffff224c6f.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af2c4c24f5584deeceb9265/images/da1eb9fe-c7e2-4003-819d-83808c8c32c4.webp"
+   ]
+  },
+  {
+   "id": "uc-6af3d33c4f5584deecee2881",
+   "name": "សុភា អ៊ីវី",
+   "lat": 10.608783,
+   "lng": 104.172607,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 900
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 900
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-លីវ-សុភា",
+   "address": "ទ្វីខាងជើង, អណ្តូងខ្មែរ, កំពត, កំពត",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af3d3184f5584deecee283a/images/b9d3b84a-8597-4f72-947b-442b746b3b09.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af3d3184f5584deecee283a/images/7103a942-b25c-4358-b107-10a0b663d100.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af3d3184f5584deecee283a/images/cc8a6b40-c310-4cdc-b72a-2033d68b4f00.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af3d3184f5584deecee283a/images/ff33c29e-9e93-4389-87a8-89690df38592.webp"
+   ]
+  },
+  {
+   "id": "uc-6af526f3e7ae6f8ea3018d02",
+   "name": "EV POWER 66 02",
+   "lat": 11.500254,
+   "lng": 104.873668,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 850
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 850
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 850
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "យិន-កែវពិសី",
+   "address": "ប្រការ, ព្រៃស, ដង្កោ, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af52693e7ae6f8ea3018be1/images/72ad26b1-5f8a-4c1d-aceb-5c7ecc9019e9.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af52693e7ae6f8ea3018be1/images/9fae5305-e5a0-4848-99c0-b863817aa817.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af52693e7ae6f8ea3018be1/images/4415b224-1e5e-4cdd-8297-d1aafa122a63.webp"
+   ]
+  },
+  {
+   "id": "uc-6af541b4e7ae6f8ea301ffe3",
+   "name": "EASY CHARGE EV STATION",
+   "lat": 11.615517,
+   "lng": 104.89399,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-លឹម-ហ៊ុយ",
+   "address": "ទួលពពែ, ទួលសង្កែទី២, ឫស្សីកែវ, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af54195e7ae6f8ea301ff74/images/f9b55765-772f-46df-b0b2-d7311f9ebb97.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af54195e7ae6f8ea301ff74/images/6bd419be-641e-46f6-95c4-cfb1247caa47.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af54195e7ae6f8ea301ff74/images/fab497db-202c-49e8-8fca-9572eddf9afd.webp"
+   ]
+  },
+  {
+   "id": "uc-6af67f26e7ae6f8ea30595e4",
+   "name": "EV Cafe Station",
+   "lat": 11.483862,
+   "lng": 104.804885,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ឯក-សុវណ្ណមុនី",
+   "address": "តោកច្បាប់, ភ្លើងឆេះរទេះ, កំពូល, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af67f03e7ae6f8ea3059516/images/f308eb77-19e3-4240-8596-f4de6e15cec4.webp"
+   ]
+  },
+  {
+   "id": "uc-6af684efe7ae6f8ea305b254",
+   "name": "BAITONG EV STATION",
+   "lat": 11.590192,
+   "lng": 104.848495,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-ហុង-ម៉ីងហ្វុង",
+   "address": "ក្រាំងអង្រ្កង, ក្រាំងធ្នង់, សែនសុខ, ភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af684b0e7ae6f8ea305b089/images/ab6d9747-a7ec-462e-b6ee-04b9f507a86d.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af684b0e7ae6f8ea305b089/images/a8eae4f4-2bfc-4956-bfdb-ce9336ec5b7d.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af684b0e7ae6f8ea305b089/images/ea7b86c0-bc7b-471b-969d-e17efe0e89b3.webp"
+   ]
+  },
+  {
+   "id": "uc-6af6cd640e87c633c5664e53",
+   "name": "Phnom Penh Asia Supermarket",
+   "lat": 11.5325,
+   "lng": 104.9527,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 250,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "Asia Supermarket, 2 NR1, Phnom Penh, Cambodia",
+   "hours": "24/7",
+   "facilities": [
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6af7e5e3e7ae6f8ea30a06d6",
+   "name": "EV LKT Charging Station",
+   "lat": 12.067806,
+   "lng": 106.428328,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 3,
+     "price_khr": 1050
+    },
+    {
+     "type": "CCS2",
+     "kw": 180,
+     "price_khr": 1050
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-លី-ម៉េងស៊ីម",
+   "address": "ជើងឃ្លូ, ២ធ្នូ, ស្នួល, ក្រចេះ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af7e5c1e7ae6f8ea30a066f/images/189e5d47-a3a6-403a-bdf2-8bf4576869a9.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af7e5c1e7ae6f8ea30a066f/images/96190b6a-327f-4db5-806b-61b4b75cdc97.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6af7e5c1e7ae6f8ea30a066f/images/b0abac72-20a2-4cc8-bee9-eceea24022dd.webp"
+   ]
+  },
+  {
+   "id": "uc-6af7e8bce7ae6f8ea30a13af",
+   "name": "Dhida VR Total Ta Prum",
+   "lat": 11.531947,
+   "lng": 104.994451,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "សហគ្រាស-ធិតា-វីរ-អេឡិចទ្រិច",
+   "address": "Phum Ta Prum, Sangkat Prek Aeng, Khan Chbar Ampov, Phnom Penh"
+  },
+  {
+   "id": "uc-6afa74b7e7ae6f8ea3122422",
+   "name": "SC EV Charging Station",
+   "lat": 11.508027,
+   "lng": 104.83221,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "sok-chomroeun",
+   "address": "Damnak Trayueng, Chom Chau, Dangkao, Phnom Penh"
+  },
+  {
+   "id": "uc-6afbc243e7ae6f8ea315ea96",
+   "name": "Angkor Green EV station",
+   "lat": 13.334125,
+   "lng": 103.852674,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 900
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 900
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ថន-ឆាយរ៉ុង",
+   "address": "កក្រាញ់, សៀមរាប, សៀមរាប, សៀមរាប"
+  },
+  {
+   "id": "uc-6afed057f01d435f0ce82887",
+   "name": "EV SVAY LEU",
+   "lat": 10.123457,
+   "lng": 104.12943,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ev-svay-leu",
+   "address": "Chob Kraom, Svay Leu, Svay Leu, Siem Reap",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6afed031f01d435f0ce82825/images/ca26c2ae-4a04-4e6e-90c5-c83136867e45.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6afed031f01d435f0ce82825/images/0876b2ad-b3e4-4e72-a288-f55b1c556f62.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6afed031f01d435f0ce82825/images/63d23600-cb54-429e-b2d4-f4410d02454b.webp"
+   ]
+  },
+  {
+   "id": "uc-6aff09260e87c633c56a3158",
+   "name": "Battambang Aion Showroom",
+   "lat": 13.0954,
+   "lng": 103.2081,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250
+    },
+    {
+     "type": "CCS2",
+     "kw": 250
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "Krong Battambang, Cambodia"
+  },
+  {
+   "id": "uc-6aff09280e87c633c56a315f",
+   "name": "Phnom Penh Courtyard by Marriott",
+   "lat": 11.5605,
+   "lng": 104.9222,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 250,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "Courtyard by Marriott Phnom Penh, At Corner,",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "lounge",
+    "hotel"
+   ]
+  },
+  {
+   "id": "uc-6aff092a0e87c633c56a3166",
+   "name": "Siem Reap Asia Market",
+   "lat": 13.3576,
+   "lng": 103.854,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250
+    },
+    {
+     "type": "CCS2",
+     "kw": 250
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "Siem Reap, Cambodia"
+  },
+  {
+   "id": "uc-6aff092a0e87c633c56a316d",
+   "name": "Siem Reap J7 Angkor",
+   "lat": 13.3624,
+   "lng": 103.8581,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 250,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "J7 Angkor Hotel, Royal Residence, National Ro",
+   "hours": "24/7",
+   "facilities": [
+    "coffee",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6aff092b0e87c633c56a3174",
+   "name": "Siem Reap Prince Angkor",
+   "lat": 13.361,
+   "lng": 103.8561,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250,
+     "price_khr": 1350
+    },
+    {
+     "type": "CCS2",
+     "kw": 250,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "Prince Angkor Hotel & Spa, Sivatha Road, Kron",
+   "hours": "24/7",
+   "facilities": [
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6affdf38f01d435f0ceb17b4",
+   "name": "389 Takhmao EV Station",
+   "lat": 11.460724,
+   "lng": 104.944059,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 5,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 180,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "389-takhmao-ev-station",
+   "address": "Prek Raing,Kampong Samnanh,Krong Takhmao,Kandal"
+  },
+  {
+   "id": "uc-6b011b83f01d435f0cef75d5",
+   "name": "BVM ព្រៃទទឹង",
+   "lat": 11.398965,
+   "lng": 104.77747,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "bvm-ព្រៃទទឹង",
+   "address": "Kampong Speu Province"
+  },
+  {
+   "id": "uc-6b029de2f01d435f0cf696a6",
+   "name": "EV POWER 66 (60M)",
+   "lat": 11.493487,
+   "lng": 104.924389,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 750
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 750
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 750
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-យិន-កែវពិសិដ្ឋ",
+   "address": "ព្រែកតាឡុង១, ចាក់អង្រែក្រោម, មានជ័យ. ភ្នំពេញ"
+  },
+  {
+   "id": "uc-6b0795d48bc93465488471c1",
+   "name": "Savimex SvayThom",
+   "lat": 13.354386,
+   "lng": 103.917234,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 3,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_AC",
+     "kw": 120,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ជា-ម៉េងហេង",
+   "address": "រង្វង់មូលផ្ការំដួល, កណ្តែក, បាគង,សៀមរាប",
+   "hours": "24/7",
+   "note": "បុគ្គលិកសាកអោយ",
+   "facilities": [
+    "staff",
+    "toilet",
+    "mart"
+   ]
+  },
+  {
+   "id": "uc-6b07f26eae0a9726b749bf59",
+   "name": "តាកែវ​ អង្គតាសោម​​ ជិតបែកគូស ផ្លូវជាតិលេខ3 KM80",
+   "lat": 10.958957,
+   "lng": 104.660248,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 14,
+     "price_khr": 1500
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1500
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "go-green-energy",
+   "address": "Tram Kak Angk Ta Saom",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6b07f26fae0a9726b749bf5a",
+   "name": "សែខសុខបាយ៉ាប ផ្លូវ1003 ជាប់ E-MART& STARBUCKS",
+   "lat": 11.587508,
+   "lng": 104.882134,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 6
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "count": 2
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "go-green-energy",
+   "address": "PhnomPenh Phnom Penh"
+  },
+  {
+   "id": "uc-6b07f26fae0a9726b749bf5b",
+   "name": "Gogreen Energy(Odem Station)",
+   "lat": 11.531727,
+   "lng": 104.811237,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 600,
+     "count": 2
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "count": 2
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "go-green-energy",
+   "address": "PhnomPenh Phnom Penh"
+  },
+  {
+   "id": "uc-6b0a5e518bc93465488dc15c",
+   "name": "V EV Station",
+   "lat": 13.353913,
+   "lng": 103.842008,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 1150
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1150
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1150
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ហោ-វិឆៃ",
+   "address": "ស្វាយងង្គំ, ស្វាយងង្គំ, សៀមរាប, សៀមរាប"
+  },
+  {
+   "id": "uc-6b0bd6158bc934654892fe18",
+   "name": "Bella Energy Co.,LTD.",
+   "lat": 11.729851,
+   "lng": 104.559639,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "bella-energy-co-ltd",
+   "address": "ភូមិសំរោង, ឃុំមនោរម្យ, ស្រុកថ្ពង,ខេត្តកំពង់ស្ពឺ"
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea7d",
+   "name": "Bokor View Resident",
+   "lat": 10.568313,
+   "lng": 104.028952,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1000
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "Bokor View Resort",
+   "hours": "24/7",
+   "facilities": [
+    "lounge",
+    "coffee",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea7e",
+   "name": "KEA EV Station PoiPet",
+   "lat": 13.650204,
+   "lng": 102.566965,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ផ្លូវជាតិលេខ៥ ក្រុងប៉ោយប៉ែត",
+   "hours": "24/7",
+   "facilities": [
+    "lounge",
+    "coffee"
+   ]
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea7f",
+   "name": "EV Somlot 04 / តាសាញត្បូង (ស្ពានវែង) សំឡូត",
+   "lat": 12.577666,
+   "lng": 102.816328,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "តាសាញត្បូង (ស្ពានវែង) សំឡូត បាត់ដំបង",
+   "hours": "24/7",
+   "facilities": [
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea80",
+   "name": "EV Somlot 02 / ផ្សាររ៉ែដែក",
+   "lat": 12.720489,
+   "lng": 102.868787,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ឃុំមានជ័យ ( ផ្សាររ៉ែដែក ) ស្រុកសំឡូត បាត់ដំបង",
+   "hours": "24/7",
+   "facilities": [
+    "toilet"
+   ]
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea81",
+   "name": "Tela Prek Tataen",
+   "lat": 11.735697,
+   "lng": 104.829757,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ផ្លូវជាតិលេខ៥ ព្រែកតាទែន"
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea82",
+   "name": "EV Somlot 01 / មុខស្នាក់ការអគ្គិសនីសំឡូត",
+   "lat": 12.618634,
+   "lng": 102.857944,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1350
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "មុខស្នាក់ការអគ្គិសនីំស្រុកសំឡូត ខេត្តបាត់ដំបង",
+   "hours": "24/7"
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea83",
+   "name": "K.Chhnang Tasot",
+   "lat": 12.241352,
+   "lng": 104.553457,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1350
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "កំពង់ឆ្នាំង / មុខវត្តតាសុត",
+   "hours": "24/7",
+   "facilities": [
+    "lounge"
+   ]
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea84",
+   "name": "EV Somlot 03 / អូតាវ៉ៅ ភ្នំដំបង",
+   "lat": 12.71237,
+   "lng": 102.753903,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1350
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ឃុំអូតាវ៉ៅ ( ភ្នំដំបង ) ប៉ៃលិន",
+   "hours": "24/7"
+  },
+  {
+   "id": "uc-6b0f883cae0a9726b76bea85",
+   "name": "EV SAIVA Takeo",
+   "lat": 11.167299,
+   "lng": 104.870055,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 60,
+     "count": 2
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khmer-ev",
+   "address": "ភូមិសៃវ៉ា ឃ៉ំព្រៃផ្តៅ ស្រុកព្រៃក្របាស តាកែវ"
+  },
+  {
+   "id": "uc-6b112c456b37c8dcc24ab216",
+   "name": "VPNG EV Charger",
+   "lat": 11.529269,
+   "lng": 104.959518,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1100
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1100
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-សេង-សម្ផស្ស",
+   "address": "Beongchouk, Niroth, CharOmpov, Phnom Penh",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b112c2c6b37c8dcc24ab188/images/77cdac1d-e471-4eed-8b0d-0b5260b51ba2.webp"
+   ]
+  },
+  {
+   "id": "uc-6b1260486b37c8dcc24e5d46",
+   "name": "TR-SIEM REAP",
+   "lat": 13.338205,
+   "lng": 103.860958,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 900
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "tr-ev-power-co-ltd",
+   "address": "Sala Kamreuk, Sala Kamreuk, Siem Reap, Siem Reap"
+  },
+  {
+   "id": "uc-6b12cade6e66c62a5a93c531",
+   "name": "Phnom Penh JAC Cambodia",
+   "lat": 11.551,
+   "lng": 104.8672,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 250
+    },
+    {
+     "type": "CCS2",
+     "kw": 250
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "JAC Cambodia - Roadstar Kh Auto Co., Ltd., K,"
+  },
+  {
+   "id": "uc-6b12cb216e66c62a5a93c55d",
+   "name": "Phnom Penh Aion Showroom Bokor",
+   "lat": 11.5443,
+   "lng": 104.9225,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 100,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 100,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "goev",
+   "address": "Phnom Penh, Cambodia",
+   "hours": "24/7"
+  },
+  {
+   "id": "uc-6b1419036b37c8dcc255655b",
+   "name": "Total OCIC",
+   "lat": 11.660139,
+   "lng": 104.909685,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 2,
+     "price_khr": 1100
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
+   "address": "ភូមិព្រែកលៀប សង្កាត់ព្រែកលៀប ខណ្ឌជ្រោយចង្វា រាជធានីភ្នំពេញ",
+   "hours": "24/7",
+   "facilities": [
+    "toilet",
+    "coffee",
+    "mart",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "uc-6b1419426b37c8dcc25566b8",
+   "name": "Total Energies Battambang 4",
+   "lat": 13.055446,
+   "lng": 103.265052,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
+   "address": "ពងឆ្កា, អន្លង់វិល, សង្កែ, បាត់ដំបង"
+  },
+  {
+   "id": "uc-6b1419c36b37c8dcc2556967",
+   "name": "CGG TOTAL KOH NOREA",
+   "lat": 11.547326,
+   "lng": 104.95378,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "count": 2,
+     "price_khr": 1100
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ស៊ីជីជី-អ៊ីវី-អេនើជី-ឯ-ក-cggev-energy-co-ltd",
+   "address": "Koh Norea, Niroth, Chbar Ompov"
+  },
+  {
+   "id": "uc-6b1633766b37c8dcc25ca656",
+   "name": "Kilik EV Charge",
+   "lat": 11.512582,
+   "lng": 104.885986,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 60,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 60,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-ច្រឹក-បូណ៌មី",
+   "address": "Sombour, Dongkor, Dongkor, Phnom Penh"
+  },
+  {
+   "id": "uc-6b1660bd6b37c8dcc25d9c36",
+   "name": "EVORAX TUBE COFFEE SOVANNA",
+   "lat": 11.544788,
+   "lng": 104.900926,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 160,
+     "price_khr": 1050
+    },
+    {
+     "type": "CCS2",
+     "kw": 160,
+     "price_khr": 1050
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-សាត់-បណ្ឌិត",
+   "address": "PHUM 4, TOMNOB TUEK, BOEUNG KENG KANG, PHNOM PENH"
+  },
+  {
+   "id": "uc-6b17cd9c4c8faf62f971e849",
+   "name": "ផ្លូវបំបែកស្រែអំបិល EV STATION",
+   "lat": 11.047267,
+   "lng": 103.799898,
+   "connectors": [
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1100
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "price_khr": 1100
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-អ៊ឹង-វុទ្ធី",
+   "address": "Ou Chreou, Boeung Prev, Srea Ambel, Koh Kong"
+  },
+  {
+   "id": "uc-6b190bcfe489974720e63592",
+   "name": "CT EV STATION KOMPOT",
+   "lat": 10.672854,
+   "lng": 104.221626,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-ឡាត់-សុខជា",
+   "address": "ថ្មី, ថ្មី, ទឹកឈូ, កំពត"
+  },
+  {
+   "id": "uc-6b1a4222e489974720eb25d9",
+   "name": "LYHOUR EV STATION",
+   "lat": 12.200242,
+   "lng": 105.209917,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 320,
+     "price_khr": 1300
+    },
+    {
+     "type": "CCS2",
+     "kw": 320,
+     "price_khr": 1300
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "khun-lyhour",
+   "address": "KROCH, THMA DA, PREY CHHOR, KAMPONG CHAM"
+  },
+  {
+   "id": "uc-6b1c9915e489974720f1d5f0",
+   "name": "EV48",
+   "lat": 11.611466,
+   "lng": 102.992632,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 180,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "អ៊ុក-សាគឿន",
+   "address": "ភូមិ៣ សង្កាត់ស្មាច់មានជ័យ ក្រុងខេមរភូមិន្ទ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b1c9904e489974720f1d5b3/images/4192d5bf-6b65-44e2-afe4-29e154d41702.webp"
+   ]
+  },
+  {
+   "id": "uc-6b1e5d72e489974720f8b0e5",
+   "name": "THE PALM",
+   "lat": 11.089385,
+   "lng": 104.762087,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 3,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "say-kim-in",
+   "address": "Kdei, Soengh, Samraong, Takeo"
+  },
+  {
+   "id": "uc-6b1f9c8de489974720fc8f70",
+   "name": "Pursat Riverside EV Charging",
+   "lat": 12.535664,
+   "lng": 103.920198,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 900
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 900
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 900
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លឹម-ពិសិដ្ឋ",
+   "address": "ភូមិពាលញែក១ សង្កាត់ផ្ទះព្រៃ ក្រុងពោធិ៍សាត់ ខេត្តពោធិ៍សាត់",
+   "hours": "24/7",
+   "facilities": [
+    "coffee",
+    "wifi"
+   ],
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b1f9c49e489974720fc8ea1/images/12efb135-e110-4a09-9a63-aec9133c6174.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b1f9c49e489974720fc8ea1/images/c6ae01ab-80a4-403b-bfb8-eca6d6d3a210.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b1f9c49e489974720fc8ea1/images/8d6d5042-aec0-49c4-a932-8fb1ae8e1b63.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b1f9c49e489974720fc8ea1/images/85cfe8de-598d-44fd-a78c-2c8426f09c48.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b1f9c49e489974720fc8ea1/images/a3e66c36-a89e-4552-a744-8fc826f42e73.webp"
+   ]
+  },
+  {
+   "id": "uc-6b209746e489974720fed430",
+   "name": "TOP EV Station",
+   "lat": 11.592077,
+   "lng": 104.913536,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 241,
+     "count": 4,
+     "price_khr": 800
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 800
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 800
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "top-ev-station",
+   "address": "ចុងខ្សាច់, ទួលសង្កែទី១, ឬស្សីកែវ, ភ្នំពេញ"
+  },
+  {
+   "id": "uc-6b220f41e489974720031a7b",
+   "name": "City Plus station",
+   "lat": 11.600724,
+   "lng": 104.869698,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "city-plus-station",
+   "address": "Banla S'et, Khmuonh, Sensok, Phnom Penh"
+  },
+  {
+   "id": "uc-6b273b3d78dab4fbb174e2da",
+   "name": "Munny EV ចំការដូង",
+   "lat": 11.200479,
+   "lng": 103.492736,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 5,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "នូ-ឡាយ",
+   "address": "ភូមិនប្រលាន, សង្កាត់កណ្តាល, ស្រុកបូទុបសាគរ,​ ខេត្តកោះកុង"
+  },
+  {
+   "id": "uc-6b27573978dab4fbb1759087",
+   "name": "Salakrous EV",
+   "lat": 13.375461,
+   "lng": 103.841501,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 180,
+     "count": 2,
+     "price_khr": 1200
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1200
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1200
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-មី-សំណាង",
+   "address": "Krous, Svay Dangkum. Siem Reap, Siem Reap",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b27570978dab4fbb1758f98/images/91ebe166-0dea-4edc-8b2d-44bd3fad3cb0.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b27570978dab4fbb1758f98/images/afc77c8a-ccfa-4f06-8495-4361f06c0730.webp"
+   ]
+  },
+  {
+   "id": "uc-6b28fd5da6cd6c345e798576",
+   "name": "CE ក្រុងបូកគោ",
+   "lat": 10.578388,
+   "lng": 103.99351,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "ក្រុមហ៊ុន-ផៅវ័រ-ឃ្លីន-អេនើជី-ឯ-ក",
+   "address": "ភូមិចង្ហោន, សង្កាត់ព្រែកត្នោត,​ ក្រុងបូកគោ, ខេត្តកំពត"
+  },
+  {
+   "id": "uc-6b29ceaea6cd6c345e7b39f2",
+   "name": "PN EV Station",
+   "lat": 11.091314,
+   "lng": 105.792766,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 1100
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-យន់-ពន្លឺ",
+   "address": "Roub Kou, Prey Chhlak, Svay Rieng, Svay Rieng"
+  },
+  {
+   "id": "uc-6b2bb3a9a6cd6c345e81ce0e",
+   "name": "ស្ថានីយសាករថយន្តអគ្គិសនី ៣៨៨ ជ្រោយចង្វារ",
+   "lat": 11.572792,
+   "lng": 104.936035,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 1000
+    },
+    {
+     "type": "CCS2",
+     "kw": 240,
+     "count": 2,
+     "price_khr": 1000
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោកស្រី-ឡៅ-ស៊ូស៊ីម",
+   "address": "Phum Mouy, Chroy Changvar, Chroy Changvar, Phnom Penh"
+  },
+  {
+   "id": "uc-6b2dcdada6cd6c345e878961",
+   "name": "BS EV Charge",
+   "lat": 11.467434,
+   "lng": 104.899401,
+   "connectors": [
+    {
+     "type": "GBT_DC",
+     "kw": 240,
+     "count": 4,
+     "price_khr": 850
+    },
+    {
+     "type": "GBT_DC",
+     "kw": 120,
+     "price_khr": 850
+    },
+    {
+     "type": "CCS2",
+     "kw": 120,
+     "price_khr": 850
+    }
+   ],
+   "src": "unifycharge",
+   "app": "UnifyCharge",
+   "operator": "លោក-អ៊ូ-សំអាត",
+   "address": "ភូមិព្រែកប្រណាក់ សង្កាត់ជើងឯក ខណ្ឌដង្កោ រាជធានីភ្នំពេញ",
+   "photos": [
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b2dcd8aa6cd6c345e8788e5/images/af72003b-8f47-4293-870f-8998b6cbe921.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b2dcd8aa6cd6c345e8788e5/images/bb643103-eead-4e66-a87d-ff3bf2b55dff.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b2dcd8aa6cd6c345e8788e5/images/727316fa-6311-493e-81ae-3040689ad45d.webp",
+    "https://media.unifycharge.com.kh/unifycharge/tenants/68c5ad2e1547f07f605ad7dc/sites/6b2dcd8aa6cd6c345e8788e5/images/1d14d794-b656-44c2-acd6-0ad8e78983b6.webp"
+   ]
   },
   {
    "id": "evo-5",
@@ -7189,40 +10271,6 @@
    "hours": "24/7",
    "parking": "1,350 ៛",
    "verified": "2026-09-10"
-  },
-  {
-   "id": "evo-34",
-   "name": "តេលាក្រគរ",
-   "lat": 12.516783,
-   "lng": 104.266407,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1200
-    },
-    {
-     "type": "CCS2",
-     "kw": 60,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "ស្ថានីយតេលាក្រគរ ខេត្តពោធិសាត់",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart"
-   ],
-   "verified": "2026-09-03"
   },
   {
    "id": "evo-40",
@@ -7352,40 +10400,6 @@
     "coffee",
     "mart",
     "restaurant"
-   ],
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-109",
-   "name": "A1 Boutique Veal Veng",
-   "lat": 12.281784,
-   "lng": 103.033528,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 40,
-     "count": 2,
-     "price_khr": 1500
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "A1 Boutique ស្រុកវែលវែង ខេត្តពោធិសាត់",
-   "hours": "24/7",
-   "parking": "1,500 ៛",
-   "facilities": [
-    "toilet",
-    "coffee"
    ],
    "verified": "2026-09-03"
   },
@@ -7539,58 +10553,6 @@
    "verified": "2026-09-03"
   },
   {
-   "id": "evo-198",
-   "name": "ប៉ុល ឬទ្ធី EV 02",
-   "lat": 13.623027,
-   "lng": 103.182639,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 180,
-     "price_khr": 900
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 180,
-     "price_khr": 900
-    }
-   ],
-   "src": "evo",
-   "app": "UnifyCharge",
-   "address": "នៅក្បែរភ្លើងស្តុបស្រុកព្រះនេត្រព្រះ",
-   "hours": "24/7",
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-199",
-   "name": "7/11 Apsara",
-   "lat": 13.369488,
-   "lng": 103.846634,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "PTT",
-   "address": "ផ្លូវជាតិលេខ 6 ក្នុងស្ថានីយ PTT",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart",
-    "restaurant"
-   ],
-   "verified": "2026-07-09"
-  },
-  {
    "id": "evo-201",
    "name": "Platinum KTV",
    "lat": 13.367876,
@@ -7614,28 +10576,6 @@
    "verified": "2026-09-03"
   },
   {
-   "id": "evo-203",
-   "name": "Charge+ Angkor Market 2",
-   "lat": 13.365864,
-   "lng": 103.860793,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "count": 2,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Charge+",
-   "address": "ទល់មុខសារមន្ទីរជាតិអង្គរ សៀមរាប",
-   "hours": "24/7",
-   "facilities": [
-    "mart"
-   ],
-   "verified": "2026-07-09"
-  },
-  {
    "id": "evo-204",
    "name": "Sokimex Siem Reap River",
    "lat": 13.361108,
@@ -7655,85 +10595,6 @@
    "facilities": [
     "qr",
     "toilet"
-   ],
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-205",
-   "name": "J7 Angkor hotel",
-   "lat": 13.36226,
-   "lng": 103.857673,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "GoEV",
-   "address": "នៅខាងក្រោយ The heritage walk mall សៀមរាប",
-   "hours": "24/7",
-   "facilities": [
-    "coffee",
-    "restaurant"
-   ],
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-206",
-   "name": "Prince Angkor hotel",
-   "lat": 13.36063,
-   "lng": 103.85595,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "GoEV",
-   "address": "នៅចំហៀងសណ្ធាគារ Prince Angkor Hotel សៀមរាប",
-   "hours": "24/7",
-   "facilities": [
-    "restaurant"
-   ],
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-207",
-   "name": "Asia Market",
-   "lat": 13.36063,
-   "lng": 103.85595,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "GoEV",
-   "address": "នៅលើផ្លូវសុីវុត្ថា ក្បែរ Pub Street សៀមរាប",
-   "hours": "24/7",
-   "facilities": [
-    "mart"
    ],
    "verified": "2026-09-03"
   },
@@ -7779,96 +10640,6 @@
    "verified": "2026-07-09"
   },
   {
-   "id": "evo-215",
-   "name": "Savimex Svay Thom",
-   "lat": 13.354486,
-   "lng": 103.917147,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 160,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1200
-    }
-   ],
-   "src": "evo",
-   "address": "កែងរង្វង់មូលផ្ការំដួល ស្វាយធំ ក្រុងសៀមរាប",
-   "hours": "24/7",
-   "facilities": [
-    "staff",
-    "toilet",
-    "mart"
-   ],
-   "note": "បុគ្គលិកសាកអោយ",
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-217",
-   "name": "PTT ស្រុកសូត្រនិគម",
-   "lat": 13.229173,
-   "lng": 104.164108,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 160,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 1200
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "លើផ្លូវជាតិលេខ 6 មកពីភ្នំពេញមុនដល់ផ្សារដំដែក",
-   "hours": "24/7",
-   "verified": "2026-07-09"
-  },
-  {
-   "id": "evo-219",
-   "name": "តេលា ស្ទោង",
-   "lat": 12.927653,
-   "lng": 104.58188,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1000
-    },
-    {
-     "type": "CCS2",
-     "kw": 180,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 180,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "UnifyCharge",
-   "address": "ផ្លូវវាងក្រុងស្ទោង",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee"
-   ],
-   "verified": "2026-08-25"
-  },
-  {
    "id": "evo-221",
    "name": "Riviera Hotel",
    "lat": 10.477175,
@@ -7886,46 +10657,6 @@
    "address": "នៅខាងក្រោយសណ្ឋាគារ Riviera",
    "hours": "24/7",
    "verified": "2026-07-11"
-  },
-  {
-   "id": "evo-225",
-   "name": "អាហារដ្ឋានភូមិខ្ញុំ Phum Knum restaurant",
-   "lat": 12.755509,
-   "lng": 104.904011,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 360,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 360,
-     "count": 3,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 40,
-     "count": 2,
-     "price_khr": 900
-    }
-   ],
-   "src": "evo",
-   "app": "Scan and pay",
-   "address": "នៅលើផ្លូវជាតិលេខ 6 ក្បែរផ្លូវបំបែកពីកំពង់ធំទៅព្រះវិហារ",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "restaurant"
-   ],
-   "verified": "2026-10-17"
   },
   {
    "id": "evo-228",
@@ -8049,28 +10780,6 @@
    "verified": "2026-07-14"
   },
   {
-   "id": "evo-235",
-   "name": "Tela ភ្នំស",
-   "lat": 10.659331,
-   "lng": 104.201639,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅក្នុងស្ថានីយតេលាភ្នំសជិតដល់កំពត",
-   "hours": "24/7",
-   "facilities": [
-    "toilet"
-   ],
-   "verified": "2026-07-14"
-  },
-  {
    "id": "evo-236",
    "name": "Harmony Kampot Guest house",
    "lat": 10.633194,
@@ -8160,63 +10869,6 @@
    ],
    "note": "បុគ្គលិកសាកអោយ",
    "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-245",
-   "name": "Max Cafe អង្គតាសោម",
-   "lat": 11.004474,
-   "lng": 104.670221,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 160,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "លើផ្លូវជាតិលេខ 3 ហួសផ្សារអង្គតាសោមបន្តិច",
-   "hours": "24/7",
-   "facilities": [
-    "coffee"
-   ],
-   "verified": "2026-10-06"
-  },
-  {
-   "id": "evo-246",
-   "name": "Caltex ថ្នល់បែកគូស",
-   "lat": 10.959699,
-   "lng": 104.660424,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 80,
-     "count": 2,
-     "price_khr": 1500
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "count": 2,
-     "price_khr": 1500
-    }
-   ],
-   "src": "evo",
-   "app": "EV Energy",
-   "address": "លើផ្លូវជាតិលេខ 3 ក្បែរថ្នល់បែកគូស",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart",
-    "restaurant"
-   ],
-   "verified": "2026-10-06"
   },
   {
    "id": "evo-247",
@@ -8420,50 +11072,6 @@
    "verified": "2026-07-22"
   },
   {
-   "id": "evo-264",
-   "name": "ស្រុកស្វាយអន្ទរ",
-   "lat": 11.59941,
-   "lng": 105.417611,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 800
-    },
-    {
-     "type": "CCS2",
-     "kw": 160,
-     "price_khr": 800
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 800
-    },
-    {
-     "type": "CCS2",
-     "kw": 60,
-     "price_khr": 800
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "price_khr": 800
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "លើផ្លូវជាតិលេខ 8 ក្បែររង្វង់មូលស្រុកស្វាយអន្ទរ",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "restaurant"
-   ],
-   "verified": "2026-09-19"
-  },
-  {
    "id": "evo-266",
    "name": "Orenji Coffee",
    "lat": 11.531954,
@@ -8655,58 +11263,6 @@
    "verified": "2026-07-23"
   },
   {
-   "id": "evo-284",
-   "name": "Courtyard by Marriot",
-   "lat": 11.560433,
-   "lng": 104.92237,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "GoEV",
-   "address": "នៅអូតែល Courtyard by Marriot",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "lounge",
-    "hotel"
-   ],
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-286",
-   "name": "VK Restaurant & Café",
-   "lat": 11.590551,
-   "lng": 104.928614,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1200
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ 6A ចុះពីស្ពានជ្រោយចង្វារបន្តិច",
-   "hours": "24/7",
-   "facilities": [
-    "coffee",
-    "mart",
-    "restaurant"
-   ],
-   "verified": "2026-07-23"
-  },
-  {
    "id": "evo-288",
    "name": "Qfast 6A",
    "lat": 11.62354,
@@ -8744,31 +11300,6 @@
     "lounge"
    ],
    "note": "បុគ្គលិកសាកអោយ",
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-290",
-   "name": "Total OCIC",
-   "lat": 11.618411,
-   "lng": 104.922746,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1500
-    }
-   ],
-   "src": "evo",
-   "app": "Scan and pay",
-   "address": "នៅក្នុងស្ថានីយតូតាល់ OCIC",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart",
-    "restaurant"
-   ],
    "verified": "2026-09-03"
   },
   {
@@ -8841,93 +11372,6 @@
    "verified": "2026-07-23"
   },
   {
-   "id": "evo-300",
-   "name": "Total Boeng Snor",
-   "lat": 11.532649,
-   "lng": 104.951497,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1500
-    }
-   ],
-   "src": "evo",
-   "app": "EV Energy",
-   "address": "នៅក្នុងស្ថានីយតូតាល់បឹងស្នោរ",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee"
-   ],
-   "verified": "2026-07-23"
-  },
-  {
-   "id": "evo-301",
-   "name": "Asia Market boeng snor",
-   "lat": 11.532624,
-   "lng": 104.952772,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1000
-    },
-    {
-     "type": "CCS2",
-     "kw": 60,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "GoEV",
-   "address": "នៅខាងមុខផ្សារ Asia Market ជិតប៉េង ហួតបឹងស្នោរ",
-   "hours": "24/7",
-   "facilities": [
-    "mart",
-    "restaurant"
-   ],
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-302",
-   "name": "PTT Boeng Snor",
-   "lat": 11.5327,
-   "lng": 104.953727,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "PTT",
-   "address": "នៅក្នុងស្ថានីយ PTT បឹងស្នោរ",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "mart"
-   ],
-   "verified": "2026-07-23"
-  },
-  {
    "id": "evo-307",
    "name": "Komsan square mall",
    "lat": 11.57614,
@@ -8970,28 +11414,6 @@
    "hours": "24/7",
    "facilities": [
     "restaurant"
-   ],
-   "verified": "2026-07-24"
-  },
-  {
-   "id": "evo-311",
-   "name": "SK99",
-   "lat": 11.577642,
-   "lng": 104.903603,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "count": 2,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅខាងមុខ SK99 លក់រថយន្ត",
-   "hours": "24/7",
-   "facilities": [
-    "coffee"
    ],
    "verified": "2026-07-24"
   },
@@ -9307,73 +11729,6 @@
    "verified": "2026-09-03"
   },
   {
-   "id": "evo-343",
-   "name": "ឃ្លាំងលើ 1",
-   "lat": 10.634617,
-   "lng": 103.543367,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "count": 2,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Scan and pay",
-   "address": "នៅលើផ្លូវជាតិលេខ 4 នៅឃ្លាំងលើ",
-   "hours": "24/7",
-   "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-344",
-   "name": "ឃ្លាំងលើ 2",
-   "lat": 10.634693,
-   "lng": 103.543686,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1500
-    }
-   ],
-   "src": "evo",
-   "app": "EV Energy",
-   "address": "នៅលើផ្លូវជាតិលេខ 4 នៅឃ្លាំងលើ",
-   "hours": "24/7",
-   "verified": "2026-07-29"
-  },
-  {
-   "id": "evo-345",
-   "name": "PTT ឃ្លាំងលើ",
-   "lat": 10.634414,
-   "lng": 103.544455,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "PTT",
-   "address": "នៅក្នុងស្ថានីយ PTT ឃ្លាំងលើក្រុងព្រះសីហនុ",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart",
-    "restaurant"
-   ],
-   "verified": "2026-07-29"
-  },
-  {
    "id": "evo-347",
    "name": "ZO Motors ឃ្លាំងលើ",
    "lat": 10.629298,
@@ -9396,29 +11751,6 @@
    "address": "នៅលើផ្លូវជាតិលេខ 4 នៅឃ្លាំងលើ",
    "hours": "24/7",
    "verified": "2026-07-29"
-  },
-  {
-   "id": "evo-351",
-   "name": "AION Monivong Showroom",
-   "lat": 11.544322,
-   "lng": 104.922521,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 60,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 60,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "GoEV",
-   "address": "នៅខាងមុខ showroom របស់ AION ផ្លូវមុនីវង្សកែងផ្លូវម៉ៅសេទុង",
-   "hours": "24/7",
-   "verified": "2026-09-03"
   },
   {
    "id": "evo-352",
@@ -9596,32 +11928,6 @@
    ],
    "note": "បុគ្គលិក Scan ឬ VET App",
    "verified": "2026-09-03"
-  },
-  {
-   "id": "evo-363",
-   "name": "Wat Tasot",
-   "lat": 12.241559,
-   "lng": 104.553369,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 240,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅខាងមុខវត្តតាសុត ខេត្តកំពង់ឆ្នាំង",
-   "hours": "24/7",
-   "facilities": [
-    "lounge"
-   ],
-   "verified": "2026-08-12"
   },
   {
    "id": "evo-367",
@@ -9999,71 +12305,6 @@
    "verified": "2026-08-25"
   },
   {
-   "id": "evo-403",
-   "name": "Tela បឹងទូក ខេត្តកំពត",
-   "lat": 10.57257,
-   "lng": 104.141478,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1000
-    },
-    {
-     "type": "CCS2",
-     "kw": 169,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ 3 ក្នុងស្ថានី Tela បឹងទូក",
-   "hours": "24/7",
-   "facilities": [
-    "toilet"
-   ],
-   "verified": "2026-08-25"
-  },
-  {
-   "id": "evo-404",
-   "name": "DIFA market Boeng Snor",
-   "lat": 11.533564,
-   "lng": 104.953983,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 120,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "price_khr": 1345
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 120,
-     "count": 2,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "ZO Motors",
-   "address": "នៅជាប់ Parkmall ទល់មុខប៉េង ហួតបឹងស្នោរ",
-   "hours": "24/7",
-   "facilities": [
-    "coffee",
-    "restaurant"
-   ],
-   "verified": "2026-08-30"
-  },
-  {
    "id": "evo-413",
    "name": "Sokimex កំពង់ស្វាយ",
    "lat": 12.753466,
@@ -10131,36 +12372,6 @@
    "verified": "2026-09-05"
   },
   {
-   "id": "evo-422",
-   "name": "Caltex ពួក",
-   "lat": 13.435075,
-   "lng": 103.741813,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 200,
-     "count": 2,
-     "price_khr": 1200
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 200,
-     "count": 2,
-     "price_khr": 1200
-    }
-   ],
-   "src": "evo",
-   "app": "UnifyCharge",
-   "address": "នៅលើផ្លូវជាតិលេខ 6 ក្នុងស្ថានីយកាលតិចពួក",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "coffee",
-    "mart"
-   ],
-   "verified": "2026-10-17"
-  },
-  {
    "id": "evo-424",
    "name": "Poi Pet Resort",
    "lat": 13.645587,
@@ -10181,162 +12392,6 @@
     "coffee"
    ],
    "verified": "2026-09-09"
-  },
-  {
-   "id": "evo-425",
-   "name": "KEA EV Station",
-   "lat": 13.650093,
-   "lng": 102.56713,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 4,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ 5 ក្រុងប៉ោយប៉ែត",
-   "hours": "24/7",
-   "facilities": [
-    "lounge",
-    "coffee"
-   ],
-   "verified": "2026-09-09"
-  },
-  {
-   "id": "evo-426",
-   "name": "BIB EV Station",
-   "lat": 13.674571,
-   "lng": 102.561915,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 4,
-     "price_khr": 1200
-    }
-   ],
-   "src": "evo",
-   "address": "នៅ the cake house and roastery ប៉ោយប៉ែត",
-   "hours": "24/7",
-   "facilities": [
-    "staff",
-    "coffee",
-    "restaurant"
-   ],
-   "note": "បុគ្គលិកសាកអោយ",
-   "verified": "2026-09-09"
-  },
-  {
-   "id": "evo-430",
-   "name": "សំឡូត អូតាវ៉ៅ",
-   "lat": 12.712548,
-   "lng": 102.753754,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅសំឡូតជិតវត្តភ្នំដំបងមង្គល",
-   "hours": "24/7",
-   "verified": "2026-09-15"
-  },
-  {
-   "id": "evo-431",
-   "name": "សំឡូត តាសាញត្បូង",
-   "lat": 12.577716,
-   "lng": 102.816223,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ ១០ ស្រុកសំឡូត",
-   "hours": "24/7",
-   "facilities": [
-    "restaurant"
-   ],
-   "verified": "2026-09-15"
-  },
-  {
-   "id": "evo-432",
-   "name": "ស្នាក់ការអគ្គិសនីសំឡូត",
-   "lat": 12.618649,
-   "lng": 102.85805,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 240,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ ១០ មុខស្នាក់ការអគ្គិសនីសំឡូត",
-   "hours": "24/7",
-   "verified": "2026-09-15"
-  },
-  {
-   "id": "evo-433",
-   "name": "ស្នាក់ការអគ្គិសនីសំឡូត",
-   "lat": 12.618649,
-   "lng": 102.85805,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 240,
-     "price_khr": 1350
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ ១០ មុខស្នាក់ការអគ្គិសនីសំឡូត",
-   "hours": "24/7",
-   "verified": "2026-09-15"
-  },
-  {
-   "id": "evo-434",
-   "name": "សំឡូត ផ្សាររ៉ែដែក",
-   "lat": 12.720644,
-   "lng": 102.868763,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 1350
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ ១០ ស្រុកសំឡូត ផ្សាររ៉ែដែក",
-   "hours": "24/7",
-   "facilities": [
-    "toilet"
-   ],
-   "verified": "2026-09-15"
   },
   {
    "id": "evo-436",
@@ -10414,34 +12469,6 @@
    ],
    "note": "ម្ចាស់ទីតាំងសាកអោយ",
    "verified": "2026-09-29"
-  },
-  {
-   "id": "evo-458",
-   "name": "Bokor view residence",
-   "lat": 10.568435,
-   "lng": 104.028893,
-   "connectors": [
-    {
-     "type": "CCS2",
-     "kw": 160,
-     "price_khr": 1000
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 1000
-    }
-   ],
-   "src": "evo",
-   "app": "Khmer EV",
-   "address": "នៅលើផ្លូវជាតិលេខ ៣ ចន្លោះពីកំពត ទៅ ព្រៃនប់",
-   "hours": "24/7",
-   "facilities": [
-    "lounge",
-    "coffee",
-    "restaurant"
-   ],
-   "verified": "2026-10-01"
   },
   {
    "id": "evo-461",
@@ -10697,45 +12724,6 @@
     "toilet",
     "coffee",
     "mart"
-   ],
-   "verified": "2026-10-11"
-  },
-  {
-   "id": "evo-487",
-   "name": "EV Plus",
-   "lat": 11.533536,
-   "lng": 104.951406,
-   "connectors": [
-    {
-     "type": "GBT_DC",
-     "kw": 320,
-     "count": 2,
-     "price_khr": 900
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 240,
-     "count": 2,
-     "price_khr": 900
-    },
-    {
-     "type": "CCS2",
-     "kw": 160,
-     "price_khr": 900
-    },
-    {
-     "type": "GBT_DC",
-     "kw": 160,
-     "price_khr": 900
-    }
-   ],
-   "src": "evo",
-   "app": "Scan and pay",
-   "address": "នៅក្នុងស្ថានីយតូតាល់បឹងស្នោរ",
-   "hours": "24/7",
-   "facilities": [
-    "toilet",
-    "lounge"
    ],
    "verified": "2026-10-11"
   },
