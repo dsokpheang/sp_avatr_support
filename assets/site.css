@@ -1,181 +1,80 @@
-/* SP Avatr — support site.
-   One stylesheet, no build step, no external assets, no webfonts.
-   Palette is sampled from the app icon: a deep navy ground and the cyan of the
-   wireframe glow. Dark is the product's look, so it is the default; a light
-   palette is defined for readers whose OS asks for one. Every colour is a token
-   defined on bare :root first — none is only ever set inside a media query. */
+/* SP support sites: the one stylesheet of all four. SOURCE: the private toolkit repo,
+   tools/content/support_site/ (build.py writes every page). Never edit it on a site.
+   The look is the SP Web kit's; the tokens below are copied from it. */
+:root{
+  --bg:#E4E4F0;--card:#F7F5FA;--key:#E4E4F0;--dlg:#EDEDF5;--sel:#FDFBFF;--groove:#D3D3E1;
+  --acc:#01BE84;--btn:#00865D;--accInk:#00724E;--ink:#2A2C34;--sub:#5A5C64;--foot:#61636B;
+  --btn2:#DCDCE8;--btn2Ink:#3C404A;--track:#CDCFDB;--swOff:#C2C5D0;
+  --danger:#DF4C40;--dangerInk:#B02F26;--warn:#D9861C;--warnInk:#8F4F04;
+  --okSoft:rgba(1,190,132,.15);--warnSoft:rgba(217,134,28,.17);--dgSoft:rgba(223,76,64,.13);
+  --slate:#343C41;--scrim:rgba(38,54,72,.46);--hov:rgba(42,44,52,.045);--line:rgba(42,44,52,.085);
+  --c1:#2F74C8;--c2:#00865D;
+  --s1:#BFD0E6;--s2:#D9E1EE;--pool:rgba(255,255,255,.9);--edge:rgba(255,255,255,.75);
+  --lift:0 1px 2px rgba(40,50,80,.05),0 10px 28px -14px rgba(40,50,80,.20);
+  --float:0 2px 6px rgba(30,40,70,.08),0 28px 70px -18px rgba(30,40,70,.38);color-scheme:light}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#15161A;--card:#212226;--key:#33363D;--dlg:#282A2E;--sel:#494C57;--groove:#1B1D22;
+  --acc:#0BB07B;--btn:#07865C;--accInk:#3CC79A;--ink:#E0E3E8;--sub:#A0A3AA;--foot:#92959B;
+  --btn2:#33363F;--btn2Ink:#DDE0E6;--track:#3A3D45;--swOff:#3F434C;
+  --danger:#D53838;--dangerInk:#FF8A80;--warn:#D08A1E;--warnInk:#E9A848;
+  --okSoft:rgba(11,176,123,.17);--warnSoft:rgba(208,138,30,.19);--dgSoft:rgba(213,56,56,.22);
+  --slate:#494C57;--scrim:rgba(8,10,15,.62);--hov:rgba(255,255,255,.045);--line:rgba(255,255,255,.075);
+  --c1:#6FA8EE;--c2:#3CC79A;
+  --s1:#26303F;--s2:#1B1F27;--pool:rgba(127,149,181,.20);--edge:rgba(255,255,255,.055);
+  --lift:0 1px 2px rgba(0,0,0,.22),0 12px 30px -16px rgba(0,0,0,.6);
+  --float:0 2px 6px rgba(0,0,0,.3),0 30px 80px -18px rgba(0,0,0,.8);color-scheme:dark}}
+:root{
+  --r:20px;--rb:13px;--gap:14px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Khmer",sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --out:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.3,1.35,.5,1)}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;position:relative;min-height:100vh;color:var(--ink);font:16px/1.55 var(--font);-webkit-font-smoothing:antialiased;padding:0 max(20px,env(safe-area-inset-right)) 48px max(20px,env(safe-area-inset-left))}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+a{color:var(--accInk);text-decoration:none;font-weight:500}a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
+strong{font-weight:600}em{font-style:normal;font-weight:600}
+.stage{position:absolute;inset:0 0 auto;height:560px;z-index:-1;pointer-events:none;background:radial-gradient(46% 200px at 50% 230px,var(--pool),transparent),linear-gradient(var(--s1),var(--s2) 58%,var(--bg))}
+.wrap{max-width:860px;margin:0 auto}
 
-:root {
-  --bg:        #0A0E14;
-  --surface:   #10161F;
-  --border:    #1B2430;
-  --rule:      #161E28;
-  --fg:        #E9EEF4;
-  --fg-soft:   #C2CCD8;
-  --muted:     #7E8C9C;
-  --accent:    #6BC5E8;
-  --accent-in: #0A0E14;
-  --shadow:    0 18px 40px rgba(0, 0, 0, .5);
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg:        #FBFCFD;
-    --surface:   #FFFFFF;
-    --border:    #E1E7ED;
-    --rule:      #EBEFF3;
-    --fg:        #0E141C;
-    --fg-soft:   #35414F;
-    --muted:     #64717F;
-    --accent:    #0B6E8C;
-    --accent-in: #FFFFFF;
-    --shadow:    0 14px 34px rgba(14, 20, 28, .07);
-  }
-}
+header{display:flex;align-items:center;gap:12px;padding:22px 0}
+header .brand{display:flex;align-items:center;gap:11px;font-size:17px;font-weight:600;letter-spacing:-.2px;color:var(--ink)}header .brand:hover{text-decoration:none}
+header img{width:34px;height:34px;border-radius:10px;display:block}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{color:var(--ink);padding:9px 14px;border-radius:999px;font-size:15px}nav a:hover{background:var(--hov);text-decoration:none}nav a[aria-current]{background:var(--card);box-shadow:var(--lift)}
 
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+.hero{text-align:center;padding:44px 0 40px}
+.hero img{width:88px;height:88px;border-radius:24px;display:block;margin:0 auto 22px;box-shadow:var(--float)}
+h1{font-size:clamp(30px,6vw,44px);font-weight:600;letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
+.lead{color:var(--sub);font-size:18px;margin-top:12px;text-wrap:pretty}
+.date{color:var(--foot);font-size:14px;margin-top:10px}
+.page{padding:34px 4px 26px}.page .lead{max-width:56ch}
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--fg-soft);
-  font: 400 16.5px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-        Helvetica, Arial, sans-serif;
-  font-feature-settings: "kern" 1;
-  -webkit-font-smoothing: antialiased;
-  padding: 0 28px 96px;
-}
+h2{font-size:15px;font-weight:500;color:var(--sub);margin:30px 6px 10px}
+.card{background:var(--card);border-radius:var(--r);padding:6px;box-shadow:inset 0 1px 0 var(--edge),var(--lift)}
+.pad{padding:20px 22px}.pad p+p,.pad ul+p,.pad p+ul{margin-top:10px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6px}
+.item{padding:13px 16px;border-radius:15px}
+.item h3{font-size:16px;font-weight:600;letter-spacing:-.1px}.item p{color:var(--sub);font-size:15px;margin-top:2px}
+.item .links{margin-top:2px;display:flex;gap:10px}.item .links a{padding:8px 4px;margin-left:-4px}
+.tag{display:inline-block;margin-left:7px;padding:1px 8px;border-radius:8px;background:var(--key);color:var(--sub);font-size:12.5px;font-weight:500;letter-spacing:0;vertical-align:1px}
+ul{list-style:none}.pad li{position:relative;padding-left:20px}.pad li+li{margin-top:8px}
+.pad li::before{content:"";position:absolute;left:3px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+ol.steps{list-style:none;counter-reset:n;margin:0;padding:0}.steps li{counter-increment:n;padding-left:40px;min-height:28px}
+.steps li::before{content:counter(n);left:0;top:-1px;width:27px;height:27px;background:var(--key);color:var(--ink);font-size:14px;font-weight:600;display:grid;place-items:center}
+.steps li+li{margin-top:13px}
+dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 18px;padding:9px 0}dl div+div{border-top:1px solid var(--line)}dl div:first-child{padding-top:0}dl div:last-child{padding-bottom:0}
+dt{color:var(--sub)}
+.contact{display:flex;flex-wrap:wrap;gap:10px}
+.pill,.act{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;transition:transform .3s var(--spring)}
+.pill{background:var(--btn);color:#fff}.act{background:var(--btn2);color:var(--btn2Ink)}:is(.pill,.act):hover{text-decoration:none}:is(.pill,.act):active{transform:scale(.96)}
+footer{margin-top:44px;padding:0 6px;color:var(--foot);font-size:13.5px}footer p+p{margin-top:6px}footer a{color:var(--sub)}
 
-.wrap { max-width: 660px; margin: 0 auto; }
-
-/* ---- masthead ---------------------------------------------------------- */
-
-.masthead {
-  display: flex; align-items: center; gap: 13px;
-  padding: 40px 0 26px;
-}
-.masthead img {
-  width: 36px; height: 36px; border-radius: 9px; display: block;
-  border: 1px solid var(--border);
-}
-.masthead .name {
-  font-size: 15px; font-weight: 600; color: var(--fg);
-  letter-spacing: -.01em; line-height: 1.3;
-}
-.masthead .role {
-  font-size: 13px; color: var(--muted); line-height: 1.3;
-}
-.masthead nav {
-  margin-left: auto; display: flex; gap: 20px;
-  font-size: 14px;
-}
-.masthead nav a { color: var(--muted); }
-.masthead nav a:hover, .masthead nav a[aria-current] { color: var(--fg); }
-
-/* ---- type -------------------------------------------------------------- */
-
-h1 {
-  font-size: 30px; line-height: 1.25; letter-spacing: -.021em;
-  font-weight: 600; color: var(--fg); margin: 26px 0 16px;
-}
-.lede {
-  font-size: 18px; line-height: 1.6; color: var(--fg-soft);
-  margin: 0 0 12px; max-width: 58ch;
-}
-
-h2 {
-  font-size: 12px; font-weight: 600; letter-spacing: .09em;
-  text-transform: uppercase; color: var(--muted);
-  margin: 0 0 22px; padding-top: 30px; border-top: 1px solid var(--rule);
-}
-h3 {
-  font-size: 16.5px; font-weight: 600; color: var(--fg);
-  letter-spacing: -.006em; margin: 0 0 6px;
-}
-
-p { margin: 0 0 15px; }
-p:last-child { margin-bottom: 0; }
-
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; text-underline-offset: 3px; }
-a:focus-visible {
-  outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px;
-}
-strong { color: var(--fg); font-weight: 600; }
-
-ul { margin: 0 0 15px; padding-left: 20px; }
-li { margin: 0 0 8px; }
-li::marker { color: var(--muted); }
-
-code {
-  font: 400 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  color: var(--fg); background: var(--surface);
-  border: 1px solid var(--border); border-radius: 5px; padding: 1px 6px;
-}
-
-.muted { color: var(--muted); }
-.small { font-size: 14.5px; }
-
-/* ---- sections ---------------------------------------------------------- */
-
-section { margin-top: 44px; }
-section:first-of-type h2 { border-top: 0; padding-top: 0; }
-
-/* A list of things, separated by hairlines rather than boxed in cards. */
-.rows { border-top: 1px solid var(--rule); }
-.row {
-  padding: 18px 0; border-bottom: 1px solid var(--rule);
-}
-.row:last-child { border-bottom: 0; }
-.row h3 span { color: var(--muted); font-weight: 400; }
-.row p { color: var(--muted); font-size: 15.5px; margin: 0; }
-
-/* Question / answer, same hairline rhythm. */
-.qa { border-top: 1px solid var(--rule); }
-.qa > div {
-  padding: 22px 0; border-bottom: 1px solid var(--rule);
-}
-.qa > div:last-child { border-bottom: 0; }
-.qa h3 { margin-bottom: 8px; }
-.qa p { font-size: 15.5px; }
-
-/* One quiet emphasis block — used sparingly, at most once per page. */
-.callout {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: 10px; padding: 16px 18px; margin: 0 0 15px;
-  font-size: 15.5px;
-}
-
-dl.meta { margin: 0; font-size: 15.5px; }
-dl.meta div {
-  display: flex; gap: 16px; padding: 11px 0;
-  border-bottom: 1px solid var(--rule);
-}
-dl.meta div:last-child { border-bottom: 0; }
-dl.meta dt { color: var(--muted); flex: 0 0 92px; }
-dl.meta dd { margin: 0; }
-
-/* ---- footer ------------------------------------------------------------ */
-
-.colophon {
-  margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--rule);
-  font-size: 13.5px; line-height: 1.65; color: var(--muted);
-}
-.colophon p { margin: 0 0 7px; }
-.colophon a {
-  color: var(--muted);
-  text-decoration: underline; text-decoration-color: var(--border);
-  text-underline-offset: 3px;
-}
-.colophon a:hover { color: var(--fg); text-decoration-color: var(--muted); }
-
-/* ---- small screens ----------------------------------------------------- */
-
-@media (max-width: 560px) {
-  body { padding: 0 20px 72px; font-size: 16px; }
-  .masthead { flex-wrap: wrap; padding-top: 30px; }
-  .masthead nav { margin-left: 0; width: 100%; padding-top: 4px; gap: 18px; }
-  h1 { font-size: 26px; }
-  .lede { font-size: 17px; }
-  dl.meta div { flex-direction: column; gap: 2px; }
-}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+main>*{animation:rise .6s var(--out) both}main>:nth-child(2){animation-delay:.05s}main>:nth-child(3){animation-delay:.1s}main>:nth-child(n+4){animation-delay:.15s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:640px){
+  body{padding-left:16px;padding-right:16px}header{padding:16px 0}nav a{padding:9px 12px}
+  .hero{padding:26px 0 30px}.page{padding:18px 4px 18px}.lead{font-size:17px}
+  .two{grid-template-columns:minmax(0,1fr)}dl div{grid-template-columns:1fr}.pad{padding:18px}}

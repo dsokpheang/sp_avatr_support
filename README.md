@@ -1,95 +1,61 @@
 # SP Avatr — support & releases
 
-The public site for the **SP Avatr** software: the support and privacy pages the
-iOS app links to, and the release folder every SP app updates itself from.
+The public site for **SP Avatr**: the landing page, support and privacy pages, and the
+release folder every app on these cars updates itself from.
 
 Served by GitHub Pages at **https://dsokpheang.github.io/sp_avatr_support/**.
 
-> Nothing private lives here. No certificates, no keys, no keystores, no
-> research notes — those stay in the private toolkit repo. The `.gitignore`
-> carries guard rules for that reason.
+> Nothing private lives here — no certificates, keys, keystores or research notes. Those stay
+> in the private toolkit repo. `.gitignore` carries guard rules for that reason.
 
 ## Layout
 
 | Path | What it is |
 |---|---|
-| `index.html` | Landing page — what the software is, and where everything else is |
-| `support/index.html` | Support page. **Support URL** for the App Store listing |
-| `support/privacy.html` | Privacy policy. **Privacy Policy URL** for the App Store listing |
-| `assets/site.css` | The whole site's styling. One file, no build step, no webfonts, no external requests |
-| `assets/icon-*.png` | The app mark, downscaled from the iOS app icon (see below) |
-| `sp_suites/` | The published release folder: every app's APK, `sp-broker.jar`, and `index.json` |
-| `LICENSE` | The licence the software ships under. Copied from the toolkit repo — do not edit here |
-| `.nojekyll` | Stops Pages from reinterpreting `sp_suites/`. **Load-bearing** — without it filenames with dots can 404 |
+| `index.html` | Landing page — every app this site publishes, and where everything else is |
+| `support/index.html` | Support hub — links every app's own page |
+| `support/<app>/index.html`, `support/<app>/privacy.html` | Per-app support + privacy (`dashcam`, `remote` = SP Car Remote, `gps-tracker`; `service-starter` has support only). These are the **Support / Privacy Policy URLs** of the App Store and Play listings — never move them |
+| `assets/site.css` | The whole site's styling — one file, no build step, no webfonts, no external requests (the same file on all four sites) |
+| `assets/icon-{180,96,32,16}.png` | The site's mark = the SP Avatr Kit launcher icon (below) |
+| `sp_suites/` | The release folder: one build per app + `index.json` (package, version, size, **SHA-256**) |
+| `LICENSE` | Copied from the toolkit root on every publish — do not edit here |
+| `.nojekyll` | **Load-bearing:** stops Pages from reinterpreting `sp_suites/` |
 
-## The look
+## The mark
 
-Deliberately plain: a single 660px text column, hairline rules instead of cards, and
-one accent colour. There is no framework, no JavaScript, and nothing loaded from
-another host — every page is three requests (HTML, CSS, one PNG).
-
-The palette is **sampled from the app icon**: the deep navy of its ground and the
-cyan of the wireframe glow. Dark is the product's look so it is the default; a light
-palette is defined under `prefers-color-scheme: light` for readers whose OS asks for
-one. Every colour is a token declared on bare `:root` first — none is only ever set
-inside a media query, which is what stops one mode rendering unstyled.
-
-The mark is the **iOS app icon**, the master at
-`sp_avatr_toolkit/sp_avatr_ios/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png`.
-The sizes here are downscales of it, so the site, the phone home screen and the App
-Store listing are all visibly the same product:
+The icon is the **SP Avatr Kit launcher icon**, from the toolkit's `assets/icons/sp_kit.png`
+(drawn by `tools/scripts/build/draw_app_icons.py`), cropped to its rounded tile:
 
 ```bash
-SRC=…/AppIcon.appiconset/icon-1024.png
-for s in 180 96 32 16; do sips -s format png -Z $s "$SRC" --out "assets/icon-$s.png"; done
+SRC=assets/icons/sp_kit.png     # in the toolkit repo
+magick "$SRC" -crop 768x768+128+128 +repage \
+  \( -size 768x768 xc:black -fill white -draw "roundrectangle 0,0 767,767 180,180" -alpha off \) \
+  -alpha off -compose CopyOpacity -composite tile.png
+for s in 180 96 32 16; do magick tile.png -resize ${s}x${s} -strip "assets/icon-$s.png"; done
 ```
 
-`icon-96` is the masthead mark (36 CSS px, so it stays sharp at 2×), `icon-180` is the
-`apple-touch-icon` and the Open Graph image, `icon-32`/`icon-16` are the favicons.
-**Regenerate all four when the app icon changes** — a stale mark here is the one place
-the branding can silently drift.
+`icon-96` is the masthead mark (36 CSS px, sharp at 2×), `icon-180` the `apple-touch-icon` and
+Open Graph image, `icon-32`/`icon-16` the favicons. **Regenerate all four when the Kit icon changes.**
 
 ## `sp_suites/` — the release folder
 
-Three consumers read this folder, and none of them negotiates the path:
-
-- **SP Service Starter** (desktop) — `SUPPORT_DIR` in `servicestarter/catalog.py`
-- **SP Avatr Kit** (on-car, *Updates* panel) — the three base URLs in `Catalog.java`
-- **SP Avatr** (iOS) — compares the car's broker against what is published here
-
-`index.json` describes the whole suite: package name, `versionName`/`versionCode`,
-size and **SHA-256** per artifact. Those hashes are the reason pulling over the
-open internet is safe — a truncated or substituted download is refused before it
-can reach a car. The folder holds exactly one build per app; superseded APKs are
-removed on publish.
-
-**Renaming this folder breaks every copy of every app already handed out.** There
-is no fallback path. If it ever has to move, all three consumers change in the
-same release, and every client in the field has to be updated by hand first.
+SP Avatr Kit (its *Update* page) reads `sp_suites/index.json` from this site, hard-wired in every Kit
+already on the road. **Never edit it by hand and never rename it** — there is no fallback path.
 
 ## Publishing
 
-Never edit `sp_suites/` by hand. It is written from a verified local build in the
-private toolkit repo:
+Written only from the private toolkit repo (menu 9, option 1):
 
 ```bash
-# from sp_avatr_toolkit/
-./tools/build/build_all.sh                                            # build the suite
-python3 tools/release/publish_support_site.py ~/development/sp_avatr_support --dry-run
-python3 tools/release/publish_support_site.py ~/development/sp_avatr_support --push
+./tools/scripts/menu.sh 1     # build the suite
+./tools/scripts/menu.sh 9     # publish -> SP Avatr   (= publish_support_site.py <this checkout> --brand avatr --push)
 ```
 
-`--push` is opt-in on purpose: this puts binaries on the public internet, which
-is a decision, not a build step. The same command refreshes `LICENSE` from the
-toolkit root, so the site and the shipped binaries can never quote different terms.
+The publisher commits only `sp_suites/` and `LICENSE`. The pages (`index.html`, `support/`,
+`assets/site.css`) are generated by the toolkit's `tools/content/support_site/build.py`: change the words
+there, run it, then commit them here yourself.
 
-Pages usually serves a new commit within a minute. Clients cache-bust their
-requests, but Fastly still honours Pages' `max-age=600`.
-
-## Pages settings
-
-Deploy from branch `main`, folder `/` (root). No build step, no Jekyll, no
-Actions — these are hand-written static files.
+Pages settings: deploy from branch `main`, folder `/`. No build step, no Jekyll, no Actions.
 
 ---
 
