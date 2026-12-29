@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T18:15:42Z",
+  "generated": "2026-12-29T18:30:25Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
@@ -68,11 +68,11 @@
     {
       "package": "com.sp.media",
       "label": "SP Media",
-      "versionName": "1.2.16",
-      "versionCode": 86,
-      "file": "sp.media.v1.2.16.86.apk",
+      "versionName": "1.2.17",
+      "versionCode": 87,
+      "file": "sp.media.v1.2.17.87.apk",
       "size": 1039148,
-      "sha256": "34384b2ee391a0184fda5cf5673b65d7f7d459aac2efa44f16f10bb73d60d7ae"
+      "sha256": "aaa948a8e7ea8036331457b008ee3cc7662bfc72d17388a835c1e70c72d1ab3b"
     },
     {
       "package": "com.sp.splitscreen",
@@ -1203,41 +1203,6 @@
       "url": "https://github.com/dsokpheang/sp_avatr_support/releases/download/microg/com.google.android.gms.v252432038.nogapps.hw.apk",
       "size": 95578558,
       "sha256": "f5f49b943ea281f531045faae65acc1b344d14ac4acf8940104dec66f98155f4"
-    }
-  ],
-  "thirdparty": [
-    {
-      "package": "app.morphe.android.apps.maps",
-      "label": "Morphe Maps",
-      "versionName": "26.47.01.1022347503.SP",
-      "versionCode": 1068892692,
-      "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.maps.v1068892692.apk",
-      "url": "https://drive.usercontent.google.com/download?id=14cmGZcYFlazC0xzwcwiwBnznZGCHYxZ3&export=download&confirm=t",
-      "size": 156917649,
-      "sha256": "2af4766cdb30c8a9d78e74fb7550b9e726132bc403702394fb62f271828d99f3"
-    },
-    {
-      "package": "app.morphe.android.apps.youtube.music",
-      "label": "Morphe YT Music",
-      "versionName": "9.35.54.SP",
-      "versionCode": 93554240,
-      "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.youtube.music.v93554240.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1BFJY-4GFMQy1NEgyb4BKhX6nppnD3hlJ&export=download&confirm=t",
-      "size": 83268311,
-      "sha256": "d19372cca45b666e7f83c9d7bd72de3c42e6bbf21cc609f6cf91bfc6f2551e39"
-    },
-    {
-      "package": "app.morphe.android.youtube",
-      "label": "Morphe YouTube",
-      "versionName": "21.35.448.SP",
-      "versionCode": 1561295329,
-      "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.youtube.v1561295329.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1-8kt_AJQfa6dhIElzxiQA7pWz-j-jytG&export=download&confirm=t",
-      "size": 116581392,
-      "sha256": "bc24d22999a4a5f389fef15e9a6b08a8c2051ee56248edd8f3f72eef95adc913"
     }
   ],
   "thirdparty_mg8": [
