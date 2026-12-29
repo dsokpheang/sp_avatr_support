@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T07:59:20Z",
+  "generated": "2026-12-29T08:10:36Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.81",
-      "versionCode": 728,
-      "file": "sp.avatr.kit.v1.5.81.728.apk",
-      "size": 4457245,
-      "sha256": "1c243e12cc301ef5dda50cee4953f035ec129f24f0cf161582d586d15cdbf174"
+      "versionName": "1.5.82",
+      "versionCode": 729,
+      "file": "sp.avatr.kit.v1.5.82.729.apk",
+      "size": 4465437,
+      "sha256": "29defcd320c994709f015d577730c4bea800e3a5a7abcb21541b96128e983a8e"
     },
     {
       "package": "com.sp.cast",
@@ -94,11 +94,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.58",
-    "build": 385,
+    "version": "1.5.59",
+    "build": 386,
     "file": "sp-broker.jar",
-    "size": 292664,
-    "sha256": "d03a53b9195a977994cacf45211bccc3e0b52a7bcf5d609dcff29d2a90155659"
+    "size": 293301,
+    "sha256": "faab750aac507da7ec0c83243a8b7fe4ff5cc58cef8ea4abbfba10ef2d2678f7"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
