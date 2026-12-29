@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T02:17:15Z",
+  "generated": "2026-12-29T02:22:24Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.74",
-      "versionCode": 721,
-      "file": "sp.avatr.kit.v1.5.74.721.apk",
-      "size": 4461341,
-      "sha256": "868f0660f5cbf916ceb07cb60c5837fc71a6d7d70a6f5f78d1e562e877c6c1d0"
+      "versionName": "1.5.75",
+      "versionCode": 722,
+      "file": "sp.avatr.kit.v1.5.75.722.apk",
+      "size": 4465437,
+      "sha256": "47b1edcd16e69dcecd63f0ab5f4b5eb73508140fc43634249d508f69016d0a8b"
     },
     {
       "package": "com.sp.cast",
@@ -41,11 +41,11 @@
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.54",
-      "versionCode": 132,
-      "file": "sp.home.v1.2.54.132.apk",
+      "versionName": "1.2.55",
+      "versionCode": 133,
+      "file": "sp.home.v1.2.55.133.apk",
       "size": 304889,
-      "sha256": "9aed5321f248991fe84e8983dbdb14e9d6f061a21aa256b771263c73c77a5f93"
+      "sha256": "5b823dc8967471f584d4f44d8d44665b71de5c8e978f994cdfd4814e7f70f508"
     },
     {
       "package": "com.sp.kb",
@@ -59,11 +59,11 @@
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.61",
-      "versionCode": 275,
-      "file": "sp.map.v1.3.61.275.apk",
+      "versionName": "1.3.62",
+      "versionCode": 276,
+      "file": "sp.map.v1.3.62.276.apk",
       "size": 11727662,
-      "sha256": "ab593e13acfb570b41e4176e355258a09abf8cfe57fd0d1c464af25faf64ae87"
+      "sha256": "6b1cd35eea2fd5eadf022e50d54fa31e0480866ae510213c6f8cb1e3e293dea4"
     },
     {
       "package": "com.sp.media",
