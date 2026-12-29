@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T08:10:36Z",
+  "generated": "2026-12-29T08:21:26Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.82",
-      "versionCode": 729,
-      "file": "sp.avatr.kit.v1.5.82.729.apk",
+      "versionName": "1.5.83",
+      "versionCode": 730,
+      "file": "sp.avatr.kit.v1.5.83.730.apk",
       "size": 4465437,
-      "sha256": "29defcd320c994709f015d577730c4bea800e3a5a7abcb21541b96128e983a8e"
+      "sha256": "8761554755261b1dd7510b9cc8f07c52551527757249797c1658fa588a2e2456"
     },
     {
       "package": "com.sp.cast",
