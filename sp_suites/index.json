@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T07:43:59Z",
+  "generated": "2026-12-29T07:59:20Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.80",
-      "versionCode": 727,
-      "file": "sp.avatr.kit.v1.5.80.727.apk",
+      "versionName": "1.5.81",
+      "versionCode": 728,
+      "file": "sp.avatr.kit.v1.5.81.728.apk",
       "size": 4457245,
-      "sha256": "320398cfc0e5f70fbeae39908a630ffc42e6c070cdb3f3d23ba9768b74870414"
+      "sha256": "1c243e12cc301ef5dda50cee4953f035ec129f24f0cf161582d586d15cdbf174"
     },
     {
       "package": "com.sp.cast",
@@ -41,11 +41,11 @@
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.56",
-      "versionCode": 134,
-      "file": "sp.home.v1.2.56.134.apk",
+      "versionName": "1.2.57",
+      "versionCode": 135,
+      "file": "sp.home.v1.2.57.135.apk",
       "size": 304889,
-      "sha256": "2269da61a00b0266f00dcd993713d87e89ad3940bc80dd3193d65bf24a873099"
+      "sha256": "04e6723bc6547aaeca5ef9ef559948ae8d5182953bdb66ef68b3443c32f0b755"
     },
     {
       "package": "com.sp.kb",
