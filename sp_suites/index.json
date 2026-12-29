@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T01:35:53Z",
+  "generated": "2026-12-29T01:51:32Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
@@ -1266,13 +1266,13 @@
     {
       "package": "app.morphe.android.youtube",
       "label": "Morphe YouTube",
-      "versionName": "21.35.448.SP.5",
-      "versionCode": 1561295334,
+      "versionName": "21.35.448.SP.6",
+      "versionCode": 1561295335,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.youtube.v1561295334.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1jOzAKh52OEeqdVnIhQTn9KEot0yuW7cb&export=download&confirm=t",
+      "file": "app.morphe.android.youtube.v1561295335.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1IOiISacu1ZHeuOGhuIB8kB9t1mdyCpfq&export=download&confirm=t",
       "size": 116302984,
-      "sha256": "d09f535c342e90dec6515f19651a48ec5367e7bd3d8663894d755328959b5632"
+      "sha256": "4cd443a5c991e72d39497dc31388b385863b2d2d55656e5d66adbb41e8fcfe13"
     },
     {
       "package": "com.google.android.apps.bard.morphe",
