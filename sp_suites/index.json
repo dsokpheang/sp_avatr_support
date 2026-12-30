@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T18:25:35Z",
+  "generated": "2026-12-30T18:49:28Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.107",
-      "versionCode": 754,
-      "file": "sp.avatr.kit.v1.5.107.754.apk",
+      "versionName": "1.5.109",
+      "versionCode": 756,
+      "file": "sp.avatr.kit.v1.5.109.756.apk",
       "size": 4551523,
-      "sha256": "883629ba3dfeab5d93b8ba145cd89c9b2a51901cc602d7ad4c0ed0ff9c6d590b"
+      "sha256": "4bcca809e738165a136ba036f8dce7cde5f818e01b1f2a11539aac74361862e8"
     },
     {
       "package": "com.sp.cast",
@@ -59,11 +59,11 @@
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.72",
-      "versionCode": 286,
-      "file": "sp.map.v1.3.72.286.apk",
+      "versionName": "1.3.73",
+      "versionCode": 287,
+      "file": "sp.map.v1.3.73.287.apk",
       "size": 11805516,
-      "sha256": "6cbfb285633b1b495209f3c07c9e59d2988b582a6f36a2407fefb2b5c73445a3"
+      "sha256": "293e187f3f69beee5ac57d9a3ae2651fafd71c1bd9b022d1be3d49d7ada26e14"
     },
     {
       "package": "com.sp.media",
@@ -94,11 +94,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.68",
-    "build": 395,
+    "version": "1.5.70",
+    "build": 397,
     "file": "sp-broker.jar",
-    "size": 298199,
-    "sha256": "a96b0b8c6d2f96f8186b619c4124a3af870edddae528310b4bf3660f53f28e9c"
+    "size": 299719,
+    "sha256": "156eecee3d6770cac536a09496a364335a87a32608f442d6c336a02946ec39dc"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1159,14 +1159,14 @@
     {
       "package": "app.morphe.android.gms",
       "label": "SP microG",
-      "versionName": "8.0.1.SP",
-      "versionCode": 255070354,
+      "versionName": "8.0.1.SP.1",
+      "versionCode": 255070355,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
       "hw": false,
-      "file": "app.morphe.android.gms.v255070354.sp.apk",
-      "url": "https://github.com/dsokpheang/sp_avatr_support/releases/download/microg/app.morphe.android.gms.v255070354.sp.apk",
+      "file": "app.morphe.android.gms.v255070355.sp.apk",
+      "url": "https://github.com/dsokpheang/sp_avatr_support/releases/download/microg/app.morphe.android.gms.v255070355.sp.apk",
       "size": 47095626,
-      "sha256": "5838d61bc53de6dea6c395870882656509f39ba9ac59df19d394bfa3d30af9e0"
+      "sha256": "50b2ea5c71c84861bbfba80cd5f1e66a26eff7da7b4ef9124fc8e7a58ae36d98"
     },
     {
       "package": "app.revanced.android.gms",
