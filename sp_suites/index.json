@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T18:30:25Z",
+  "generated": "2026-12-30T18:25:35Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.98",
-      "versionCode": 745,
-      "file": "sp.avatr.kit.v1.5.98.745.apk",
-      "size": 4531043,
-      "sha256": "8442aa368a5c6846989e3474220e4b2ce791fb54745105257c5a45ed2ba91e0d"
+      "versionName": "1.5.107",
+      "versionCode": 754,
+      "file": "sp.avatr.kit.v1.5.107.754.apk",
+      "size": 4551523,
+      "sha256": "883629ba3dfeab5d93b8ba145cd89c9b2a51901cc602d7ad4c0ed0ff9c6d590b"
     },
     {
       "package": "com.sp.cast",
       "label": "SP Cast",
-      "versionName": "1.2.40",
-      "versionCode": 118,
-      "file": "sp.cast.v1.2.40.118.apk",
-      "size": 206523,
-      "sha256": "dcc8ecf20f07f3954f49aa573b3e56d6003ec08cf50a263dfc302940b5d13cf9"
+      "versionName": "1.2.47",
+      "versionCode": 125,
+      "file": "sp.cast.v1.2.47.125.apk",
+      "size": 210619,
+      "sha256": "5b6125b35399442866c99ca08171521cfd64a1b6d329ad5e1f1b3aaf6291bb81"
     },
     {
       "package": "com.sp.copilot",
@@ -32,38 +32,38 @@
     {
       "package": "com.sp.files",
       "label": "SP Files",
-      "versionName": "1.2.12",
-      "versionCode": 78,
-      "file": "sp.files.v1.2.12.78.apk",
+      "versionName": "1.2.16",
+      "versionCode": 82,
+      "file": "sp.files.v1.2.16.82.apk",
       "size": 325306,
-      "sha256": "5beaa9260d5212c860c92fa9bdf3f207f15842e88aa96adb756fd3dda760ee4f"
+      "sha256": "68981996add2363d81808cf402ecdf2df889e4f7d2cfbdc4ae8d806b754f6d70"
     },
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.57",
-      "versionCode": 135,
-      "file": "sp.home.v1.2.57.135.apk",
-      "size": 304889,
-      "sha256": "04e6723bc6547aaeca5ef9ef559948ae8d5182953bdb66ef68b3443c32f0b755"
+      "versionName": "1.2.61",
+      "versionCode": 139,
+      "file": "sp.home.v1.2.61.139.apk",
+      "size": 308985,
+      "sha256": "e89693c7d16e1dff66f2ef58ebb303ab7e49d15c058625be8e8a6b50674f4bad"
     },
     {
       "package": "com.sp.kb",
       "label": "SP KB",
-      "versionName": "1.0.13",
-      "versionCode": 14,
-      "file": "sp.kb.v1.0.13.14.apk",
-      "size": 509902,
-      "sha256": "522dc05a459e2267d53270297ad0486c24504e77ad6caea9504ad47eb413523e"
+      "versionName": "1.0.19",
+      "versionCode": 20,
+      "file": "sp.kb.v1.0.19.20.apk",
+      "size": 518094,
+      "sha256": "9215e9c3e389571da809ff5c4835844e7f3e14b6384f50054ff54a1055040587"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.67",
-      "versionCode": 281,
-      "file": "sp.map.v1.3.67.281.apk",
-      "size": 11801420,
-      "sha256": "980d39089d72765c5beffb4f1da4cac4f6a375696eab78e9930ec6d449d0f853"
+      "versionName": "1.3.72",
+      "versionCode": 286,
+      "file": "sp.map.v1.3.72.286.apk",
+      "size": 11805516,
+      "sha256": "6cbfb285633b1b495209f3c07c9e59d2988b582a6f36a2407fefb2b5c73445a3"
     },
     {
       "package": "com.sp.media",
@@ -77,11 +77,11 @@
     {
       "package": "com.sp.splitscreen",
       "label": "SP Split Screen",
-      "versionName": "1.2.10",
-      "versionCode": 54,
-      "file": "sp.split.screen.v1.2.10.54.apk",
-      "size": 136828,
-      "sha256": "87157f8936467516d9a0ca55738fb70475acfbb41e8e43fa6b91d165e9cda4c1"
+      "versionName": "1.2.11",
+      "versionCode": 55,
+      "file": "sp.split.screen.v1.2.11.55.apk",
+      "size": 149116,
+      "sha256": "cbc5109ff6467d661998c1535810ff064ba58fc4dbf033ca5a7da8527bb6aa11"
     },
     {
       "package": "com.sp.store",
@@ -94,11 +94,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.64",
-    "build": 391,
+    "version": "1.5.68",
+    "build": 395,
     "file": "sp-broker.jar",
-    "size": 296315,
-    "sha256": "6df968c70ff726a5a286b3d16734a7d050f52efd3763cab817bfb040faea6caa"
+    "size": 298199,
+    "sha256": "a96b0b8c6d2f96f8186b619c4124a3af870edddae528310b4bf3660f53f28e9c"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1266,11 +1266,11 @@
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.3.5",
-      "versionCode": 108,
-      "file": "sp.carplay.v1.3.5.108.apk",
-      "size": 2365866,
-      "sha256": "4f8d4616d17a6c55a908f005b914bb84eae594fb895c0ae2e565c5032424abfa"
+      "versionName": "1.3.8",
+      "versionCode": 111,
+      "file": "sp.carplay.v1.3.8.111.apk",
+      "size": 2365946,
+      "sha256": "10b9a7b6476a9b9c201f5432e93a6e737fafe559b9e76f49bee0573df86926d7"
     },
     {
       "package": "com.sp.phonesharing",
