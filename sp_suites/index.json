@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T18:49:28Z",
+  "generated": "2026-12-30T19:09:54Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
@@ -1220,24 +1220,24 @@
     {
       "package": "app.morphe.android.apps.youtube.music",
       "label": "Morphe YT Music",
-      "versionName": "9.35.54.SP.4",
-      "versionCode": 93554244,
+      "versionName": "9.35.54.SP.6",
+      "versionCode": 93554246,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.youtube.music.v93554244.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1HeEk3Z-i1B5ccecKB4OCL9TzbVQ9D7E4&export=download&confirm=t",
-      "size": 83063607,
-      "sha256": "60d3c8c592c043f4ca5ba69c03afbfd3268ea85369fc64b3e18b5e989f475f38"
+      "file": "app.morphe.android.apps.youtube.music.v93554246.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1M9guB-80rDlavw-ijQCwkwcmiQvOkQii&export=download&confirm=t",
+      "size": 84493339,
+      "sha256": "d1e1795cb140eb6e8e97731b52931ecf0ac0e4c06643fdc0b753d9f5a18f75e9"
     },
     {
       "package": "app.morphe.android.youtube",
       "label": "Morphe YouTube",
-      "versionName": "21.35.448.SP.6",
-      "versionCode": 1561295335,
+      "versionName": "21.35.448.SP.8",
+      "versionCode": 1561295337,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.youtube.v1561295335.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1IOiISacu1ZHeuOGhuIB8kB9t1mdyCpfq&export=download&confirm=t",
-      "size": 116302984,
-      "sha256": "4cd443a5c991e72d39497dc31388b385863b2d2d55656e5d66adbb41e8fcfe13"
+      "file": "app.morphe.android.youtube.v1561295337.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1VcJK43WODGBBDQsIic_7zVyXMgtpOiKi&export=download&confirm=t",
+      "size": 116967018,
+      "sha256": "44b4d993ecd8fe1942be5411773e97a45277262d031c494b4e02068bd51cb332"
     },
     {
       "package": "com.google.android.apps.bard.morphe",
