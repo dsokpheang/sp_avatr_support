@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T19:14:55Z",
+  "generated": "2026-12-31T05:42:35Z",
   "apps": [
     {
       "package": "com.sp.avatrkit",
       "label": "SP Avatr Kit",
-      "versionName": "1.5.109",
-      "versionCode": 756,
-      "file": "sp.avatr.kit.v1.5.109.756.apk",
-      "size": 4551523,
-      "sha256": "4bcca809e738165a136ba036f8dce7cde5f818e01b1f2a11539aac74361862e8"
+      "versionName": "1.5.110",
+      "versionCode": 757,
+      "file": "sp.avatr.kit.v1.5.110.757.apk",
+      "size": 4555619,
+      "sha256": "b6d135ad5422c6f827d603ceefdf4d433f2f141c8b5bbd63a37c71b679f136a5"
     },
     {
       "package": "com.sp.cast",
@@ -1220,24 +1220,24 @@
     {
       "package": "app.morphe.android.apps.youtube.music",
       "label": "Morphe YT Music",
-      "versionName": "9.35.54.SP.6",
-      "versionCode": 93554246,
+      "versionName": "9.35.54.SP.7",
+      "versionCode": 93554247,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.youtube.music.v93554246.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1M9guB-80rDlavw-ijQCwkwcmiQvOkQii&export=download&confirm=t",
-      "size": 84493339,
-      "sha256": "d1e1795cb140eb6e8e97731b52931ecf0ac0e4c06643fdc0b753d9f5a18f75e9"
+      "file": "app.morphe.android.apps.youtube.music.v93554247.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1tzF584F0bxp06732tHC3iGD0zYaqgPs-&export=download&confirm=t",
+      "size": 84132915,
+      "sha256": "8d9600e59b0b62c0e2966c2431dde89be6d11f98857fdedcb53fd7120f38e28b"
     },
     {
       "package": "app.morphe.android.youtube",
       "label": "Morphe YouTube",
-      "versionName": "21.35.448.SP.8",
-      "versionCode": 1561295337,
+      "versionName": "21.35.448.SP.9",
+      "versionCode": 1561295338,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.youtube.v1561295337.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1VcJK43WODGBBDQsIic_7zVyXMgtpOiKi&export=download&confirm=t",
-      "size": 116967018,
-      "sha256": "44b4d993ecd8fe1942be5411773e97a45277262d031c494b4e02068bd51cb332"
+      "file": "app.morphe.android.youtube.v1561295338.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1z3PuDfgenMss1EkRvEtVnvQx89p-Ymf0&export=download&confirm=t",
+      "size": 116971114,
+      "sha256": "1f54d85d1e3ff7722499b21ac503e4e3d473c75f8c85f3de41b86bf846c4d86b"
     },
     {
       "package": "com.google.android.apps.bard.morphe",
